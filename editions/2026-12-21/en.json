@@ -1,0 +1,383 @@
+{
+  "slug": "2026-12-21",
+  "date": "2026-12-21",
+  "lang": "en",
+  "title": "Anthropic's research limits, PLN's 910 MWp solar pipeline, and coal's Hormuz lift",
+  "dek": "Three threads hardened into planning conditions: a lab constraining outside research, a utility scaling solar procurement, and a fuel-price shock resetting coal economics.",
+  "domains": [
+    "ai",
+    "energy",
+    "corporate"
+  ],
+  "summary": "Anthropic expanded safeguards on AI research, and its own announcement, Reuters and The Information agree on the fact while disagreeing on motive, making this a governance precedent rather than a product story. PLN has attached a Rp26.7 trillion, 910 MWp solar programme across Bali and Madura to its buildout, the same thread as its US$188 billion target. The IEA confirms coal demand rising in 2026 because the Hormuz crisis lifted gas prices, which raises the cost of delaying domestic renewables substitution. In Jakarta, Bahlil signalled progress on the government's Freeport share divestment, a capital-allocation signal for an SOE reform process still under scrutiny.",
+  "signals": [
+    {
+      "rank": 1,
+      "domain": "ai",
+      "themeKey": "ai-model-safety-frontier",
+      "entities": [
+        "Anthropic",
+        "Claude",
+        "Reuters",
+        "The Information",
+        "TechCrunch"
+      ],
+      "headline": "Anthropic expands safeguards on AI research, and competitors dispute the rationale",
+      "whatChanged": "Anthropic published an expansion of its safeguards on AI research, which Reuters and The Information separately describe as restricting Claude's research capabilities; The Information reports researchers are frustrated, and TechCrunch frames the move as possibly constraining competitors.",
+      "whyItMatters": "This continues the archive's ai-model-safety-frontier thread, now seven weeks old, in which a frontier lab's safety posture is itself becoming a competitive instrument. The fact is uncontested; the motive is contested, and the spread between those two is where the disclosure risk sits.",
+      "secondOrder": "If research-capability limits on third parties become standard, external researchers' findings will increasingly be the product of the lab's own guardrails, so audit and evaluation evidence produced by outsiders loses independence exactly when labs are asked to prove safety.",
+      "action": "Before citing any external evaluation of Claude, ask whether the evaluator ran under the expanded safeguards, and record the answer in the sourcing note; treat motive claims from competitors as evidence-free until Anthropic publishes its criteria.",
+      "strength": "emerging",
+      "sourceUrls": [
+        "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5",
+        "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYjFsOWpZZmhyZEVFSTVtWnRpWVZfWXNXLTRpLXktd2c5cUUweC0xOEhiSEFqTWZydzAyaS1mRzZmUXJZNDg4a3VtMmJMQmFEeUpLRmdJOUlXYzZkeVRUZWdoMWtRYVVPdkh1QVRqODZvNUJiY0llOWtmX3BCUnBtQkdkNTkzM29YMmlocUNoNzd0S0dYWUwxLURNYkFsb3hjdzZSWjNFWFZhMTA?oc=5",
+        "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQVhxSV9ObDFEa3F5My1Wa0NZYmdXa3FUZHJKRWtZY3lWWFp2YlJKUHhWc3dCakJyZ0ZGaVhkT05QMG5MUjA4azYxRHF5ZC1oR0lHTGl4d0NBY2FBV0FRUzRMelJ6Qzh1LUFFVUtPQlJvcGkyQVBtbkVjUGkyZjdvY3VXeGdhMGhSUlkzUEl0TDFlMGRNQ05fTUdhVkJ0d3Z5WTRRWnVDZUZXUQ?oc=5",
+        "https://news.google.com/rss/articles/CBMisgFBVV95cUxQU25qRGVRVTF4UnVEQ3FiR1h4U2NiUmxLNkRyTkdjZ3I1SWhhb3NCTHk2UGQ4WDBSR1VUb28yc3c2VkwxUUhZWGwzTERrb3N1RmpXODhkSi1fanpMQnhPX25LeXI5czhKM3A3MkEyRHBJamNneHY4SUtvZEpGMUlOU3hFbDdOVlFsZEV3X2JycHdOeUpYTzh3a2dtZHhIa1hHb1BLNjVtaWZIaENJZlhsZjZn?oc=5"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 4,
+        "hasPrimary": true
+      },
+      "trend": {
+        "themeKey": "ai-model-safety-frontier",
+        "status": "structural",
+        "occurrences": 8,
+        "firstSeen": "2026-11-21",
+        "spanDays": 30
+      }
+    },
+    {
+      "rank": 2,
+      "domain": "energy",
+      "themeKey": "pln-grid-investment",
+      "entities": [
+        "PLN",
+        "Bali",
+        "Madura",
+        "100 GWp"
+      ],
+      "headline": "PLN puts Rp26.7 trillion behind 910 MWp of solar in Bali and Madura",
+      "whatChanged": "PLN is developing 910 MWp of solar across Bali and Madura at an investment of Rp26.7 trillion, and is opening the 100 GWp solar programme to landowners under a published scheme; the same buildout is attached to PLN's US$188 billion renewables and transmission target.",
+      "whyItMatters": "This continues the pln-grid-investment thread, now six weeks at structural frequency. The Indonesian solar pipeline has moved from capacity targets to named projects with location, size and rupiah cost, which converts an ambition into a procurement calendar and a land-assembly problem.",
+      "secondOrder": "At grid scale the binding constraint shifts from modules and financing to land assembly and interconnection on islands with weak transmission, so the 910 MWp delivery risk tracks landowner participation and grid capacity in Bali and Madura rather than module supply.",
+      "action": "Build a project register for PLN solar: site, MWp, rupiah cost, land status, interconnection point, offtake obligation; update monthly, and flag any site entering the 100 GWp landowner scheme without a stated grid connection date.",
+      "strength": "material",
+      "sourceUrls": [
+        "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdi1kWWprYmNoWlBsbW1JdzI1VncxV2hwRFRuRVFJOXpSYUZmZVdDWHZjZTVRS3g2N19BN2RxWFhQajhHOTRjR0RiaVVRZDRFUm9IaS1xNmFMSW94Rjk4NGZmTjhUalZ4cVh0OEFSUWNzelM3VEw3Tjg0VnQ0Tlh2REZsY0dKTS13WkEzNzNnOWhxbFBTWDA3NENFWjlNcTlESllxd3V6dU1yTjMy0gGmAUFVX3lxTE00cXpwb09kYmRLYUtMQm9WS0RKV1A5LXpzZWZ3dEJ0NVpFUlYzMTdDTTdobGNqaWw1N2F6d1R2WDZVQ054dER6WEtIUnhzSkdMLVM3NnNUdzRPc0xkaFVnWkNxczQ2NnVJM1hGN1RKejJJXzJQeXF5LXpWdXVUb2lTZW5DbXZPNmxwQ3VUNEdVdXBoTGF3YWppbVAzY2Y5WWdOQVdBc0E?oc=5",
+        "https://news.google.com/rss/articles/CBMipwFBVV95cUxOc0FweGt3QmxrYVRQS25GOG9nR0I2Slg5WFVjaU1ZWjNYVUxrNy1LM212b0lhT01pcmF6VkNhWEpqcnNUVWJvTGlkRHRySTVVbTBYNEhycy1sOFZ3ZGg2ZURNYUhJdERxMkllWFEyV1ZZcXA3aVIzV1REcjlSaXBvNllMNUZ6b21yc3dTN01IcFh1alFmRExSSmZyX3NUZVhTMjZsMjZ1TdIBoAFBVV95cUxNV0ptamY0U1VTaGxBWWIxQXg3OFIzNkFIYk0yRTFFczZfVEdZSkJvazNwdkQteHVoUnhjc1Zsc3otdVFRVE9sS0FxbW0xa0VUSUhpSlJyU1NCM0Zsbk5MNDBTNEZxT3NEZEw4QTdfYTRxT0JJRjBxamJjcW5PVk16eGFXWjY5UFpfU2xtRjk3OXViQmJ0bW5UTDB3SWRLaTRN?oc=5",
+        "https://news.google.com/rss/articles/CBMirgFBVV95cUxNM1ZXNjZTakFFcXcwNXlQWnMwTnQyOTNIVTJvWmdKYU5udnJqZ2hnWHJudEdLNTlrdFNJRk1Ka0NOaENCclN6YldNci1WNHMwSmZFRDROS09vSVRycjR3T0t3OXFrbmdEVHVnN1l5cmpUVlR6QkNEQzhVNW5mNE9WWU51LWJsNll5d2ozbUwtSC1iaDNkSUpCZ2xpaDJ2UmlZMVVKMmhSY0lmeUlMenfSAbABQVVfeXFMTUFvMElvRF9MY00wVUpHNUFCbmgyMWZJNl9PZy1VRUhHaHB1dXJTXzU2VXhZNEVENGRyVElMbTR6aWJLWm5zUnlZM25sZVVrYXk1Ti00X00yUVdLMjgzZzRwRTNDTFMzX3Q1cm8wR0ZEd0syaHpmRExPNmppVlVLbkRfUEVIT0hRRm5ZZy1FcG1NNzlPUHF5RUItU08wNHZXVGxsY2FkWkNJR2gwTTVRSUQ?oc=5"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 2,
+        "hasPrimary": false
+      },
+      "trend": {
+        "themeKey": "pln-grid-investment",
+        "status": "structural",
+        "occurrences": 7,
+        "firstSeen": "2026-11-21",
+        "spanDays": 30
+      }
+    },
+    {
+      "rank": 3,
+      "domain": "energy",
+      "themeKey": "indonesia-geothermal-concession-reform",
+      "entities": [
+        "IEA",
+        "Hormuz",
+        "HBA",
+        "PLN"
+      ],
+      "headline": "IEA confirms coal demand rising in 2026 as the Hormuz crisis lifts gas prices",
+      "whatChanged": "The IEA reports global coal demand rising in 2026 as the Hormuz crisis pushes up natural gas prices, and earlier in the month attributed the scale of change to the shock's duration; Indonesia's November average coal price, the HBA, reached USD136.48 per tonne, the highest in three years.",
+      "whyItMatters": "This continues the archive's indonesia-geothermal-concession-reform thread, where the same story is filed under the coal demand reversal. A fuel-price shock is doing what policy has struggled to do: it is raising coal's value while raising the cost of substituting it.",
+      "secondOrder": "Export parity on coal is now high enough that domestic coal-generation costs and export revenue converge, so any government squeeze on domestic coal prices to protect the power sector carries a visible fiscal and export-earnings cost at these levels.",
+      "action": "Recalculate any Indonesian coal-versus-renewables comparison at the December HBA rather than at 2025 averages, and ask PLN's supply unit whether fuel planning assumes the shock persisting through 2027 or a revert.",
+      "strength": "material",
+      "sourceUrls": [
+        "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb0ZEMjhzS053UFlVU1V0U2dSUHhyNlZ1T0lLa1NTNDdnU0FIT0JnRGVucUpHRGl1ZDhla3pHcHc4MFVLN29mQUFiWGtNMllWLWV3djlaT0FuUk83eGxKanVHYVQtWTZiM1EtcTJtZkZNendubTYtbldVVmttcFdzc3ZPay1ubFY5aDUwY3FiSGNUUUt3OTUxMGV1TDdRRVJpS3pQRUdB?oc=5",
+        "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYk1Nbk91b25zX0pyZEk1WVBuM3JCZmw4VmZKaS1vQXdnX096MFc3Skl3UVN2ekNNMnRmdnhjOGoyVnFnQ05FZy04VzNnX2ZaemljQnlfUHF6NUttUU0xa0pMdDhiUzdta0lCMWhZc0Z0Q0JCSFdSWWZzcEgtY3RLU3hsekwtX1V4YndYX2ZKZlc4Tkp6NnNlb2FnN0xKUVc0QlZ4QnpOQXdPWVVjSUQ2ek1vN3pfWUNKS1lHOUJ2UVo3cktvRFpz?oc=5",
+        "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZ3U4R2F5T3IzT0NxMXNTZ25mc1pDU1RTdllRNDBiVjhKQ3JFN2RXM0dSaHk0a0xRb2RPbnY4dE9JWC1PLXZZUHZKVUtZalo3bFhsUEFhVFQ4QjZxcDBGdGZpV2FjWHp5cTB3UGMtM2xKMG9ORkJvRVhibFBjdmo0T2Y3ampYN0RPQmhraTFMaTVEYmtzbUg4LXFzdVFLa052aWZ5Qm9YTk5NVnNQTW1MRWYyQ21yZkx5cHZoNWxfNW9CZV8xLURPTg?oc=5"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 2,
+        "hasPrimary": true
+      },
+      "trend": {
+        "themeKey": "indonesia-geothermal-concession-reform",
+        "status": "structural",
+        "occurrences": 7,
+        "firstSeen": "2026-11-21",
+        "spanDays": 30
+      }
+    },
+    {
+      "rank": 4,
+      "domain": "corporate",
+      "themeKey": "danantara-bumn-karya-restructuring",
+      "entities": [
+        "Bahlil",
+        "Freeport",
+        "kontan.co.id",
+        "CNN Indonesia"
+      ],
+      "headline": "Bahlil signals positive movement on Freeport share divestment to the government",
+      "whatChanged": "Bahlil signalled positive news on the divestment of Freeport shares to the government, according to kontan.co.id and CNN Indonesia, with no price, timetable or stake size disclosed.",
+      "whyItMatters": "This sits inside the BUMN restructuring and capital-recycling thread the archive has tracked since late November, where state capital is being moved between assets. A divestment to the government is a capital-allocation event, and its terms set the valuation benchmark for the next three transactions.",
+      "secondOrder": "If the government completes divestment without a disclosed process, the next BUMN transaction will be priced off discretion rather than off a published valuation, which raises the discount investors demand on listed SOE minority stakes.",
+      "action": "Ask for the three numbers a divestment needs: stake size, price per share, and the funding source; if none is published by the signalled announcement, treat the transaction as unfinished for modelling purposes.",
+      "strength": "emerging",
+      "sourceUrls": [
+        "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdTJEWjZXZWRNRDEwOXduaDBtT05jWGZ6NkUxVTNLMzZVME5ZcmJpenV4Nk9lSHJfSmVHd18yNVRGR3hWcENDRHp2T294eHNZUENNRkFxQ3JPVHRHRGk3Zmg5UURHVzMzV2JmZUdsX2VwSzRkcnNJbXhneThsWkpLQWw4WjdEblZsUlV6OFJMRFFsazjSAYwBQVVfeXFMUFMwZlg1S2lBZDZiejRZZXpFVGdyZUxxSGxhYzZscDh2YXgtbkxtekhWUXNCbW9HSDJVZktReV9hcVFGZDJ4RWpFMU9fdUR2a2xCRGdpNEN4c0w0cjJyT2FlMzRFT3VWU2x1XzR1R1otZGtiWGRKUGZIZTJuSl9UMjJLQXVNLU5qZ0hhY1U?oc=5",
+        "https://news.google.com/rss/articles/CBMizgFBVV95cUxNeTVqZXJLZDBOWE9uek1EdUVaZjJNSTk0VExjak1FSXVVU21RZmhJSldKZW5zYWVCRlZ3XzBCVWdQVlVwYVZwa2RJbWQxb0RQLTc2TlFwMnczR2J5MzBuODhjN2hFUE1EcG5HTm5aeU9EcjBBS2VtOGk0MFlHRkhsMy1NOWJkNlctellVeHZhN09VWnZ1YWlpQ2pzeUtELVUzQzFLVm04UUFGSVZra3RrVDhFVmprazJTSVU2LWlrQmg1MTRqcmRpcXVabjdDd9IB0wFBVV95cUxOemRFWlhQZkhQVXdHd1AzUm1rSTJuOTZ4amN3TjI0NGduS0JWTUxZLTdZbkF6VnhzalVqcGRoUzBsdDJzRHh5dkhxV0FaXzl6NTJpbDA3U0Vpc1lyT21MSTA2YUlwak4tSEpzYTZ1MVRDSnQ2Vm4za21MT3J6VHA0MTZsaU5CN3FxSGJEVkJZX0paNklkTTM2M0w4MENjaVM1T0dCcUpjbHR0bFZodEExWURwMW9GNDE0bi1ZSkJxMjQ3d0ItS3lJYTA5Q0dyWF9ZNlk0?oc=5"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 2,
+        "hasPrimary": false
+      },
+      "trend": {
+        "themeKey": "danantara-bumn-karya-restructuring",
+        "status": "structural",
+        "occurrences": 8,
+        "firstSeen": "2026-11-21",
+        "spanDays": 30
+      }
+    },
+    {
+      "rank": 5,
+      "domain": "energy",
+      "themeKey": "nuclear-ai-datacenter-power",
+      "entities": [
+        "Bulukumba",
+        "Sungguminasa",
+        "Sulawesi"
+      ],
+      "headline": "50 MW Bulukumba plant starts operation, Sungguminasa to follow",
+      "whatChanged": "A 50 MW plant at Bulukumba has begun operating, with Sungguminasa scheduled to follow, per detikFinance.",
+      "whyItMatters": "This continues the nuclear-ai-datacenter-power thread, where smaller generating units are being sequenced into operation ahead of larger assemblies. Units of this size in Sulawesi matter because they reduce the marginal cost of adding generation where transmission is thin, which is the same condition that constrains the Bali and Madura solar sites.",
+      "secondOrder": "If small units can be commissioned and operated without a matching transmission upgrade, buyers of power will start sizing behind-the-meter capacity against these units, weakening the case for long-distance transmission investment in the same region and complicating the transmission subholding debate.",
+      "action": "Request the dispatch terms and contracted capacity for Bulukumba and Sungguminasa, and compare their cost per MWh with the Rp26.7 trillion solar programme before assuming the transmission case on Sulawesi stands unchanged.",
+      "strength": "emerging",
+      "sourceUrls": [
+        "https://news.google.com/rss/articles/CBMisAFBVV95cUxQb2tqcHNveUxWSElyWmFVRHotS25KNzVfbEVvQ3NLVTBDMGhSaTdhUVRkbXI1aEp5X3NiNUZBRkluUGwzNmpjM3lVUTlhcExYZGE2dUFfQ09fYWlCZTc1eEh5emFQTG83SWgwNXAxMWVSTWg3ejI5bUhQVVpKUTZjZVdFdmlOa3RxSlY1WmtkdmNFbEVxN2RXNTVKYzVyc0dkRFljSk5Jblhwb2pkLVp6WdIBtgFBVV95cUxOMDloR05VWmQ3QjhKVlVfSmVvLTNtWGVDV1kxSUdNSmNOenBKY1JTa3QydUk1Nm9udUxVdkQ4NE1WNFBGTTVzWUNEdFJHOW9HZndXOTdLZndVWDFtNTZSS3NXUEQ5QkFOMy0yejc1RUxGUHZyWVV5NEx3aFN0NFlwcDMwdXdUTThVb2Y1NlZXdnU3dEZQNHRyLU8yS3V1eFA3NFhHMFdOMFBEb29iUTZfcFpkTjhnUQ?oc=5"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 1,
+        "hasPrimary": false
+      },
+      "trend": {
+        "themeKey": "nuclear-ai-datacenter-power",
+        "status": "structural",
+        "occurrences": 5,
+        "firstSeen": "2026-11-22",
+        "spanDays": 29
+      }
+    }
+  ],
+  "watchNext": [
+    {
+      "item": "Anthropic publishes the criteria behind the expanded research safeguards, resolving the safety-versus-competition question",
+      "dueDate": "2027-01-15"
+    },
+    {
+      "item": "Freeport divestment terms: stake size, price per share, and funding source",
+      "dueDate": "2026-12-31"
+    },
+    {
+      "item": "PLN landowner participation terms under the 100 GWp solar scheme and a grid connection date for the Bali and Madura sites",
+      "dueDate": "2027-01-31"
+    },
+    {
+      "item": "Sungguminasa plant commissioning date and the terms of the Bulukumba dispatch arrangement",
+      "dueDate": "2027-01-31"
+    },
+    {
+      "item": "January HBA and any change in the Hormuz gas-price shock that reopens coal-versus-renewables economics",
+      "dueDate": "2027-01-15"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Expanding our safeguards on AI research",
+      "publisher": "Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": true,
+      "publishedAt": "2026-12-19T01:45:19.000Z"
+    },
+    {
+      "title": "Global coal demand rises in 2026 as Hormuz crisis pushes up natural gas prices - IEA",
+      "publisher": "IEA - International Energy Agency",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb0ZEMjhzS053UFlVU1V0U2dSUHhyNlZ1T0lLa1NTNDdnU0FIT0JnRGVucUpHRGl1ZDhla3pHcHc4MFVLN29mQUFiWGtNMllWLWV3djlaT0FuUk83eGxKanVHYVQtWTZiM1EtcTJtZkZNendubTYtbldVVmttcFdzc3ZPay1ubFY5aDUwY3FiSGNUUUt3OTUxMGV1TDdRRVJpS3pQRUdB?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": true,
+      "publishedAt": "2026-12-17T06:00:00.000Z"
+    },
+    {
+      "title": "PLN membidik investasi 188 miliar dolar AS kembangkan EBT-transmisi",
+      "publisher": "ANTARA News",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNM1ZXNjZTakFFcXcwNXlQWnMwTnQyOTNIVTJvWmdKYU5udnJqZ2hnWHJudEdLNTlrdFNJRk1Ka0NOaENCclN6YldNci1WNHMwSmZFRDROS09vSVRycjR3T0t3OXFrbmdEVHVnN1l5cmpUVlR6QkNEQzhVNW5mNE9WWU51LWJsNll5d2ozbUwtSC1iaDNkSUpCZ2xpaDJ2UmlZMVVKMmhSY0lmeUlMenfSAbABQVVfeXFMTUFvMElvRF9MY00wVUpHNUFCbmgyMWZJNl9PZy1VRUhHaHB1dXJTXzU2VXhZNEVENGRyVElMbTR6aWJLWm5zUnlZM25sZVVrYXk1Ti00X00yUVdLMjgzZzRwRTNDTFMzX3Q1cm8wR0ZEd0syaHpmRExPNmppVlVLbkRfUEVIT0hRRm5ZZy1FcG1NNzlPUHF5RUItU08wNHZXVGxsY2FkWkNJR2gwTTVRSUQ?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-19T05:15:00.000Z"
+    },
+    {
+      "title": "PLN Kembangkan PLTS 910 MWp di Bali-Madura, Investasi Capai Rp 26,7 Triliun",
+      "publisher": "kontan.co.id",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdi1kWWprYmNoWlBsbW1JdzI1VncxV2hwRFRuRVFJOXpSYUZmZVdDWHZjZTVRS3g2N19BN2RxWFhQajhHOTRjR0RiaVVRZDRFUm9IaS1xNmFMSW94Rjk4NGZmTjhUalZ4cVh0OEFSUWNzelM3VEw3Tjg0VnQ0Tlh2REZsY0dKTS13WkEzNzNnOWhxbFBTWDA3NENFWjlNcTlESllxd3V6dU1yTjMy0gGmAUFVX3lxTE00cXpwb09kYmRLYUtMQm9WS0RKV1A5LXpzZWZ3dEJ0NVpFUlYzMTdDTTdobGNqaWw1N2F6d1R2WDZVQ054dER6WEtIUnhzSkdMLVM3NnNUdzRPc0xkaFVnWkNxczQ2NnVJM1hGN1RKejJJXzJQeXF5LXpWdXVUb2lTZW5DbXZPNmxwQ3VUNEdVdXBoTGF3YWppbVAzY2Y5WWdOQVdBc0E?oc=5",
+      "tier": 2,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-20T10:25:25.000Z"
+    },
+    {
+      "title": "Bahlil Beri Sinyal Kabar Baik Divestasi Saham Freeport",
+      "publisher": "kontan.co.id",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdTJEWjZXZWRNRDEwOXduaDBtT05jWGZ6NkUxVTNLMzZVME5ZcmJpenV4Nk9lSHJfSmVHd18yNVRGR3hWcENDRHp2T294eHNZUENNRkFxQ3JPVHRHRGk3Zmg5UURHVzMzV2JmZUdsX2VwSzRkcnNJbXhneThsWkpLQWw4WjdEblZsUlV6OFJMRFFsazjSAYwBQVVfeXFMUFMwZlg1S2lBZDZiejRZZXpFVGdyZUxxSGxhYzZscDh2YXgtbkxtekhWUXNCbW9HSDJVZktReV9hcVFGZDJ4RWpFMU9fdUR2a2xCRGdpNEN4c0w0cjJyT2FlMzRFT3VWU2x1XzR1R1otZGtiWGRKUGZIZTJuSl9UMjJLQXVNLU5qZ0hhY1U?oc=5",
+      "tier": 2,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-19T05:44:17.000Z"
+    },
+    {
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "publisher": "TechCrunch",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQU25qRGVRVTF4UnVEQ3FiR1h4U2NiUmxLNkRyTkdjZ3I1SWhhb3NCTHk2UGQ4WDBSR1VUb28yc3c2VkwxUUhZWGwzTERrb3N1RmpXODhkSi1fanpMQnhPX25LeXI5czhKM3A3MkEyRHBJamNneHY4SUtvZEpGMUlOU3hFbDdOVlFsZEV3X2JycHdOeUpYTzh3a2dtZHhIa1hHb1BLNjVtaWZIaENJZlhsZjZn?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-19T20:05:57.000Z"
+    },
+    {
+      "title": "Pembangkit 50 MW di Bulukumba Mulai Beroperasi, Sungguminasa Menyusul",
+      "publisher": "detikFinance",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQb2tqcHNveUxWSElyWmFVRHotS25KNzVfbEVvQ3NLVTBDMGhSaTdhUVRkbXI1aEp5X3NiNUZBRkluUGwzNmpjM3lVUTlhcExYZGE2dUFfQ09fYWlCZTc1eEh5emFQTG83SWgwNXAxMWVSTWg3ejI5bUhQVVpKUTZjZVdFdmlOa3RxSlY1WmtkdmNFbEVxN2RXNTVKYzVyc0dkRFljSk5Jblhwb2pkLVp6WdIBtgFBVV95cUxOMDloR05VWmQ3QjhKVlVfSmVvLTNtWGVDV1kxSUdNSmNOenBKY1JTa3QydUk1Nm9udUxVdkQ4NE1WNFBGTTVzWUNEdFJHOW9HZndXOTdLZndVWDFtNTZSS3NXUEQ5QkFOMy0yejc1RUxGUHZyWVV5NEx3aFN0NFlwcDMwdXdUTThVb2Y1NlZXdnU3dEZQNHRyLU8yS3V1eFA3NFhHMFdOMFBEb29iUTZfcFpkTjhnUQ?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-18T06:48:07.000Z"
+    },
+    {
+      "title": "PLN Buka Peluang Pemilik Lahan Ikut Program PLTS 100 GWp, Ini Skemanya",
+      "publisher": "kontan.co.id",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOc0FweGt3QmxrYVRQS25GOG9nR0I2Slg5WFVjaU1ZWjNYVUxrNy1LM212b0lhT01pcmF6VkNhWEpqcnNUVWJvTGlkRHRySTVVbTBYNEhycy1sOFZ3ZGg2ZURNYUhJdERxMkllWFEyV1ZZcXA3aVIzV1REcjlSaXBvNllMNUZ6b21yc3dTN01IcFh1alFmRExSSmZyX3NUZVhTMjZsMjZ1TdIBoAFBVV95cUxNV0ptamY0U1VTaGxBWWIxQXg3OFIzNkFIYk0yRTFFczZfVEdZSkJvazNwdkQteHVoUnhjc1Zsc3otdVFRVE9sS0FxbW0xa0VUSUhpSlJyU1NCM0Zsbk5MNDBTNEZxT3NEZEw4QTdfYTRxT0JJRjBxamJjcW5PVk16eGFXWjY5UFpfU2xtRjk3OXViQmJ0bW5UTDB3SWRLaTRN?oc=5",
+      "tier": 2,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-19T12:59:08.000Z"
+    },
+    {
+      "title": "Bahlil Beri Sinyal Positif soal Divestasi Saham Freeport ke Pemerintah",
+      "publisher": "CNN Indonesia",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNeTVqZXJLZDBOWE9uek1EdUVaZjJNSTk0VExjak1FSXVVU21RZmhJSldKZW5zYWVCRlZ3XzBCVWdQVlVwYVZwa2RJbWQxb0RQLTc2TlFwMnczR2J5MzBuODhjN2hFUE1EcG5HTm5aeU9EcjBBS2VtOGk0MFlHRkhsMy1NOWJkNlctellVeHZhN09VWnZ1YWlpQ2pzeUtELVUzQzFLVm04UUFGSVZra3RrVDhFVmprazJTSVU2LWlrQmg1MTRqcmRpcXVabjdDd9IB0wFBVV95cUxOemRFWlhQZkhQVXdHd1AzUm1rSTJuOTZ4amN3TjI0NGduS0JWTUxZLTdZbkF6VnhzalVqcGRoUzBsdDJzRHh5dkhxV0FaXzl6NTJpbDA3U0Vpc1lyT21MSTA2YUlwak4tSEpzYTZ1MVRDSnQ2Vm4za21MT3J6VHA0MTZsaU5CN3FxSGJEVkJZX0paNklkTTM2M0w4MENjaVM1T0dCcUpjbHR0bFZodEExWURwMW9GNDE0bi1ZSkJxMjQ3d0ItS3lJYTA5Q0dyWF9ZNlk0?oc=5",
+      "tier": 2,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-18T23:44:02.000Z"
+    },
+    {
+      "title": "Anthropic Hobbles Claude’s Research Skills, Frustrating Researchers",
+      "publisher": "The Information",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQVhxSV9ObDFEa3F5My1Wa0NZYmdXa3FUZHJKRWtZY3lWWFp2YlJKUHhWc3dCakJyZ0ZGaVhkT05QMG5MUjA4azYxRHF5ZC1oR0lHTGl4d0NBY2FBV0FRUzRMelJ6Qzh1LUFFVUtPQlJvcGkyQVBtbkVjUGkyZjdvY3VXeGdhMGhSUlkzUEl0TDFlMGRNQ05fTUdhVkJ0d3Z5WTRRWnVDZUZXUQ?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-19T19:34:00.000Z"
+    },
+    {
+      "title": "HBA Desember 2026 Tembus USD136,48 per Ton, Tertinggi dalam Tiga Tahun Terakhir",
+      "publisher": "Kementerian ESDM",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZ3U4R2F5T3IzT0NxMXNTZ25mc1pDU1RTdllRNDBiVjhKQ3JFN2RXM0dSaHk0a0xRb2RPbnY4dE9JWC1PLXZZUHZKVUtZalo3bFhsUEFhVFQ4QjZxcDBGdGZpV2FjWHp5cTB3UGMtM2xKMG9ORkJvRVhibFBjdmo0T2Y3ampYN0RPQmhraTFMaTVEYmtzbUg4LXFzdVFLa052aWZ5Qm9YTk5NVnNQTW1MRWYyQ21yZkx5cHZoNWxfNW9CZV8xLURPTg?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": true,
+      "publishedAt": "2026-12-15T11:36:05.000Z"
+    },
+    {
+      "title": "As an unprecedented shock reshapes the energy world, its duration will determine the scale of the change - IEA",
+      "publisher": "IEA - International Energy Agency",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYk1Nbk91b25zX0pyZEk1WVBuM3JCZmw4VmZKaS1vQXdnX096MFc3Skl3UVN2ekNNMnRmdnhjOGoyVnFnQ05FZy04VzNnX2ZaemljQnlfUHF6NUttUU0xa0pMdDhiUzdta0lCMWhZc0Z0Q0JCSFdSWWZzcEgtY3RLU3hsekwtX1V4YndYX2ZKZlc4Tkp6NnNlb2FnN0xKUVc0QlZ4QnpOQXdPWVVjSUQ2ek1vN3pfWUNKS1lHOUJ2UVo3cktvRFpz?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": true,
+      "publishedAt": "2026-11-19T08:00:00.000Z"
+    },
+    {
+      "title": "Anthropic expands Claude safeguards on AI research",
+      "publisher": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYjFsOWpZZmhyZEVFSTVtWnRpWVZfWXNXLTRpLXktd2c5cUUweC0xOEhiSEFqTWZydzAyaS1mRzZmUXJZNDg4a3VtMmJMQmFEeUpLRmdJOUlXYzZkeVRUZWdoMWtRYVVPdkh1QVRqODZvNUJiY0llOWtmX3BCUnBtQkdkNTkzM29YMmlocUNoNzd0S0dYWUwxLURNYkFsb3hjdzZSWjNFWFZhMTA?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-19T05:19:09.000Z"
+    }
+  ],
+  "trends": [
+    {
+      "themeKey": "danantara-bumn-karya-restructuring",
+      "theme": "Danantara memangkas 512 anak dan cucu BUMN, mengklaim penghematan Rp22 triliun",
+      "occurrences": 7,
+      "firstSeen": "2026-11-21",
+      "lastSeen": "2026-12-20",
+      "status": "structural",
+      "domain": "corporate"
+    },
+    {
+      "themeKey": "ai-model-safety-frontier",
+      "theme": "Anthropic memperketat pengamanan riset Claude di tengah reaksi peneliti",
+      "occurrences": 7,
+      "firstSeen": "2026-11-21",
+      "lastSeen": "2026-12-20",
+      "status": "structural",
+      "domain": "ai"
+    },
+    {
+      "themeKey": "pln-grid-investment",
+      "theme": "PLN attaches a US$188 billion investment target to its renewables and transmission buildout",
+      "occurrences": 6,
+      "firstSeen": "2026-11-21",
+      "lastSeen": "2026-12-20",
+      "status": "structural",
+      "domain": "energy"
+    },
+    {
+      "themeKey": "indonesia-geothermal-concession-reform",
+      "theme": "IEA: permintaan batu bara global naik 2026 karena krisis Hormuz menekan harga gas",
+      "occurrences": 6,
+      "firstSeen": "2026-11-21",
+      "lastSeen": "2026-12-20",
+      "status": "structural",
+      "domain": "energy"
+    },
+    {
+      "themeKey": "pln-transmisi-investasi",
+      "theme": "PLN membidik investasi USD188 miliar untuk EBT dan transmisi",
+      "occurrences": 4,
+      "firstSeen": "2026-11-21",
+      "lastSeen": "2026-12-20",
+      "status": "structural",
+      "domain": "energy"
+    }
+  ],
+  "meta": {
+    "tierCounts": {
+      "1": 15,
+      "2": 14,
+      "3": 9
+    },
+    "candidateCount": 413,
+    "poolSize": 110,
+    "generatedAt": "2026-12-20T23:25:55.731Z",
+    "engineVersion": "2.1.0",
+    "model": "deepseek-deepseek-chat"
+  }
+}

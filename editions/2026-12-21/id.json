@@ -1,0 +1,424 @@
+{
+  "slug": "2026-12-21",
+  "date": "2026-12-21",
+  "lang": "id",
+  "title": "Anthropic Membatasi Riset Claude, PLN Mengunci Rp26,7 Triliun PLTS, Danantara Menarik Modal Luar",
+  "dek": "Tiga keputusan pada 18-20 Desember mengubah cara kerja penelitian AI, pembiayaan grid, dan struktur modal BUMN pada kuartal terakhir.",
+  "domains": [
+    "ai",
+    "energy",
+    "corporate"
+  ],
+  "summary": "Anthropic memperluas pengamanan riset pada Claude, dan reaksi peneliti maupun pesaing menunjukkan biaya kepatuhan kini menjadi variabel kompetitif. Di sisi kelistrikan, PLN mengikat PLTS 910 MWp di Bali dan Madura senilai Rp26,7 triliun sementara invokasi iklim memperkuat argumen pembangkit gas di Sumatera dan Kaltim, sehingga bauran pembangkit bergeser lebih cepat dari jadwal RUPTL. Danantara menandatangani MoU dengan Stonepeak dan SOFAZ, menandai pergeseran pembiayaan BUMN dari APBN ke mitra infrastruktur asing dan sovereign fund. Pembacaan bersama: tiga domain kini bertemu di satu kendala, yaitu kesanggupan menanggung risiko jangka panjang.",
+  "signals": [
+    {
+      "rank": 1,
+      "domain": "ai",
+      "themeKey": "ai-model-safety-frontier",
+      "entities": [
+        "Anthropic",
+        "Claude",
+        "Reuters",
+        "The Information",
+        "TechCrunch"
+      ],
+      "headline": "Anthropic memperketat pengamanan riset Claude dan memicu tuduhan anti-kompetitif",
+      "whatChanged": "Anthropic mengumumkan perluasan pengamanan atas penggunaan Claude untuk riset AI, sehari setelah itu Reuters melaporkan langkah yang sama dan The Information melaporkan peneliti mengeluh kemampuan riset Claude dibatasi. TechCrunch pada 19 Desember mengangkat pertanyaan apakah pembatasan ini untuk keselamatan atau untuk menghambat pesaing.",
+      "whyItMatters": "Ini kelanjutan langsung dari tema ai-model-safety-frontier yang sejak 21 November sudah muncul tujuh kali. Yang berubah adalah lapisan kontrolnya: pembatasan tidak lagi di tingkat kebijakan model, melainkan di tingkat kapabilitas yang bisa dipakai peneliti setiap hari. Kepatuhan menjadi fitur produk, dan biaya kepatuhan itu dipindahkan ke pengguna.",
+      "secondOrder": "Bila pembatasan kapabilitas dibaca pasar sebagai instrumen kompetitif, argumen keselamatan kehilangan sifat netralnya dan berisiko memicu reaksi regulator tentang penyalahgunaan posisi dominan di pasar model frontier. Efek lanjutannya adalah tekanan pada vendor AI untuk menerbitkan kriteria pembatasan yang dapat diaudit, karena tanpa itu setiap penyempitan akses menjadi sengketa pembuktian.",
+      "action": "Susun daftar fungsi Claude yang terdampak dan petakan ke alur kerja tim riset minggu ini. Ajukan pertanyaan tertulis ke vendor tentang kriteria pembatasan dan mekanisme banding, lalu nilai klausul perubahan kapabilitas dalam kontrak lisensi yang sedang berjalan.",
+      "strength": "material",
+      "sourceUrls": [
+        "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5",
+        "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYjFsOWpZZmhyZEVFSTVtWnRpWVZfWXNXLTRpLXktd2c5cUUweC0xOEhiSEFqTWZydzAyaS1mRzZmUXJZNDg4a3VtMmJMQmFEeUpLRmdJOUlXYzZkeVRUZWdoMWtRYVVPdkh1QVRqODZvNUJiY0llOWtmX3BCUnBtQkdkNTkzM29YMmlocUNoNzd0S0dYWUwxLURNYkFsb3hjdzZSWjNFWFZhMTA?oc=5",
+        "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQVhxSV9ObDFEa3F5My1Wa0NZYmdXa3FUZHJKRWtZY3lWWFp2YlJKUHhWc3dCakJyZ0ZGaVhkT05QMG5MUjA4azYxRHF5ZC1oR0lHTGl4d0NBY2FBV0FRUzRMelJ6Qzh1LUFFVUtPQlJvcGkyQVBtbkVjUGkyZjdvY3VXeGdhMGhSUlkzUEl0TDFlMGRNQ05fTUdhVkJ0d3Z5WTRRWnVDZUZXUQ?oc=5",
+        "https://news.google.com/rss/articles/CBMisgFBVV95cUxQU25qRGVRVTF4UnVEQ3FiR1h4U2NiUmxLNkRyTkdjZ3I1SWhhb3NCTHk2UGQ4WDBSR1VUb28yc3c2VkwxUUhZWGwzTERrb3N1RmpXODhkSi1fanpMQnhPX25LeXI5czhKM3A3MkEyRHBJamNneHY4SUtvZEpGMUlOU3hFbDdOVlFsZEV3X2JycHdOeUpYTzh3a2dtZHhIa1hHb1BLNjVtaWZIaENJZlhsZjZn?oc=5"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 4,
+        "hasPrimary": true
+      },
+      "trend": {
+        "themeKey": "ai-model-safety-frontier",
+        "status": "structural",
+        "occurrences": 8,
+        "firstSeen": "2026-11-21",
+        "spanDays": 30
+      }
+    },
+    {
+      "rank": 2,
+      "domain": "energy",
+      "themeKey": "pln-transmisi-investasi",
+      "entities": [
+        "PLN",
+        "PLTS 100 GWp",
+        "Bali",
+        "Madura"
+      ],
+      "headline": "PLN mengikat PLTS 910 MWp di Bali dan Madura dengan investasi Rp26,7 triliun",
+      "whatChanged": "PLN mengembangkan PLTS berkapasitas 910 MWp di Bali dan Madura dengan nilai investasi Rp26,7 triliun, dan membuka kesempatan pemilik lahan ikut program PLTS 100 GWp. Kedua langkah dilaporkan kontan.co.id pada 19 Desember, menyusul target investasi USD188 miliar untuk EBT dan transmisi yang diberitakan ANTARA pada hari yang sama.",
+      "whyItMatters": "Ini kelanjutan tema pln-transmisi-investasi yang sudah empat kali muncul sejak 21 November. Perubahannya terletak pada bentuk komitmen: target investasi kini diterjemahkan menjadi proyek bernama, nilai rupiah, dan skema partisipasi lahan. Skema lahan penting karena membuka pasokan lokasi tanpa pembebasan lahan penuh oleh PLN, sehingga kecepatan penambahan kapasitas ditentukan oleh jumlah pemilik lahan yang berminat.",
+      "secondOrder": "Karena kapasitas surya tersebar dan lahan menjadi kendala, titik penentu bergeser dari pembangkit ke jaringan dan penyimpanan. Pendanaan transmisi yang terpisah dari pendanaan pembangkit menjadi prasyarat, dan tanpa itu kapasitas 910 MWp berisiko menambah antrean interkoneksi alih-alih pasokan andal. Ini memperkuat argumen untuk subholding transmisi tersendiri yang selama ini baru berupa kajian.",
+      "action": "Bandingkan nilai Rp26,7 triliun untuk 910 MWp dengan biaya per MW proyek surya lain sebagai tolok ukur kewajaran. Minta penjelasan tertulis tentang kapasitas interkoneksi Bali dan Madura yang tersedia, lalu masukkan pertanyaan itu ke forum perencanaan grid berikutnya.",
+      "strength": "material",
+      "sourceUrls": [
+        "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdi1kWWprYmNoWlBsbW1JdzI1VncxV2hwRFRuRVFJOXpSYUZmZVdDWHZjZTVRS3g2N19BN2RxWFhQajhHOTRjR0RiaVVRZDRFUm9IaS1xNmFMSW94Rjk4NGZmTjhUalZ4cVh0OEFSUWNzelM3VEw3Tjg0VnQ0Tlh2REZsY0dKTS13WkEzNzNnOWhxbFBTWDA3NENFWjlNcTlESllxd3V6dU1yTjMy0gGmAUFVX3lxTE00cXpwb09kYmRLYUtMQm9WS0RKV1A5LXpzZWZ3dEJ0NVpFUlYzMTdDTTdobGNqaWw1N2F6d1R2WDZVQ054dER6WEtIUnhzSkdMLVM3NnNUdzRPc0xkaFVnWkNxczQ2NnVJM1hGN1RKejJJXzJQeXF5LXpWdXVUb2lTZW5DbXZPNmxwQ3VUNEdVdXBoTGF3YWppbVAzY2Y5WWdOQVdBc0E?oc=5",
+        "https://news.google.com/rss/articles/CBMirgFBVV95cUxNM1ZXNjZTakFFcXcwNXlQWnMwTnQyOTNIVTJvWmdKYU5udnJqZ2hnWHJudEdLNTlrdFNJRk1Ka0NOaENCclN6YldNci1WNHMwSmZFRDROS09vSVRycjR3T0t3OXFrbmdEVHVnN1l5cmpUVlR6QkNEQzhVNW5mNE9WWU51LWJsNll5d2ozbUwtSC1iaDNkSUpCZ2xpaDJ2UmlZMVVKMmhSY0lmeUlMenfSAbABQVVfeXFMTUFvMElvRF9MY00wVUpHNUFCbmgyMWZJNl9PZy1VRUhHaHB1dXJTXzU2VXhZNEVENGRyVElMbTR6aWJLWm5zUnlZM25sZVVrYXk1Ti00X00yUVdLMjgzZzRwRTNDTFMzX3Q1cm8wR0ZEd0syaHpmRExPNmppVlVLbkRfUEVIT0hRRm5ZZy1FcG1NNzlPUHF5RUItU08wNHZXVGxsY2FkWkNJR2gwTTVRSUQ?oc=5",
+        "https://news.google.com/rss/articles/CBMipwFBVV95cUxOc0FweGt3QmxrYVRQS25GOG9nR0I2Slg5WFVjaU1ZWjNYVUxrNy1LM212b0lhT01pcmF6VkNhWEpqcnNUVWJvTGlkRHRySTVVbTBYNEhycy1sOFZ3ZGg2ZURNYUhJdERxMkllWFEyV1ZZcXA3aVIzV1REcjlSaXBvNllMNUZ6b21yc3dTN01IcFh1alFmRExSSmZyX3NUZVhTMjZsMjZ1TdIBoAFBVV95cUxNV0ptamY0U1VTaGxBWWIxQXg3OFIzNkFIYk0yRTFFczZfVEdZSkJvazNwdkQteHVoUnhjc1Zsc3otdVFRVE9sS0FxbW0xa0VUSUhpSlJyU1NCM0Zsbk5MNDBTNEZxT3NEZEw4QTdfYTRxT0JJRjBxamJjcW5PVk16eGFXWjY5UFpfU2xtRjk3OXViQmJ0bW5UTDB3SWRLaTRN?oc=5"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 2,
+        "hasPrimary": false
+      },
+      "trend": {
+        "themeKey": "pln-transmisi-investasi",
+        "status": "structural",
+        "occurrences": 5,
+        "firstSeen": "2026-11-21",
+        "spanDays": 30
+      }
+    },
+    {
+      "rank": 3,
+      "domain": "energy",
+      "themeKey": "indonesia-geothermal-concession-reform",
+      "entities": [
+        "IEA",
+        "Kementerian ESDM",
+        "HBA Desember 2026",
+        "Hormuz"
+      ],
+      "headline": "IEA menyebut krisis Hormuz menaikkan permintaan batu bara global 2026",
+      "whatChanged": "IEA melaporkan permintaan batu bara global naik pada 2026 karena krisis Hormuz mendorong harga gas alam naik. Di sisi Indonesia, Kementerian ESDM mencatat HBA Desember 2026 menembus USD136,48 per ton, tertinggi dalam tiga tahun, sementara ICP November turun 18,88 persen ke USD95,11 per barel seiring meredanya ketegangan geopolitik.",
+      "whyItMatters": "Tema ini sudah muncul enam kali sejak 21 November dengan label struktural, jadi bukan lagi peristiwa melainkan kondisi yang harus diperhitungkan. Konfigurasi harganya tidak lazim: batu bara menguat karena gas mahal, sementara minyak melemah karena ketegangan mereda. Artinya keuntungan produsen batu bara tidak berasal dari permintaan global yang kuat, melainkan dari gangguan pasokan gas, sehingga jendela penerimaannya bergantung pada berapa lama krisis Hormuz bertahan.",
+      "secondOrder": "Bila krisis berakhir, harga batu bara kembali dan penerimaan negara dari royalti melemah bersamaan dengan kebutuhan belanja energi bersih yang meningkat. Pemerintah menghadapi pilihan yang tidak nyaman: memanfaatkan harga tinggi untuk membangun penyangga fiskal transisi, atau membiarkan penerimaan itu menguap karena dianggap sementara. PLTS atap di segmen industri kecil kini digambarkan sebagai peluang bisnis akibat kenaikan harga migas dan pemadaman berulang, tanda bahwa respons sudah terdorong oleh harga, bukan kebijakan.",
+      "action": "Buat skenario penerimaan royalti untuk tiga durasi krisis Hormuz yang berbeda, dan identifikasi belanja transisi yang layak dibiayai dari penerimaan tak terduga. Tinjau kelayakan proyek surya atap komersial dengan asumsi harga migas bertahan sampai pertengahan 2027.",
+      "strength": "material",
+      "sourceUrls": [
+        "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb0ZEMjhzS053UFlVU1V0U2dSUHhyNlZ1T0lLa1NTNDdnU0FIT0JnRGVucUpHRGl1ZDhla3pHcHc4MFVLN29mQUFiWGtNMllWLWV3djlaT0FuUk83eGxKanVHYVQtWTZiM1EtcTJtZkZNendubTYtbldVVmttcFdzc3ZPay1ubFY5aDUwY3FiSGNUUUt3OTUxMGV1TDdRRVJpS3pQRUdB?oc=5",
+        "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZ3U4R2F5T3IzT0NxMXNTZ25mc1pDU1RTdllRNDBiVjhKQ3JFN2RXM0dSaHk0a0xRb2RPbnY4dE9JWC1PLXZZUHZKVUtZalo3bFhsUEFhVFQ4QjZxcDBGdGZpV2FjWHp5cTB3UGMtM2xKMG9ORkJvRVhibFBjdmo0T2Y3ampYN0RPQmhraTFMaTVEYmtzbUg4LXFzdVFLa052aWZ5Qm9YTk5NVnNQTW1MRWYyQ21yZkx5cHZoNWxfNW9CZV8xLURPTg?oc=5",
+        "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQdjJwblVBbUItT3A3ei14bkVLaU9zR0p0YkhLbkRFSGpUUTg5b3g3NFFaMDBIemw3OTYySFc2cWZ3TVY5NkFVbWp2empBMlJsVVVIUTg5ZklFRUl3MFZMUjFlcGE0ajQzQmtMTVFJWmFnVVhvQ3YyUjdKZ1dHbnZHaEtadkwtZFVncjRPRnRibVNkUWFvZ2xWUVMzZktBRHFVNC1hdnhhNFRCbEhJQlJrbHEyREJLWmtUdEctTUk1STcta3dhVzdFd3ZFUHA3MkpYcDdFX0dNcmRJTnBSQ0VQbQ?oc=5"
+      ],
+      "secondOrderUrls": [
+        "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUi1GZmk0Y3dhZ3daRGJlQ1RhOFA2LTlvNzZIblJIbXdnNUpFUFphNlQtTVFpVWNUNW1CNzZ2aFktUEkzZV80X2lwRl9yNnNlZzM0Z2VQYWZScUlseHY2elhOU1ZKTlMxQVhGcUlmQnJta1ItMmRYRXM4WDhUSzNodXpSaG1aTWNOSVRRQkJmVHBvMFo4SUlCMEJ3WDZoeUk2LUFNbVpVbHozTnRNRVlaaE5Qdw?oc=5"
+      ],
+      "corroboration": {
+        "publishers": 2,
+        "hasPrimary": true
+      },
+      "trend": {
+        "themeKey": "indonesia-geothermal-concession-reform",
+        "status": "structural",
+        "occurrences": 7,
+        "firstSeen": "2026-11-21",
+        "spanDays": 30
+      }
+    },
+    {
+      "rank": 4,
+      "domain": "corporate",
+      "themeKey": "danantara-bumn-karya-restructuring",
+      "entities": [
+        "Danantara Indonesia",
+        "Stonepeak",
+        "SOFAZ"
+      ],
+      "headline": "Danantara menandatangani MoU infrastruktur dengan Stonepeak dan kemitraan investasi dengan SOFAZ",
+      "whatChanged": "Danantara Indonesia menandatangani MoU infrastruktur dengan Stonepeak pada 3 Desember dan menjalin kemitraan investasi strategis dengan SOFAZ pada 7 Desember, keduanya diumumkan melalui situs Danantara. Langkah ini berjalan bersamaan dengan program pemangkasan 512 anak dan cucu BUMN yang diklaim menghemat Rp22 triliun.",
+      "whyItMatters": "Tema ini berstatus struktural dengan tujuh kemunculan sejak 21 November. Yang baru adalah arus modalnya: pemangkasan berjalan di dalam sementara mitra luar, yaitu pengelola infrastruktur global dan dana kekayaan negara asing, langsung masuk sebagai mitra tingkat induk. Struktur modal BUMN bergeser dari penyertaan negara ke co-investment bersama pihak asing.",
+      "secondOrder": "Bila mitra asing masuk pada tingkat holding, prioritas investasi dan disiplin pengembalian ditetapkan di forum yang tidak tunduk pada mekanisme pengawasan anggaran negara. Akibat lanjutannya, akuntabilitas proyek strategis bergeser dari pembahasan APBN ke perjanjian investor, sehingga kualitas tata kelola holding menjadi kunci sektor setelah pemangkasan selesai. Tekanan tata kelola BUMN sebagai sorotan publik memperkuat kebutuhan ini.",
+      "action": "Minta salinan kerangka MoU, termasuk persyaratan pengembalian minimum dan hak veto, dan petakan komitmen modal tiap mitra. Tinjau apakah mekanisme persetujuan proyek strategis masih berada di tangan negara atau telah berpindah ke perjanjian investor.",
+      "strength": "emerging",
+      "sourceUrls": [
+        "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYW1ZbXJtNjJ6Tmd2LVlsRlhfTVB1UGtpVVFHSG1kcFBEQm9jdl9BZ19Vekc3WXc4d0hRa3dLcFdiRTJxTWFvU181cFlfM3Eta3Azc2V4ODQ5cTQ3NGdwVHRIVlRUclBROUZtbFY1bzZraF9oczNuTnhIemJwVE44VGdfVTZzaFY4cmFNamZ0LVJBQVNTVnlETkFxTElqWjM5bzJlZ2FPYw?oc=5",
+        "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNakJhNlZGNEg1Y2p3cXBsLUFBMDVoTGNOdFpkSjdOTHBTb1NzNjluaUJCVnNsSEViNXN0WGs0RjA5YUJpRWR2LVdwWEh6VW5TVXFXOGthdG1oUEhOTXNJcHNSOVFRTnpPZ3pWYXVFTWVSV3VaQW5LcUlYSmdONF84REcwODdscGxYWFF6X0JVX0l2MDk2WG1JalRJeXZfOUdOY2ZEbFpWNWxLZw?oc=5"
+      ],
+      "secondOrderUrls": [
+        "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTkFIYWlVdFZ1RDdkbndGZE15Y24wUXo3LVA3MlZJYmJEZmxhbXlUeGFzbmpFRzMteEd5Sm1QaTVKaC0tWmlZRXFiRENQR3Fqamp4Q0dqaU1wOWhtcmgzN3d5cWlkal9yZzh3ZURWZmFvQUtoanlNSjdFLXkzallQTWVxR0otY1FKaS00Q3FzVnJnXzdjckEtVUlzTEMxR2RWV0FDODIxejRnU29Odnk1TEM2Y9IBrAFBVV95cUxPX0tIdEZqODBmOUsyQU8zUUFVSDk4RF9oV0pGeDh1NThyTEhtZ3RaMjY0S2hxaGNVQjNiNExvT3JYNnFwaE5zcDdpNGsxUjI5LVZyRWJwT1JVUW5IY2Jka3BXZG5seVlIM2p0S2pGU1lOMWRBRUxDTk1xRjBpdjNHWWc3b25WS2hDdXhtQ3hqb01FX3RjcmpDQlViLXR5VEt1Rm1LYWtmdXdreGZ5?oc=5"
+      ],
+      "corroboration": {
+        "publishers": 1,
+        "hasPrimary": true
+      },
+      "trend": {
+        "themeKey": "danantara-bumn-karya-restructuring",
+        "status": "structural",
+        "occurrences": 8,
+        "firstSeen": "2026-11-21",
+        "spanDays": 30
+      }
+    },
+    {
+      "rank": 5,
+      "domain": "energy",
+      "themeKey": "nuclear-ai-datacenter-power",
+      "entities": [
+        "Bulukumba",
+        "Sungguminasa",
+        "PLN EPI",
+        "PLN"
+      ],
+      "headline": "Pembangkit 50 MW Bulukumba mulai beroperasi, Sungguminasa menyusul",
+      "whatChanged": "Pembangkit 50 MW di Bulukumba dilaporkan mulai beroperasi dan Pembangkit Sungguminasa beroperasi menyusul, menurut detikFinance pada 18 Desember. Pada periode yang sama PLN EPI mengamankan pasokan gas 142 BBTUD untuk pembangkit di Sumatera, Batam, dan Kaltim, dan NegraDC menyiapkan energi bagi ekspansi data center 200 MW bersama PLN.",
+      "whyItMatters": "Ini kelanjutan tema nuclear-ai-datacenter-power yang sudah empat kali muncul sejak 22 November. Perubahannya adalah peralihan dari rencana ke operasi: kapasitas mulai masuk, dan pasokan gas untuk pembangkit di tiga wilayah diamankan pada periode yang sama. Beban data center kini menjadi alasan eksplisit untuk pengadaan listrik dengan kontrak jangka panjang.",
+      "secondOrder": "Bila beban data center dikontrakkan langsung dengan pasokan listrik khusus, permintaan listrik tumbuh di luar proyeksi RUPTL dan tarif industri kecil serta rumah tangga berpotensi menanggung selisihnya. Mekanisme siapa yang memikul biaya intermitensi dan penyesuaian tarif menjadi persoalan yang muncul sebelum kapasitasnya dibangun perlu ditetapkan.",
+      "action": "Minta skema kontrak pasokan untuk beban data center, termasuk siapa menanggung selisih antara kapasitas terpasang dan pemakaian nyata. Tinjau implikasinya pada tarif PLN sebelum keputusan kapasitas data center berikutnya diambil.",
+      "strength": "actionable",
+      "sourceUrls": [
+        "https://news.google.com/rss/articles/CBMisAFBVV95cUxQb2tqcHNveUxWSElyWmFVRHotS25KNzVfbEVvQ3NLVTBDMGhSaTdhUVRkbXI1aEp5X3NiNUZBRkluUGwzNmpjM3lVUTlhcExYZGE2dUFfQ09fYWlCZTc1eEh5emFQTG83SWgwNXAxMWVSTWg3ejI5bUhQVVpKUTZjZVdFdmlOa3RxSlY1WmtkdmNFbEVxN2RXNTVKYzVyc0dkRFljSk5Jblhwb2pkLVp6WdIBtgFBVV95cUxOMDloR05VWmQ3QjhKVlVfSmVvLTNtWGVDV1kxSUdNSmNOenBKY1JTa3QydUk1Nm9udUxVdkQ4NE1WNFBGTTVzWUNEdFJHOW9HZndXOTdLZndVWDFtNTZSS3NXUEQ5QkFOMy0yejc1RUxGUHZyWVV5NEx3aFN0NFlwcDMwdXdUTThVb2Y1NlZXdnU3dEZQNHRyLU8yS3V1eFA3NFhHMFdOMFBEb29iUTZfcFpkTjhnUQ?oc=5",
+        "https://news.google.com/rss/articles/CBMiugFBVV95cUxNX3JHWkJZYWFOM184ZWNpRXJUVHI5MjhrRldzYi1NSVh1V1B5dDdLZGVvUzdqWXFvcjZ5RnR2RG5XVFBEWTZjcnBxTGZyUEJzWkNmN21zdmk1WXlZeTZGNjBBQ1NsWG1mSWxDaG5ETExYWmdNXzBCVWE4MkMwaDBla0FUMFhVbFBKdm40bzVmU0hDR2ZPZTRLQ2hqQ0xneDN0UjNscjZmVTdIdDljYXdrOGdxbHViTlF5WXfSAbMBQVVfeXFMTWNxcnJfaHZWbXoyaUVFZDlpTEFPYnNhcVoyNnBrSXNLcXVDenB6cmxRc3BlOHM1TWJ6bjUwR3pfS1VremVLdERNd3dFZU1iR00wY0xPUGZJQl9GaDFVRlJrd2dKTm40ZWRIaHRVR2o2OG9uSl93aGgzYW5pTHc3N0dBQVJwOTJob0pOZHAyc29JYTMzLXE5RmZVYnpqbnZkOTZXVGF5NkZ1MVFiSklESWV0dEE?oc=5",
+        "https://bisnis.tempo.co/read/2117494/neutradc-gandeng-pln-siapkan-energi-untuk-ekspansi-data-center-200-mw"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 3,
+        "hasPrimary": false
+      },
+      "trend": {
+        "themeKey": "nuclear-ai-datacenter-power",
+        "status": "structural",
+        "occurrences": 5,
+        "firstSeen": "2026-11-22",
+        "spanDays": 29
+      }
+    }
+  ],
+  "watchNext": [
+    {
+      "item": "Respons regulator dan pesaing atas pembatasan riset Claude",
+      "dueDate": "2027-01-15"
+    },
+    {
+      "item": "Pembaruan RUPTL dan ketersediaan interkoneksi untuk PLTS Bali dan Madura",
+      "dueDate": "2027-01-31"
+    },
+    {
+      "item": "Durasi krisis Hormuz dan dampaknya pada HBA serta penerimaan royalti",
+      "dueDate": "2027-02-28"
+    },
+    {
+      "item": "Rincian komitmen modal Danantara dengan Stonepeak dan SOFAZ",
+      "dueDate": "2027-01-20"
+    },
+    {
+      "item": "Skema tarif untuk beban data center dan pasokan listriknya",
+      "dueDate": "2027-02-15"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Expanding our safeguards on AI research",
+      "publisher": "Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": true,
+      "publishedAt": "2026-12-19T01:45:19.000Z"
+    },
+    {
+      "title": "Global coal demand rises in 2026 as Hormuz crisis pushes up natural gas prices - IEA",
+      "publisher": "IEA - International Energy Agency",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb0ZEMjhzS053UFlVU1V0U2dSUHhyNlZ1T0lLa1NTNDdnU0FIT0JnRGVucUpHRGl1ZDhla3pHcHc4MFVLN29mQUFiWGtNMllWLWV3djlaT0FuUk83eGxKanVHYVQtWTZiM1EtcTJtZkZNendubTYtbldVVmttcFdzc3ZPay1ubFY5aDUwY3FiSGNUUUt3OTUxMGV1TDdRRVJpS3pQRUdB?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": true,
+      "publishedAt": "2026-12-17T06:00:00.000Z"
+    },
+    {
+      "title": "PLN membidik investasi 188 miliar dolar AS kembangkan EBT-transmisi",
+      "publisher": "ANTARA News",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNM1ZXNjZTakFFcXcwNXlQWnMwTnQyOTNIVTJvWmdKYU5udnJqZ2hnWHJudEdLNTlrdFNJRk1Ka0NOaENCclN6YldNci1WNHMwSmZFRDROS09vSVRycjR3T0t3OXFrbmdEVHVnN1l5cmpUVlR6QkNEQzhVNW5mNE9WWU51LWJsNll5d2ozbUwtSC1iaDNkSUpCZ2xpaDJ2UmlZMVVKMmhSY0lmeUlMenfSAbABQVVfeXFMTUFvMElvRF9MY00wVUpHNUFCbmgyMWZJNl9PZy1VRUhHaHB1dXJTXzU2VXhZNEVENGRyVElMbTR6aWJLWm5zUnlZM25sZVVrYXk1Ti00X00yUVdLMjgzZzRwRTNDTFMzX3Q1cm8wR0ZEd0syaHpmRExPNmppVlVLbkRfUEVIT0hRRm5ZZy1FcG1NNzlPUHF5RUItU08wNHZXVGxsY2FkWkNJR2gwTTVRSUQ?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-19T05:15:00.000Z"
+    },
+    {
+      "title": "Tata Kelola BUMN Jadi Sorotan, Pertamina Perkuat Pengawasan Internal Perusahaan",
+      "publisher": "kontan.co.id",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTkFIYWlVdFZ1RDdkbndGZE15Y24wUXo3LVA3MlZJYmJEZmxhbXlUeGFzbmpFRzMteEd5Sm1QaTVKaC0tWmlZRXFiRENQR3Fqamp4Q0dqaU1wOWhtcmgzN3d5cWlkal9yZzh3ZURWZmFvQUtoanlNSjdFLXkzallQTWVxR0otY1FKaS00Q3FzVnJnXzdjckEtVUlzTEMxR2RWV0FDODIxejRnU29Odnk1TEM2Y9IBrAFBVV95cUxPX0tIdEZqODBmOUsyQU8zUUFVSDk4RF9oV0pGeDh1NThyTEhtZ3RaMjY0S2hxaGNVQjNiNExvT3JYNnFwaE5zcDdpNGsxUjI5LVZyRWJwT1JVUW5IY2Jka3BXZG5seVlIM2p0S2pGU1lOMWRBRUxDTk1xRjBpdjNHWWc3b25WS2hDdXhtQ3hqb01FX3RjcmpDQlViLXR5VEt1Rm1LYWtmdXdreGZ5?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-09T08:00:00.000Z"
+    },
+    {
+      "title": "PLN Kembangkan PLTS 910 MWp di Bali-Madura, Investasi Capai Rp 26,7 Triliun",
+      "publisher": "kontan.co.id",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdi1kWWprYmNoWlBsbW1JdzI1VncxV2hwRFRuRVFJOXpSYUZmZVdDWHZjZTVRS3g2N19BN2RxWFhQajhHOTRjR0RiaVVRZDRFUm9IaS1xNmFMSW94Rjk4NGZmTjhUalZ4cVh0OEFSUWNzelM3VEw3Tjg0VnQ0Tlh2REZsY0dKTS13WkEzNzNnOWhxbFBTWDA3NENFWjlNcTlESllxd3V6dU1yTjMy0gGmAUFVX3lxTE00cXpwb09kYmRLYUtMQm9WS0RKV1A5LXpzZWZ3dEJ0NVpFUlYzMTdDTTdobGNqaWw1N2F6d1R2WDZVQ054dER6WEtIUnhzSkdMLVM3NnNUdzRPc0xkaFVnWkNxczQ2NnVJM1hGN1RKejJJXzJQeXF5LXpWdXVUb2lTZW5DbXZPNmxwQ3VUNEdVdXBoTGF3YWppbVAzY2Y5WWdOQVdBc0E?oc=5",
+      "tier": 2,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-20T10:25:25.000Z"
+    },
+    {
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "publisher": "TechCrunch",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQU25qRGVRVTF4UnVEQ3FiR1h4U2NiUmxLNkRyTkdjZ3I1SWhhb3NCTHk2UGQ4WDBSR1VUb28yc3c2VkwxUUhZWGwzTERrb3N1RmpXODhkSi1fanpMQnhPX25LeXI5czhKM3A3MkEyRHBJamNneHY4SUtvZEpGMUlOU3hFbDdOVlFsZEV3X2JycHdOeUpYTzh3a2dtZHhIa1hHb1BLNjVtaWZIaENJZlhsZjZn?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-19T20:05:57.000Z"
+    },
+    {
+      "title": "Pembangkit 50 MW di Bulukumba Mulai Beroperasi, Sungguminasa Menyusul",
+      "publisher": "detikFinance",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQb2tqcHNveUxWSElyWmFVRHotS25KNzVfbEVvQ3NLVTBDMGhSaTdhUVRkbXI1aEp5X3NiNUZBRkluUGwzNmpjM3lVUTlhcExYZGE2dUFfQ09fYWlCZTc1eEh5emFQTG83SWgwNXAxMWVSTWg3ejI5bUhQVVpKUTZjZVdFdmlOa3RxSlY1WmtkdmNFbEVxN2RXNTVKYzVyc0dkRFljSk5Jblhwb2pkLVp6WdIBtgFBVV95cUxOMDloR05VWmQ3QjhKVlVfSmVvLTNtWGVDV1kxSUdNSmNOenBKY1JTa3QydUk1Nm9udUxVdkQ4NE1WNFBGTTVzWUNEdFJHOW9HZndXOTdLZndVWDFtNTZSS3NXUEQ5QkFOMy0yejc1RUxGUHZyWVV5NEx3aFN0NFlwcDMwdXdUTThVb2Y1NlZXdnU3dEZQNHRyLU8yS3V1eFA3NFhHMFdOMFBEb29iUTZfcFpkTjhnUQ?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-18T06:48:07.000Z"
+    },
+    {
+      "title": "PLN Buka Peluang Pemilik Lahan Ikut Program PLTS 100 GWp, Ini Skemanya",
+      "publisher": "kontan.co.id",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOc0FweGt3QmxrYVRQS25GOG9nR0I2Slg5WFVjaU1ZWjNYVUxrNy1LM212b0lhT01pcmF6VkNhWEpqcnNUVWJvTGlkRHRySTVVbTBYNEhycy1sOFZ3ZGg2ZURNYUhJdERxMkllWFEyV1ZZcXA3aVIzV1REcjlSaXBvNllMNUZ6b21yc3dTN01IcFh1alFmRExSSmZyX3NUZVhTMjZsMjZ1TdIBoAFBVV95cUxNV0ptamY0U1VTaGxBWWIxQXg3OFIzNkFIYk0yRTFFczZfVEdZSkJvazNwdkQteHVoUnhjc1Zsc3otdVFRVE9sS0FxbW0xa0VUSUhpSlJyU1NCM0Zsbk5MNDBTNEZxT3NEZEw4QTdfYTRxT0JJRjBxamJjcW5PVk16eGFXWjY5UFpfU2xtRjk3OXViQmJ0bW5UTDB3SWRLaTRN?oc=5",
+      "tier": 2,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-19T12:59:08.000Z"
+    },
+    {
+      "title": "Anthropic Hobbles Claude’s Research Skills, Frustrating Researchers",
+      "publisher": "The Information",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQVhxSV9ObDFEa3F5My1Wa0NZYmdXa3FUZHJKRWtZY3lWWFp2YlJKUHhWc3dCakJyZ0ZGaVhkT05QMG5MUjA4azYxRHF5ZC1oR0lHTGl4d0NBY2FBV0FRUzRMelJ6Qzh1LUFFVUtPQlJvcGkyQVBtbkVjUGkyZjdvY3VXeGdhMGhSUlkzUEl0TDFlMGRNQ05fTUdhVkJ0d3Z5WTRRWnVDZUZXUQ?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-19T19:34:00.000Z"
+    },
+    {
+      "title": "HBA Desember 2026 Tembus USD136,48 per Ton, Tertinggi dalam Tiga Tahun Terakhir",
+      "publisher": "Kementerian ESDM",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZ3U4R2F5T3IzT0NxMXNTZ25mc1pDU1RTdllRNDBiVjhKQ3JFN2RXM0dSaHk0a0xRb2RPbnY4dE9JWC1PLXZZUHZKVUtZalo3bFhsUEFhVFQ4QjZxcDBGdGZpV2FjWHp5cTB3UGMtM2xKMG9ORkJvRVhibFBjdmo0T2Y3ampYN0RPQmhraTFMaTVEYmtzbUg4LXFzdVFLa052aWZ5Qm9YTk5NVnNQTW1MRWYyQ21yZkx5cHZoNWxfNW9CZV8xLURPTg?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": true,
+      "publishedAt": "2026-12-15T11:36:05.000Z"
+    },
+    {
+      "title": "Danantara dan SOFAZ Jalin Kemitraan Investasi Strategis",
+      "publisher": "Danantara Indonesia",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYW1ZbXJtNjJ6Tmd2LVlsRlhfTVB1UGtpVVFHSG1kcFBEQm9jdl9BZ19Vekc3WXc4d0hRa3dLcFdiRTJxTWFvU181cFlfM3Eta3Azc2V4ODQ5cTQ3NGdwVHRIVlRUclBROUZtbFY1bzZraF9oczNuTnhIemJwVE44VGdfVTZzaFY4cmFNamZ0LVJBQVNTVnlETkFxTElqWjM5bzJlZ2FPYw?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": true,
+      "publishedAt": "2026-12-07T08:00:00.000Z"
+    },
+    {
+      "title": "PLN EPI Amankan Pasokan Gas 142 BBTUD untuk Pembangkit di Sumatera, Batam, dan Kaltim",
+      "publisher": "kontan.co.id",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNX3JHWkJZYWFOM184ZWNpRXJUVHI5MjhrRldzYi1NSVh1V1B5dDdLZGVvUzdqWXFvcjZ5RnR2RG5XVFBEWTZjcnBxTGZyUEJzWkNmN21zdmk1WXlZeTZGNjBBQ1NsWG1mSWxDaG5ETExYWmdNXzBCVWE4MkMwaDBla0FUMFhVbFBKdm40bzVmU0hDR2ZPZTRLQ2hqQ0xneDN0UjNscjZmVTdIdDljYXdrOGdxbHViTlF5WXfSAbMBQVVfeXFMTWNxcnJfaHZWbXoyaUVFZDlpTEFPYnNhcVoyNnBrSXNLcXVDenB6cmxRc3BlOHM1TWJ6bjUwR3pfS1VremVLdERNd3dFZU1iR00wY0xPUGZJQl9GaDFVRlJrd2dKTm40ZWRIaHRVR2o2OG9uSl93aGgzYW5pTHc3N0dBQVJwOTJob0pOZHAyc29JYTMzLXE5RmZVYnpqbnZkOTZXVGF5NkZ1MVFiSklESWV0dEE?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-16T04:59:01.000Z"
+    },
+    {
+      "title": "NeutraDC Gandeng PLN Siapkan Energi untuk Ekspansi Data Center 200 MW",
+      "publisher": "Tempo",
+      "url": "https://bisnis.tempo.co/read/2117494/neutradc-gandeng-pln-siapkan-energi-untuk-ekspansi-data-center-200-mw",
+      "tier": 2,
+      "primary": false,
+      "publishedAt": "2026-08-14T07:04:39.000Z"
+    },
+    {
+      "title": "Anthropic expands Claude safeguards on AI research",
+      "publisher": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYjFsOWpZZmhyZEVFSTVtWnRpWVZfWXNXLTRpLXktd2c5cUUweC0xOEhiSEFqTWZydzAyaS1mRzZmUXJZNDg4a3VtMmJMQmFEeUpLRmdJOUlXYzZkeVRUZWdoMWtRYVVPdkh1QVRqODZvNUJiY0llOWtmX3BCUnBtQkdkNTkzM29YMmlocUNoNzd0S0dYWUwxLURNYkFsb3hjdzZSWjNFWFZhMTA?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-19T05:19:09.000Z"
+    },
+    {
+      "title": "ICP November 2026 Turun 18,88 Persen ke US$95,11 per Barel seiring Meredanya Ketegangan Geopolitik",
+      "publisher": "Kementerian ESDM",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQdjJwblVBbUItT3A3ei14bkVLaU9zR0p0YkhLbkRFSGpUUTg5b3g3NFFaMDBIemw3OTYySFc2cWZ3TVY5NkFVbWp2empBMlJsVVVIUTg5ZklFRUl3MFZMUjFlcGE0ajQzQmtMTVFJWmFnVVhvQ3YyUjdKZ1dHbnZHaEtadkwtZFVncjRPRnRibVNkUWFvZ2xWUVMzZktBRHFVNC1hdnhhNFRCbEhJQlJrbHEyREJLWmtUdEctTUk1STcta3dhVzdFd3ZFUHA3MkpYcDdFX0dNcmRJTnBSQ0VQbQ?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": true,
+      "publishedAt": "2026-12-14T13:07:40.000Z"
+    },
+    {
+      "title": "Danantara dan Stonepeak Tandatangani MoU Infrastruktur",
+      "publisher": "Danantara Indonesia",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNakJhNlZGNEg1Y2p3cXBsLUFBMDVoTGNOdFpkSjdOTHBTb1NzNjluaUJCVnNsSEViNXN0WGs0RjA5YUJpRWR2LVdwWEh6VW5TVXFXOGthdG1oUEhOTXNJcHNSOVFRTnpPZ3pWYXVFTWVSV3VaQW5LcUlYSmdONF84REcwODdscGxYWFF6X0JVX0l2MDk2WG1JalRJeXZfOUdOY2ZEbFpWNWxLZw?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": true,
+      "publishedAt": "2026-12-03T08:00:00.000Z"
+    },
+    {
+      "title": "Xurya Catat Kenaikan Permintaan PLTS Efek Kenaikan Harga Migas",
+      "publisher": "Bisnis.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUi1GZmk0Y3dhZ3daRGJlQ1RhOFA2LTlvNzZIblJIbXdnNUpFUFphNlQtTVFpVWNUNW1CNzZ2aFktUEkzZV80X2lwRl9yNnNlZzM0Z2VQYWZScUlseHY2elhOU1ZKTlMxQVhGcUlmQnJta1ItMmRYRXM4WDhUSzNodXpSaG1aTWNOSVRRQkJmVHBvMFo4SUlCMEJ3WDZoeUk2LUFNbVpVbHozTnRNRVlaaE5Qdw?oc=5",
+      "tier": 2,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-19T06:11:49.000Z"
+    }
+  ],
+  "trends": [
+    {
+      "themeKey": "danantara-bumn-karya-restructuring",
+      "theme": "Danantara memangkas 512 anak dan cucu BUMN, mengklaim penghematan Rp22 triliun",
+      "occurrences": 7,
+      "firstSeen": "2026-11-21",
+      "lastSeen": "2026-12-20",
+      "status": "structural",
+      "domain": "corporate"
+    },
+    {
+      "themeKey": "ai-model-safety-frontier",
+      "theme": "Anthropic memperketat pengamanan riset Claude di tengah reaksi peneliti",
+      "occurrences": 7,
+      "firstSeen": "2026-11-21",
+      "lastSeen": "2026-12-20",
+      "status": "structural",
+      "domain": "ai"
+    },
+    {
+      "themeKey": "pln-grid-investment",
+      "theme": "PLN attaches a US$188 billion investment target to its renewables and transmission buildout",
+      "occurrences": 6,
+      "firstSeen": "2026-11-21",
+      "lastSeen": "2026-12-20",
+      "status": "structural",
+      "domain": "energy"
+    },
+    {
+      "themeKey": "indonesia-geothermal-concession-reform",
+      "theme": "IEA: permintaan batu bara global naik 2026 karena krisis Hormuz menekan harga gas",
+      "occurrences": 6,
+      "firstSeen": "2026-11-21",
+      "lastSeen": "2026-12-20",
+      "status": "structural",
+      "domain": "energy"
+    },
+    {
+      "themeKey": "pln-transmisi-investasi",
+      "theme": "PLN membidik investasi USD188 miliar untuk EBT dan transmisi",
+      "occurrences": 4,
+      "firstSeen": "2026-11-21",
+      "lastSeen": "2026-12-20",
+      "status": "structural",
+      "domain": "energy"
+    }
+  ],
+  "meta": {
+    "tierCounts": {
+      "1": 15,
+      "2": 14,
+      "3": 9
+    },
+    "candidateCount": 413,
+    "poolSize": 110,
+    "generatedAt": "2026-12-20T23:25:47.762Z",
+    "engineVersion": "2.1.0",
+    "model": "deepseek-deepseek-chat"
+  }
+}
