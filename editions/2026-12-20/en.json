@@ -1,0 +1,398 @@
+{
+  "slug": "2026-12-20",
+  "date": "2026-12-20",
+  "lang": "en",
+  "title": "Anthropic curbs research access as PLN prices a US$188bn grid and Danantara cuts 512 subsidiaries",
+  "dek": "Two primary-sourced fronts moved at once: frontier labs are re-drawing who may run AI research on their models, and Indonesia's state electricity and holding structures are being re-priced.",
+  "domains": [
+    "ai",
+    "energy",
+    "corporate"
+  ],
+  "summary": "Anthropic expanded safeguards on AI research, corroborated by its own announcement and Reuters, after reporting that it restricts Claude's research capabilities; the competitive and oversight consequences are unsettled. PLN put a US$188 billion figure on its renewables and transmission buildout, and separately cast itself as a transmission developer of scale. BPK's audit scope for Danantara is being read narrowly in a new Republika piece on the gap between reported profit and investment returns, which matters more than the profit headline. Danantara's cut of 512 subsidiaries toward Rp22 trillion in savings reframes the holding as a portfolio operator. On the constraint side, Reuters reported Nscale halted work on an Anthropic data center and IEA found coal demand rising as the Hormuz crisis lifts gas prices. Together the grid and the funding chain around AI infrastructure are the same subject viewed twice.",
+  "signals": [
+    {
+      "rank": 1,
+      "domain": "ai",
+      "themeKey": "ai-model-safety-frontier",
+      "entities": [
+        "Anthropic",
+        "Claude",
+        "Reuters",
+        "TechCrunch",
+        "The Information"
+      ],
+      "headline": "Anthropic expands Claude safeguards on AI research, and researchers say capability is being curtailed",
+      "whatChanged": "Anthropic announced expanded safeguards on AI research on 2026-12-19, corroborated by Reuters the same day. The Information reported that Claude's research skills have been restricted and that researchers are frustrated; TechCrunch framed the question as safety versus limiting competitors. Anthropic separately published a methodology for measuring human oversight of agent-mediated AI research, tracking how often researchers can identify decisions Codex makes when designing experiments.",
+      "whyItMatters": "This continues the ai-model-safety-frontier thread, now at seven mentions in thirty days. The accumulation has shifted the question: the pattern is no longer whether labs publish safety policies, it is that the same labs are now gatekeepers of who may use frontier models for research at all, and whether restriction notices are legible to the users affected. A lab measuring oversight of agents while restricting research access is pricing trust in two directions at once.",
+      "secondOrder": "If capability restrictions become an ordinary product parameter, procurement and evaluation for research-intensive institutions turns into a compliance function: buyers will need to document permissible-use exclusions, retain fallback models, and test whether guardrails degrade benchmark comparability. Competitive pressure will run the other way, since a lab that restricts research invites substitution by less constrained providers.",
+      "action": "Before renewing any frontier-model contract for research or analytics work, ask the vendor in writing which capability tiers are subject to research restrictions, whether those restrictions can change without notice, and what degradation the buyer can observe and measure.",
+      "strength": "actionable",
+      "sourceUrls": [
+        "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5",
+        "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYjFsOWpZZmhyZEVFSTVtWnRpWVZfWXNXLTRpLXktd2c5cUUweC0xOEhiSEFqTWZydzAyaS1mRzZmUXJZNDg4a3VtMmJMQmFEeUpLRmdJOUlXYzZkeVRUZWdoMWtRYVVPdkh1QVRqODZvNUJiY0llOWtmX3BCUnBtQkdkNTkzM29YMmlocUNoNzd0S0dYWUwxLURNYkFsb3hjdzZSWjNFWFZhMTA?oc=5",
+        "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQVhxSV9ObDFEa3F5My1Wa0NZYmdXa3FUZHJKRWtZY3lWWFp2YlJKUHhWc3dCakJyZ0ZGaVhkT05QMG5MUjA4azYxRHF5ZC1oR0lHTGl4d0NBY2FBV0FRUzRMelJ6Qzh1LUFFVUtPQlJvcGkyQVBtbkVjUGkyZjdvY3VXeGdhMGhSUlkzUEl0TDFlMGRNQ05fTUdhVkJ0d3Z5WTRRWnVDZUZXUQ?oc=5",
+        "https://news.google.com/rss/articles/CBMisgFBVV95cUxQU25qRGVRVTF4UnVEQ3FiR1h4U2NiUmxLNkRyTkdjZ3I1SWhhb3NCTHk2UGQ4WDBSR1VUb28yc3c2VkwxUUhZWGwzTERrb3N1RmpXODhkSi1fanpMQnhPX25LeXI5czhKM3A3MkEyRHBJamNneHY4SUtvZEpGMUlOU3hFbDdOVlFsZEV3X2JycHdOeUpYTzh3a2dtZHhIa1hHb1BLNjVtaWZIaENJZlhsZjZn?oc=5"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 4,
+        "hasPrimary": true
+      },
+      "trend": {
+        "themeKey": "ai-model-safety-frontier",
+        "status": "structural",
+        "occurrences": 8,
+        "firstSeen": "2026-11-20",
+        "spanDays": 30
+      }
+    },
+    {
+      "rank": 2,
+      "domain": "energy",
+      "themeKey": "pln-grid-investment",
+      "entities": [
+        "PLN",
+        "PLN Batam",
+        "PLTGU Batam #2"
+      ],
+      "headline": "PLN attaches a US$188 billion investment target to its renewables and transmission buildout",
+      "whatChanged": "ANTARA reported PLN is targeting US$188 billion of investment to develop renewable energy and transmission. On the same day, kontan reported PLN is opening its 100 GWp solar program to landowners, and detikFinance reported PLN Batam signed a Rp3.64 trillion contract for the 150 MW PLTGU Batam #2 gas and steam plant.",
+      "whyItMatters": "This continues the pln-grid-investment thread, sixth mention in thirty days. The accumulation now implies that PLN's capital program is no longer describable as generation procurement: financing structure, land access, and gas backup are being locked in the same week, which is what a program built around a fixed capacity target looks like when the binding constraint is bankability rather than megawatts.",
+      "secondOrder": "A figure this size effectively sets the national investment queue; once US$188 billion is in the public record, every subsequent per-MW cost, land deal, and contract award becomes comparable against it. The likely consequence is pressure to show disbursement on schedule, which pushes projects toward structures that can be signed quickly (known-technology gas, landowner-participation solar) and away from schemes needing long permitting or new offtake design.",
+      "action": "Build a two-column tracker this week: the target's stated components (renewables, transmission, gas) against signed contracts such as PLTGU Batam #2, and note for each item the financing party, land status, and expected commissioning quarter.",
+      "strength": "material",
+      "sourceUrls": [
+        "https://news.google.com/rss/articles/CBMirgFBVV95cUxNM1ZXNjZTakFFcXcwNXlQWnMwTnQyOTNIVTJvWmdKYU5udnJqZ2hnWHJudEdLNTlrdFNJRk1Ka0NOaENCclN6YldNci1WNHMwSmZFRDROS09vSVRycjR3T0t3OXFrbmdEVHVnN1l5cmpUVlR6QkNEQzhVNW5mNE9WWU51LWJsNll5d2ozbUwtSC1iaDNkSUpCZ2xpaDJ2UmlZMVVKMmhSY0lmeUlMenfSAbABQVVfeXFMTUFvMElvRF9MY00wVUpHNUFCbmgyMWZJNl9PZy1VRUhHaHB1dXJTXzU2VXhZNEVENGRyVElMbTR6aWJLWm5zUnlZM25sZVVrYXk1Ti00X00yUVdLMjgzZzRwRTNDTFMzX3Q1cm8wR0ZEd0syaHpmRExPNmppVlVLbkRfUEVIT0hRRm5ZZy1FcG1NNzlPUHF5RUItU08wNHZXVGxsY2FkWkNJR2gwTTVRSUQ?oc=5",
+        "https://news.google.com/rss/articles/CBMipwFBVV95cUxOc0FweGt3QmxrYVRQS25GOG9nR0I2Slg5WFVjaU1ZWjNYVUxrNy1LM212b0lhT01pcmF6VkNhWEpqcnNUVWJvTGlkRHRySTVVbTBYNEhycy1sOFZ3ZGg2ZURNYUhJdERxMkllWFEyV1ZZcXA3aVIzV1REcjlSaXBvNllMNUZ6b21yc3dTN01IcFh1alFmRExSSmZyX3NUZVhTMjZsMjZ1TdIBoAFBVV95cUxNV0ptamY0U1VTaGxBWWIxQXg3OFIzNkFIYk0yRTFFczZfVEdZSkJvazNwdkQteHVoUnhjc1Zsc3otdVFRVE9sS0FxbW0xa0VUSUhpSlJyU1NCM0Zsbk5MNDBTNEZxT3NEZEw4QTdfYTRxT0JJRjBxamJjcW5PVk16eGFXWjY5UFpfU2xtRjk3OXViQmJ0bW5UTDB3SWRLaTRN?oc=5",
+        "https://finance.detik.com/energi/d-8804778/pln-teken-kontrak-pltgu-rp-3-64-triliun"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 3,
+        "hasPrimary": false
+      },
+      "trend": {
+        "themeKey": "pln-grid-investment",
+        "status": "structural",
+        "occurrences": 7,
+        "firstSeen": "2026-11-20",
+        "spanDays": 30
+      }
+    },
+    {
+      "rank": 3,
+      "domain": "corporate",
+      "themeKey": "danantara-bumn-karya-restructuring",
+      "entities": [
+        "Danantara",
+        "DIM",
+        "BPK",
+        "CNBC Indonesia"
+      ],
+      "headline": "Danantara trims 512 subsidiaries for claimed Rp22 trillion in savings, while the audit scope of its own numbers is being read narrowly",
+      "whatChanged": "CNBC Indonesia reported on 2026-12-18 that Danantara is cutting 512 subsidiary and sub-subsidiary entities, with savings the outlet puts at Rp22 trillion. Republika published a separate piece on 2026-12-17 dissecting the difference between Danantara's reported profit and the investment result attributed to DIM. Earlier archive entries record Danantara's Rp203.4 trillion 2025 profit and the Kemenkeu facility package.",
+      "whyItMatters": "This continues the danantara-bumn-karya-restructuring thread, seventh mention in thirty days. The accumulation now makes the interpretive risk visible: the holding's headline profit has been certified, but the composition of that profit and the boundary of what BPK audited are separate questions, and the difference between the reported figure and the DIM investment result is exactly the gap an institutional reader cannot afford to blur.",
+      "secondOrder": "If the composition question stays open, every financial metric the holding publishes will carry a footnote about audit scope, which weakens its use as a benchmark for restructuring progress and invites the 512-entity consolidation to be judged on data nobody has independently verified. The next test is whether the savings figure is reconciled by a second source with a method attached.",
+      "action": "Ask Danantara or the Kemenkeu for three items in one request: the definition of the 512-entity perimeter, the accounting basis of the Rp22 trillion savings, and the exact scope of the BPK opinion applied to the Rp203.4 trillion profit.",
+      "strength": "emerging",
+      "sourceUrls": [
+        "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeEFHNlhnZExlbFNZYXN2RTRheGxfUVdZb1RvekpvUDllX0t4dzVyYXBaeXZydF9NMVlnSWM3TnNGOUlneGpqdVBkMk53b08zR1Awc3NFOXBLVGtiQzR1QjVZYzVJb1ZFU0NiYjdiYUd5Q3Niem4zcVVnQnF2b0tXaExLLUprLWNZX3gwMVFuR2JwRDh3dEx4X1Q5UjA2TXl0akFqMG9ZTWlSdDY1VVpsZGwzb0x0TDN0SEphZnN1V1k4TWvSAcgBQVVfeXFMT2R4alREOTJ4Ry16Z0RxbWU4Nk8yaUU1OVFIaE9OTmZjd25FZ2FlWmhaVk9EY1p3aVZZMGxQNHlyR1luYk1oRXpHTi1XdFE5TEViaG1yanlsYWhnY1pIaFdVekhwOEFGUEpQWXlNZ1VyTmNob2tJcUxCV2tRX25VbDZINWowUEVTOXZpRjl1Zk5LU1pXRjZ1Zkd6QkhuRUlaNG82ek43Z3oxN1dwU2RaNmRMUERMRkEza2dkazh2SHFTeHhJTEJvNU0?oc=5",
+        "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdF9qOTZoMGVxaWtkUzNrOWxFZVlKMGM2a1ItYkZGZVA4ZURERjJnQl9VUUJJMDMxX09nMkZTbS00UXlpa2Q4YXd5U0pYQjFGQnNGX1FhdUc4ZEhoN0xickt1MVlsMzZVMXEyX0FCWDZUdUVRS2kzcTRyZHR2ZWFnSkFiNmZqZy10elpnTXBwRGg0QVZHWUhsVGFR?oc=5"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 2,
+        "hasPrimary": false
+      },
+      "trend": {
+        "themeKey": "danantara-bumn-karya-restructuring",
+        "status": "structural",
+        "occurrences": 8,
+        "firstSeen": "2026-11-20",
+        "spanDays": 30
+      }
+    },
+    {
+      "rank": 4,
+      "domain": "ai",
+      "themeKey": "ai-datacenter-project-finance",
+      "entities": [
+        "Nscale",
+        "Anthropic",
+        "Nvidia",
+        "IEA",
+        "Wood Mackenzie"
+      ],
+      "headline": "Nscale halts work on an Anthropic data center over a funding crunch, while the IEA reports coal demand rising on the Hormuz gas shock",
+      "whatChanged": "Reuters reported on 2026-12-14 that Nvidia-backed Nscale halted work on an Anthropic data center because of funding constraints. IEA reported on 2026-12-17 that global coal demand is rising in 2026 as the Hormuz crisis pushes natural gas prices higher. Wood Mackenzie figures reported via pv magazine show U.S. energy storage installations at a quarterly record 6.7 GW (16.2 GWh) in Q3 2026, driven by data center demand.",
+      "whyItMatters": "This continues the nuclear-ai-datacenter-power thread, third mention in thirty days, and it is now a condition rather than a story: the AI buildout is constrained at two points simultaneously, the sponsor's funding stack and the fuel available to serve it. The Hormuz gas shock makes the power side more expensive just as project capital is being withdrawn, which moves the binding constraint from chips to the financing-and-power chain.",
+      "secondOrder": "Stalled projects leave land, interconnection positions, and pre-signed offtakes stranded, which will soften those assets for the next buyer and give incumbents with locked power a durability advantage. Expect operators to re-sequence toward cheaper, dirtier back-up capacity and storage as the marginal cost of gas rises.",
+      "action": "Maintain a one-page register of announced AI data center projects showing sponsor, funding status, power source and interconnection position; record Nscale on Anthropic's project as paused and note what power arrangement remains attached to the site.",
+      "strength": "material",
+      "sourceUrls": [
+        "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMFdwQ1hZNjZFSll1OGNwYk90MmV5YnRPX25YMkJjTG5EWXdQSjdqekJocWQwS2ZYbXJVUHN5bXdla1dlbkdBOVdmd0tfSWU2a2tHeEJvMHdPQUM0bHVmajJEQXB6NjlaVUpJb1BoaGh1RF9TU3Y5MkxJazhpcTlNVThxSXV1eUc5LUVnSWQyZ1NkWXJfZmFOWWR5WlhqWVg4R2pxU01KNWctZ2JaYnAxMmppTmZTVFhDN2ZNNw?oc=5",
+        "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb0ZEMjhzS053UFlVU1V0U2dSUHhyNlZ1T0lLa1NTNDdnU0FIT0JnRGVucUpHRGl1ZDhla3pHcHc4MFVLN29mQUFiWGtNMllWLWV3djlaT0FuUk83eGxKanVHYVQtWTZiM1EtcTJtZkZNendubTYtbldVVmttcFdzc3ZPay1ubFY5aDUwY3FiSGNUUUt3OTUxMGV1TDdRRVJpS3pQRUdB?oc=5",
+        "https://www.pv-magazine.com/2026/12/19/u-s-energy-storage-deploys-record-6-7-gw-in-q3-outlook-tops-231-gw-by-2031/"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 3,
+        "hasPrimary": true
+      },
+      "trend": {
+        "themeKey": "ai-datacenter-project-finance",
+        "status": "structural",
+        "occurrences": 4,
+        "firstSeen": "2026-11-22",
+        "spanDays": 28
+      }
+    },
+    {
+      "rank": 5,
+      "domain": "energy",
+      "themeKey": "pln-transmisi-investasi",
+      "entities": [
+        "IESR",
+        "PLN",
+        "detikFinance"
+      ],
+      "headline": "IESR finds both sides of the subsidy bill growing, and flags the grid's flexibility gap as the block on renewables integration",
+      "whatChanged": "IESR reported on 2026-12-11 that energy subsidy pressure is rising, with electrification of transport as the intended relief. A separate IESR output reported on 2026-12-07 states that regional energy-transition roadmaps face local implementation challenges. A detikFinance piece on 2026-12-19 records a coordinating minister for downstreaming and energy saying the subsidy and compensation burden is expanding.",
+      "whyItMatters": "This continues the pln-transmisi-investasi thread, third mention in thirty days. The accumulation ties the fiscal and technical constraints together: subsidy costs are the reason fuel substitution matters, and the grid's lack of flexibility is the reason the substitution may not land, so the same shortage of system flexibility appears in both the budget and the renewable-integration problem.",
+      "secondOrder": "If flexibility remains the binding constraint, installed renewable capacity will keep rising while dispatchable-firm value rises faster, which redirects investment toward storage and gas balancing at the expense of headline capacity additions. Regional governments with roadmaps will be the first to test this, since they approve siting and land while the grid is a national function.",
+      "action": "In any renewable proposal, ask what flexibility asset (storage, gas balancing, demand response) makes the new capacity dispatchable. A proposal without one should be valued as a capacity claim awaiting a flexibility decision.",
+      "strength": "emerging",
+      "sourceUrls": [
+        "https://iesr.or.id/iesr-tekanan-subsidi-energi-meningkat-elektrifikasi-transportasi-makin-mendesak/",
+        "https://iesr.or.id/perkuat-peta-jalan-transisi-energi-daerah-hadapi-tantangan-implementasi-energi-terbarukan/",
+        "https://finance.detik.com/energi/d-8804566/anggaran-subsidi-energi-bengkak-biang-keroknya-terkuak"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 2,
+        "hasPrimary": true
+      },
+      "trend": {
+        "themeKey": "pln-transmisi-investasi",
+        "status": "structural",
+        "occurrences": 4,
+        "firstSeen": "2026-11-21",
+        "spanDays": 29
+      }
+    }
+  ],
+  "watchNext": [
+    {
+      "item": "Any reconciliation, by a second source, of Danantara's Rp22 trillion savings figure and the audit scope behind the Rp203.4 trillion profit",
+      "dueDate": "2027-01-15"
+    },
+    {
+      "item": "Named contract or financing terms behind PLN's US$188 billion renewables and transmission target",
+      "dueDate": "2027-01-31"
+    },
+    {
+      "item": "Whether Nscale resumes work on the Anthropic data center or the site is reassigned to another sponsor",
+      "dueDate": "2027-01-20"
+    },
+    {
+      "item": "Anthropic's next disclosure on research-access rules and whether peer labs respond with competing policies",
+      "dueDate": "2027-01-10"
+    },
+    {
+      "item": "IEA's next gas and coal demand update and its effect on Indonesia's fuel substitution and subsidy arithmetic",
+      "dueDate": "2027-02-15"
+    }
+  ],
+  "sources": [
+    {
+      "title": "U.S. energy storage deploys record 6.7 GW in Q3, outlook tops 231 GW by 2031",
+      "publisher": "pv magazine",
+      "url": "https://www.pv-magazine.com/2026/12/19/u-s-energy-storage-deploys-record-6-7-gw-in-q3-outlook-tops-231-gw-by-2031/",
+      "tier": 1,
+      "primary": true,
+      "publishedAt": "2026-12-19T09:30:00.000Z"
+    },
+    {
+      "title": "IESR: Tekanan Subsidi Energi Meningkat, Elektrifikasi Transportasi Makin Mendesak",
+      "publisher": "IESR",
+      "url": "https://iesr.or.id/iesr-tekanan-subsidi-energi-meningkat-elektrifikasi-transportasi-makin-mendesak/",
+      "tier": 1,
+      "primary": true,
+      "publishedAt": "2026-12-11T10:11:47.000Z"
+    },
+    {
+      "title": "Perkuat Peta Jalan Transisi Energi, Daerah Hadapi Tantangan Implementasi Energi Terbarukan",
+      "publisher": "IESR",
+      "url": "https://iesr.or.id/perkuat-peta-jalan-transisi-energi-daerah-hadapi-tantangan-implementasi-energi-terbarukan/",
+      "tier": 1,
+      "primary": true,
+      "publishedAt": "2026-12-07T02:00:59.000Z"
+    },
+    {
+      "title": "Expanding our safeguards on AI research",
+      "publisher": "Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": true,
+      "publishedAt": "2026-12-19T01:45:19.000Z"
+    },
+    {
+      "title": "PLN membidik investasi 188 miliar dolar AS kembangkan EBT-transmisi",
+      "publisher": "ANTARA News",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNM1ZXNjZTakFFcXcwNXlQWnMwTnQyOTNIVTJvWmdKYU5udnJqZ2hnWHJudEdLNTlrdFNJRk1Ka0NOaENCclN6YldNci1WNHMwSmZFRDROS09vSVRycjR3T0t3OXFrbmdEVHVnN1l5cmpUVlR6QkNEQzhVNW5mNE9WWU51LWJsNll5d2ozbUwtSC1iaDNkSUpCZ2xpaDJ2UmlZMVVKMmhSY0lmeUlMenfSAbABQVVfeXFMTUFvMElvRF9MY00wVUpHNUFCbmgyMWZJNl9PZy1VRUhHaHB1dXJTXzU2VXhZNEVENGRyVElMbTR6aWJLWm5zUnlZM25sZVVrYXk1Ti00X00yUVdLMjgzZzRwRTNDTFMzX3Q1cm8wR0ZEd0syaHpmRExPNmppVlVLbkRfUEVIT0hRRm5ZZy1FcG1NNzlPUHF5RUItU08wNHZXVGxsY2FkWkNJR2gwTTVRSUQ?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-19T05:15:00.000Z"
+    },
+    {
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "publisher": "TechCrunch",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQU25qRGVRVTF4UnVEQ3FiR1h4U2NiUmxLNkRyTkdjZ3I1SWhhb3NCTHk2UGQ4WDBSR1VUb28yc3c2VkwxUUhZWGwzTERrb3N1RmpXODhkSi1fanpMQnhPX25LeXI5czhKM3A3MkEyRHBJamNneHY4SUtvZEpGMUlOU3hFbDdOVlFsZEV3X2JycHdOeUpYTzh3a2dtZHhIa1hHb1BLNjVtaWZIaENJZlhsZjZn?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-19T20:05:57.000Z"
+    },
+    {
+      "title": "PLN Teken Kontrak PLTGU Rp 3,64 Triliun",
+      "publisher": "detikFinance",
+      "url": "https://finance.detik.com/energi/d-8804778/pln-teken-kontrak-pltgu-rp-3-64-triliun",
+      "tier": 2,
+      "primary": false,
+      "publishedAt": "2026-12-19T02:48:31.000Z"
+    },
+    {
+      "title": "PLN Buka Peluang Pemilik Lahan Ikut Program PLTS 100 GWp, Ini Skemanya",
+      "publisher": "kontan.co.id",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOc0FweGt3QmxrYVRQS25GOG9nR0I2Slg5WFVjaU1ZWjNYVUxrNy1LM212b0lhT01pcmF6VkNhWEpqcnNUVWJvTGlkRHRySTVVbTBYNEhycy1sOFZ3ZGg2ZURNYUhJdERxMkllWFEyV1ZZcXA3aVIzV1REcjlSaXBvNllMNUZ6b21yc3dTN01IcFh1alFmRExSSmZyX3NUZVhTMjZsMjZ1TdIBoAFBVV95cUxNV0ptamY0U1VTaGxBWWIxQXg3OFIzNkFIYk0yRTFFczZfVEdZSkJvazNwdkQteHVoUnhjc1Zsc3otdVFRVE9sS0FxbW0xa0VUSUhpSlJyU1NCM0Zsbk5MNDBTNEZxT3NEZEw4QTdfYTRxT0JJRjBxamJjcW5PVk16eGFXWjY5UFpfU2xtRjk3OXViQmJ0bW5UTDB3SWRLaTRN?oc=5",
+      "tier": 2,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-19T12:59:08.000Z"
+    },
+    {
+      "title": "Anthropic Hobbles Claude’s Research Skills, Frustrating Researchers",
+      "publisher": "The Information",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQVhxSV9ObDFEa3F5My1Wa0NZYmdXa3FUZHJKRWtZY3lWWFp2YlJKUHhWc3dCakJyZ0ZGaVhkT05QMG5MUjA4azYxRHF5ZC1oR0lHTGl4d0NBY2FBV0FRUzRMelJ6Qzh1LUFFVUtPQlJvcGkyQVBtbkVjUGkyZjdvY3VXeGdhMGhSUlkzUEl0TDFlMGRNQ05fTUdhVkJ0d3Z5WTRRWnVDZUZXUQ?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-19T19:34:00.000Z"
+    },
+    {
+      "title": "Global coal demand rises in 2026 as Hormuz crisis pushes up natural gas prices - IEA",
+      "publisher": "IEA - International Energy Agency",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb0ZEMjhzS053UFlVU1V0U2dSUHhyNlZ1T0lLa1NTNDdnU0FIT0JnRGVucUpHRGl1ZDhla3pHcHc4MFVLN29mQUFiWGtNMllWLWV3djlaT0FuUk83eGxKanVHYVQtWTZiM1EtcTJtZkZNendubTYtbldVVmttcFdzc3ZPay1ubFY5aDUwY3FiSGNUUUt3OTUxMGV1TDdRRVJpS3pQRUdB?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": true,
+      "publishedAt": "2026-12-17T06:00:00.000Z"
+    },
+    {
+      "title": "Danantara Pangkas 512 Anak Cucu BUMN, Bisa Hemat dan Cuan Rp22 T",
+      "publisher": "CNBC Indonesia",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeEFHNlhnZExlbFNZYXN2RTRheGxfUVdZb1RvekpvUDllX0t4dzVyYXBaeXZydF9NMVlnSWM3TnNGOUlneGpqdVBkMk53b08zR1Awc3NFOXBLVGtiQzR1QjVZYzVJb1ZFU0NiYjdiYUd5Q3Niem4zcVVnQnF2b0tXaExLLUprLWNZX3gwMVFuR2JwRDh3dEx4X1Q5UjA2TXl0akFqMG9ZTWlSdDY1VVpsZGwzb0x0TDN0SEphZnN1V1k4TWvSAcgBQVVfeXFMT2R4alREOTJ4Ry16Z0RxbWU4Nk8yaUU1OVFIaE9OTmZjd25FZ2FlWmhaVk9EY1p3aVZZMGxQNHlyR1luYk1oRXpHTi1XdFE5TEViaG1yanlsYWhnY1pIaFdVekhwOEFGUEpQWXlNZ1VyTmNob2tJcUxCV2tRX25VbDZINWowUEVTOXZpRjl1Zk5LU1pXRjZ1Zkd6QkhuRUlaNG82ek43Z3oxN1dwU2RaNmRMUERMRkEza2dkazh2SHFTeHhJTEJvNU0?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-18T11:07:25.000Z"
+    },
+    {
+      "title": "Anggaran Subsidi Energi Bengkak, Biang Keroknya Terkuak!",
+      "publisher": "detikFinance",
+      "url": "https://finance.detik.com/energi/d-8804566/anggaran-subsidi-energi-bengkak-biang-keroknya-terkuak",
+      "tier": 2,
+      "primary": false,
+      "publishedAt": "2026-12-19T00:25:00.000Z"
+    },
+    {
+      "title": "Nvidia-backed Nscale halts work on Anthropic data center over funding crunch",
+      "publisher": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMFdwQ1hZNjZFSll1OGNwYk90MmV5YnRPX25YMkJjTG5EWXdQSjdqekJocWQwS2ZYbXJVUHN5bXdla1dlbkdBOVdmd0tfSWU2a2tHeEJvMHdPQUM0bHVmajJEQXB6NjlaVUpJb1BoaGh1RF9TU3Y5MkxJazhpcTlNVThxSXV1eUc5LUVnSWQyZ1NkWXJfZmFOWWR5WlhqWVg4R2pxU01KNWctZ2JaYnAxMmppTmZTVFhDN2ZNNw?oc=5",
+      "tier": 2,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-14T08:00:00.000Z"
+    },
+    {
+      "title": "Anthropic expands Claude safeguards on AI research",
+      "publisher": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYjFsOWpZZmhyZEVFSTVtWnRpWVZfWXNXLTRpLXktd2c5cUUweC0xOEhiSEFqTWZydzAyaS1mRzZmUXJZNDg4a3VtMmJMQmFEeUpLRmdJOUlXYzZkeVRUZWdoMWtRYVVPdkh1QVRqODZvNUJiY0llOWtmX3BCUnBtQkdkNTkzM29YMmlocUNoNzd0S0dYWUwxLURNYkFsb3hjdzZSWjNFWFZhMTA?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-19T05:19:09.000Z"
+    },
+    {
+      "title": "Mengurai Perbedaan Laba Danantara dan Hasil Investasi DIM |",
+      "publisher": "Republika.id",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdF9qOTZoMGVxaWtkUzNrOWxFZVlKMGM2a1ItYkZGZVA4ZURERjJnQl9VUUJJMDMxX09nMkZTbS00UXlpa2Q4YXd5U0pYQjFGQnNGX1FhdUc4ZEhoN0xickt1MVlsMzZVMXEyX0FCWDZUdUVRS2kzcTRyZHR2ZWFnSkFiNmZqZy10elpnTXBwRGg0QVZHWUhsVGFR?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-17T13:56:00.000Z"
+    }
+  ],
+  "trends": [
+    {
+      "themeKey": "ai-model-safety-frontier",
+      "theme": "Anthropic migrasi Messages API ke Rust untuk peningkatan keandalan infrastruktur produksi skala besar",
+      "occurrences": 7,
+      "firstSeen": "2026-11-20",
+      "lastSeen": "2026-11-26",
+      "status": "recurring",
+      "domain": "ai"
+    },
+    {
+      "themeKey": "danantara-bumn-karya-restructuring",
+      "theme": "Danantara bukukan laba Rp203,4 triliun 2025 dengan opini WTP BPK; Kemenkeu berikan fasilitas pajak restrukturisasi",
+      "occurrences": 7,
+      "firstSeen": "2026-11-20",
+      "lastSeen": "2026-11-26",
+      "status": "recurring",
+      "domain": "corporate"
+    },
+    {
+      "themeKey": "pln-grid-investment",
+      "theme": "IESR dan ASEAN dorong percepatan PLTS atap Indonesia di tengah lonjakan permintaan listrik",
+      "occurrences": 6,
+      "firstSeen": "2026-11-20",
+      "lastSeen": "2026-11-25",
+      "status": "recurring",
+      "domain": "energy"
+    },
+    {
+      "themeKey": "indonesia-geothermal-concession-reform",
+      "theme": "COP31 Antalya tutup tanpa perjanjian iklim global, pembiayaan adaptasi dan transisi energi tanpa komitmen angka",
+      "occurrences": 6,
+      "firstSeen": "2026-11-20",
+      "lastSeen": "2026-11-25",
+      "status": "recurring",
+      "domain": "energy"
+    },
+    {
+      "themeKey": "enterprise-ai-data-privacy-contracts",
+      "theme": "MCP v2.5.0 tambal delapan kerentanan baru; total 14 kerentanan dalam dua pekan",
+      "occurrences": 5,
+      "firstSeen": "2026-11-20",
+      "lastSeen": "2026-11-24",
+      "status": "recurring",
+      "domain": "ai"
+    }
+  ],
+  "meta": {
+    "tierCounts": {
+      "1": 15,
+      "2": 14,
+      "3": 9
+    },
+    "candidateCount": 429,
+    "poolSize": 110,
+    "generatedAt": "2026-12-20T01:28:42.438Z",
+    "engineVersion": "2.1.0",
+    "model": "deepseek-deepseek-chat"
+  }
+}
