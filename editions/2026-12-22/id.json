@@ -1,0 +1,412 @@
+{
+  "slug": "2026-12-22",
+  "date": "2026-12-22",
+  "lang": "id",
+  "title": "Anthropic merilis Opus 5.6 dan Sonnet 5.6, sementara tuduhan antipesaing membuka perdebatan pengamanan riset",
+  "dek": "Rilis model baru Anthropic terjadi bersamaan dengan tuduhan bahwa pembatasan akses risetnya menguntungkan posisi komersialnya, sementara rantai pasok listrik dan pembiayaan infrastruktur AI di Indonesia mulai diuji angka.",
+  "domains": [
+    "ai",
+    "energy",
+    "corporate"
+  ],
+  "summary": "Anthropic merilis Claude Opus 5.6 dan Sonnet 5.6 pada 21 Desember, dua hari setelah memperluas pengamanan riset AI, dan pada hari yang sama Bloomberg melaporkan tuduhan bahwa pembatasan itu menekan pesaing. OpenAI merilis GPT-6.2 Cyber untuk riset kerentanan dan reverse engineering biner, menandai commoditisasi kapabilitas keamanan siber. Di sisi energi, IEA menyatakan pertumbuhan pembangkit terbarukan tahun ini melampaui target nasional negara-negara, tetapi masih di bawah jalur tripling COP28, dan IEEFA memperkirakan solar plus baterai lebih murah daripada kapasitas gas baru yang direncanakan Indonesia. Pada tataran korporasi, lembaga pemeringkat R&I mempertahankan rating Indonesia di BBB+ dengan menyoroti risiko subsidi BBM dan Danantara, tepat saat penataan 512 anak cucu BUMN diklaim menghemat Rp22 triliun. Benang yang menyatukan kelimanya: beban listrik dan pembiayaan infrastruktur AI kini menjadi variabel kebijakan, bukan hanya variabel teknologi.",
+  "signals": [
+    {
+      "rank": 1,
+      "domain": "ai",
+      "themeKey": "ai-model-safety-frontier",
+      "entities": [
+        "Anthropic",
+        "Claude Opus 5.6",
+        "Claude Sonnet 5.6",
+        "Bloomberg",
+        "TechCrunch"
+      ],
+      "headline": "Anthropic merilis Claude Opus 5.6 dan Sonnet 5.6 dua hari setelah memperluas pengamanan riset, Bloomberg melaporkan tuduhan bahwa pembatasan itu menekan pesaing",
+      "whatChanged": "Anthropic mengumumkan Claude Opus 5.6 dan Claude Sonnet 5.6 pada 21 Desember 2026, dua hari setelah penerbitan yang menyatakan perluasan pengamanan pada riset AI. Pada hari yang sama Bloomberg melaporkan tuduhan bahwa pembatasan akses Claude menekan model dan laboratorium pesaing. TechCrunch pada 19 Desember memuat tuduhan serupa dari kalangan peneliti dan pesaing.",
+      "whyItMatters": "Ini melanjutkan tema ai-model-safety-frontier yang sudah tujuh kali muncul dalam 30 hari. Yang berubah adalah tuduhannya bergeser dari pertanyaan kebijakan ke tuduhan perilaku antipesaing. Pengamanan riset di model frontier kini diperlakukan sebagai variabel persaingan, sehingga biaya kepatuhan dan biaya akses menjadi bagian dari penilaian kompetitif, bukan hanya review kebijakan.",
+      "secondOrder": "Kalau tuduhan itu masuk ke proses regulator atau perdebatan standar industri, laboratorium frontier akan diminta memisahkan pengamanan keamanan dari pengamanan komersial. Konsekuensi langsungnya, akses riset akan diatur kontrak dan diaudit pihak ketiga, dan penilaian model tidak lagi cukup membaca kartu sistem, melainkan membaca syarat akses, siapa yang diberi pengecualian, dan siapa yang ditolak.",
+      "action": "Minta tim kepatuhan meninjau setiap perjanjian akses API dan lisensi riset dengan penyedia model frontier untuk klausul pembatasan penelitian publik. Susun catatan posisi untuk regulator yang menanyakan apakah pembatasan akses model merupakan kebijakan keamanan atau praktik perdagangan.",
+      "strength": "emerging",
+      "sourceUrls": [
+        "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WUl9Gc3RDdDlSWllGc0RwM3RVMFFNS3Frakg0T2lONGROTGRYZi1ZaVlEYnlfTlpuQlBoeUJ3NW8za2VwTzZ3NFRZQVVWNDZFUDJvR3hSU2RxOWNDUGEtUjZKaGFMY1U?oc=5",
+        "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5",
+        "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOR3Y2bndueGxycm5aRW1OYng0ZEVNZDRrbzU0QlJSWW8wdkNIVTJmMUlfSjBndi1kdnVRNEZZZVBka09MUUJmSGRITWs0TVhIMEFuZWlVbjd4NmVYR0kwbWtuLURQZWlsS1phNXpNNFNkYTEyQm05U3J2TGduU29lVDNTa1g3ZTd6RWlvY01yWFFKeU5id2FfRlZFc21HZU0xdHlUSm94ZjlpSmlRYk5kdzhvX0czemk4RGdr?oc=5",
+        "https://news.google.com/rss/articles/CBMisgFBVV95cUxQU25qRGVRVTF4UnVEQ3FiR1h4U2NiUmxLNkRyTkdjZ3I1SWhhb3NCTHk2UGQ4WDBSR1VUb28yc3c2VkwxUUhZWGwzTERrb3N1RmpXODhkSi1fanpMQnhPX25LeXI5czhKM3A3MkEyRHBJamNneHY4SUtvZEpGMUlOU3hFbDdOVlFsZEV3X2JycHdOeUpYTzh3a2dtZHhIa1hHb1BLNjVtaWZIaENJZlhsZjZn?oc=5"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 3,
+        "hasPrimary": true
+      },
+      "trend": {
+        "themeKey": "ai-model-safety-frontier",
+        "status": "structural",
+        "occurrences": 8,
+        "firstSeen": "2026-11-22",
+        "spanDays": 30
+      }
+    },
+    {
+      "rank": 2,
+      "domain": "ai",
+      "themeKey": "ai-cyber-frontier-models",
+      "entities": [
+        "OpenAI",
+        "GPT-6.2 Cyber",
+        "Daybreak Red",
+        "GPT-Ada",
+        "OJK"
+      ],
+      "headline": "OpenAI merilis GPT-6.2 Cyber untuk riset kerentanan dan reverse engineering biner lewat program Daybreak",
+      "whatChanged": "OpenAI mengumumkan GPT-6.2 Cyber pada 21 Desember 2026, model untuk riset kerentanan dan reverse engineering biner, dengan akses awal melalui Daybreak Red. Pengumuman ini menyusul GPT-Ada yang diumumkan OpenAI pada 21 Desember juga, yang menurut OpenAI membantu fisikawan memodelkan alam semesta yang mempercepat dan mendekati simulasi model standar secara real time.",
+      "whyItMatters": "Kapabilitas keamanan siber kelas frontier mulai diprodukkan dengan saluran akses berlapis, bukan hanya dilaporkan di kartu sistem. Saluran seperti Daybreak Red menciptakan pasar baru untuk kapabilitas ofensif dan defensif sekaligus, dengan penyedia model sebagai pengendali akses. Pola yang sama muncul di Gemini Titanium dari Google DeepMind pada 16 Desember.",
+      "secondOrder": "Akses ke model serangan akan menjadi lisensi yang dicatat biro keamanan nasional dan regulator. Hal ini mendorong pembentukan rezim ekspor terpisah untuk model keamanan, terpisah dari aturan ekspor chip, dan menaikkan permintaan tenaga kerja dan pemeriksaan latar untuk pengguna yang disetujui. Bagi lembaga keuangan, ancaman yang terkait juga mendapat perhatian regulator, terlihat dari permintaan OJK agar perbankan siaga siber 24 jam pada 21 Desember.",
+      "action": "Ajukan uji akun organik untuk GPT-6.2 Cyber dan Gemini Titanium dan bandingkan daftar kerentanan yang ditemukan pada kode produksi sendiri. Masukkan pertanyaan ke komite TI: siapa yang memegang kunci akses model keamanan siber, dan bagaimana log penggunaan disimpan.",
+      "strength": "material",
+      "sourceUrls": [
+        "https://openai.com/index/introducing-gpt-6-2-cyber",
+        "https://openai.com/index/gpt-ada-physics",
+        "https://finance.detik.com/moneter/d-8808284/wanti-wanti-serangan-siber-ojk-minta-bank-siaga-24-jam",
+        "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
+      ],
+      "secondOrderUrls": [
+        "https://finance.detik.com/moneter/d-8808284/wanti-wanti-serangan-siber-ojk-minta-bank-siaga-24-jam"
+      ],
+      "corroboration": {
+        "publishers": 3,
+        "hasPrimary": true
+      },
+      "trend": {
+        "themeKey": "ai-cyber-frontier-models",
+        "status": "structural",
+        "occurrences": 8,
+        "firstSeen": "2026-11-22",
+        "spanDays": 30
+      }
+    },
+    {
+      "rank": 3,
+      "domain": "energy",
+      "themeKey": "pln-grid-investment",
+      "entities": [
+        "PLN",
+        "IEEFA",
+        "Dewan Energi Nasional",
+        "PLTS 100 GW",
+        "PLTU"
+      ],
+      "headline": "PLN jajaki swasta untuk transmisi antarpulau, sementara IEEFA menyebut solar dan baterai lebih murah daripada kapasitas gas baru",
+      "whatChanged": "Bloomberg Technoz melaporkan pada 18 Desember 2026 bahwa PLN menjajaki keterlibatan swasta dalam pembangunan transmisi listrik antarpulau. Pada 21 Desember, laporan IEEFA yang dikutip Eco-Business menyimpulkan solar plus penyimpanan baterai dapat memasok listrik dengan biaya lebih rendah daripada kapasitas gas baru yang direncanakan Indonesia. Dewan Energi Nasional juga menyatakan PLTS 100 GW tidak otomatis mempensiunkan PLTU.",
+      "whyItMatters": "Ini melanjutkan themeKey pln-grid-investment yang sudah enam kali muncul, termasuk pln-transmisi-investasi pada 25 November. Argumen biaya di laporan IEEFA memindahkan perdebatan dari target kapasitas ke pilihan urutan pembangunan, tepat ketika sumber pendanaan sektor ini digeser sebagian ke swasta. Transmisi antarpulau adalah aset dengan pengembalian panjang dan agunan yang sulit, sehingga pembagian risikonya lebih menentukan daripada angka target.",
+      "secondOrder": "Kalau swasta menguasai transmisi antarpulau, penilaian proyek berpindah ke kerangka konsesi dengan pendapatan berbasis regulasi, dan PLN berubah peran menjadi pengelola rugi jaringan, bukan pemilik aset. Hal ini membuka isu tarif interkoneksi dan penyaluran pembangkit terbarukan di pulau yang tidak memiliki offtaker, isu yang jarang masuk dokumen rencana usaha. Keputusan urutan pembangkit antara solar plus baterai dan gas menjadi taruhan alokasi modal jangka panjang pada kedua skema.",
+      "action": "Siapkan satu catatan opsi untuk pimpinan: urutan solar plus baterai dibanding gas baru pada tiap rentang waktu, dengan asumsi nilai transmisi antarpulau. Ajukan pertanyaan tertulis ke PLN mengenai struktur pendapatan konsesi transmisi swasta, termasuk imbalan yang diatur regulator dan mekanisme penyesuaiannya.",
+      "strength": "emerging",
+      "sourceUrls": [
+        "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMVZnWWRMeWJwRzVPTGc5R1ozclNSRWpMbUhta1oyTTdFNTJTWlBwZUhUSGxRb0oyOGJHaXVmX0d5dkhVX25aUDJ4dlpoMU9VOWV2Y0xsQUV4Z3IxVXZjbzZMQ2Itc3VNcHRvUklDbWVGNWwxdDVHMWxqVzBDX2dueC1aY1hncUlNYl9sWDVocC0xTWVkdkNpdWpaZHJMWndjcGFEZENKQjU?oc=5",
+        "https://www.eco-business.com/news/report-finds-solar-and-battery-storage-cheaper-than-indonesias-planned-new-gas-capacity/",
+        "https://finance.detik.com/energi/d-8808315/plts-100-gw-tak-otomatis-pensiunkan-pltu"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 3,
+        "hasPrimary": false
+      },
+      "trend": {
+        "themeKey": "pln-grid-investment",
+        "status": "structural",
+        "occurrences": 7,
+        "firstSeen": "2026-11-22",
+        "spanDays": 30
+      }
+    },
+    {
+      "rank": 4,
+      "domain": "corporate",
+      "themeKey": "danantara-bumn-karya-restructuring",
+      "entities": [
+        "R&I",
+        "Danantara",
+        "BUMN",
+        "Dewan Energi Nasional",
+        "subsidi BBM"
+      ],
+      "headline": "R&I mempertahankan rating Indonesia di BBB+ sambil menyoroti subsidi BBM dan Danantara, bersamaan dengan klaim penghematan Rp22 triliun dari pemangkasan 512 anak cucu BUMN",
+      "whatChanged": "Bisnis.com melaporkan pada 21 Desember 2026 bahwa lembaga pemeringkat R&I mempertahankan rating Indonesia di BBB+ dan menyoroti risiko subsidi BBM hingga Danantara. Pada 18 Desember, CNBC Indonesia melaporkan Danantara memangkas 512 anak dan cucu BUMN dengan klaim penghematan dan keuntungan Rp22 triliun. Dewan Energi Nasional secara terpisah mengevaluasi subsidi BBM dan LPG untuk 2027 dan menyatakan beban subsidi energi berpotensi meningkat lebih dari 100%.",
+      "whyItMatters": "Ini melanjutkan themeKey danantara-bumn-karya-restructuring yang sudah tujuh kali muncul. Kini dua jalur akumulasi bertemu dalam satu penilaian kredit: penghematan struktural dari pemangkasan entitas diuji terhadap kewajiban subsidi energi yang meningkat. Klaim penghematan Rp22 triliun belum diverifikasi pada tingkat kas, sedangkan risiko subsidi sudah masuk catatan lembaga pemeringkat.",
+      "secondOrder": "Kalau kewajiban subsidi yang meningkat ditutup dengan setoran dividen BUMN yang lebih besar, ruang belanja modal BUMN berkurang, sehingga asumsi investasi jaringan di sektor energi harus ditinjau ulang. Sebaliknya, kalau ruang itu dipertahankan dengan utang, profil kredit gabungan pemerintah dan BUMN bergerak bersama. Analisis kredit kini menuntut neraca konsolidasi pemerintah, BUMN, dan kewajiban subsidi dalam satu tabel, bukan tiga laporan terpisah.",
+      "action": "Minta tim riset menyusun tabel kewajiban bersih gabungan pemerintah, BUMN, dan subsidi energi untuk 2027 dengan tiga skenario harga minyak. Masukkan ke agenda rapat komite risiko pertanyaan apakah setoran dividen BUMN sudah diperhitungkan terhadap kebutuhan belanja modal transmisi.",
+      "strength": "material",
+      "sourceUrls": [
+        "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWUVQdndVVzJrYk42cWFHRkNQNmFHLXEteGNSb0JjTjdjVk5vaU9vYmNNOFdyUFFhUEVGQi11cS1JZjRpcVkwVEQ5LVpaQkg3RUE1aVVlZERTS3FEWlBDQllCZjdjWEVlTVFyMkg1MGttZTZVbU5nN1hTaHNEOHRzY09WVlN6YUc2YlNjV1FUQTRvV2IzNDhOTEEwTUN0UU1uMjdPRGg3SDhLbk04YnowcjQyY2gza29CVF9sYW00MXdRMmxSdVY4VVJYTDI?oc=5",
+        "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeEFHNlhnZExlbFNZYXN2RTRheGxfUVdZb1RvekpvUDllX0t4dzVyYXBaeXZydF9NMVlnSWM3TnNGOUlneGpqdVBkMk53b08zR1Awc3NFOXBLVGtiQzR1QjVZYzVJb1ZFU0NiYjdiYUd5Q3Niem4zcVVnQnF2b0tXaExLLUprLWNZX3gwMVFuR2JwRDh3dEx4X1Q5UjA2TXl0akFqMG9ZTWlSdDY1VVpsZGwzb0x0TDN0SEphZnN1V1k4TWvSAcgBQVVfeXFMT2R4alREOTJ4Ry16Z0RxbWU4Nk8yaUU1OVFIaE9OTmZjd25FZ2FlWmhaVk9EY1p3aVZZMGxQNHlyR1luYk1oRXpHTi1XdFE5TEViaG1yanlsYWhnY1pIaFdVekhwOEFGUEpQWXlNZ1VyTmNob2tJcUxCV2tRX25VbDZINWowUEVTOXZpRjl1Zk5LU1pXRjZ1Zkd6QkhuRUlaNG82ek43Z3oxN1dwU2RaNmRMUERMRkEza2dkazh2SHFTeHhJTEJvNU0?oc=5",
+        "https://industri.kontan.co.id/news/dewan-energi-nasional-buka-suara-soal-potensi-evaluasi-subsidi-energi-pada-2027"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 3,
+        "hasPrimary": false
+      },
+      "trend": {
+        "themeKey": "danantara-bumn-karya-restructuring",
+        "status": "structural",
+        "occurrences": 8,
+        "firstSeen": "2026-11-22",
+        "spanDays": 30
+      }
+    },
+    {
+      "rank": 5,
+      "domain": "energy",
+      "themeKey": "renewable-tripling-gap",
+      "entities": [
+        "IEA",
+        "COP28",
+        "Oil Market Report",
+        "JETP"
+      ],
+      "headline": "IEA menyatakan pertumbuhan pembangkit terbarukan melampaui target nasional negara, tetapi masih di bawah jalur tripling COP28",
+      "whatChanged": "IEA pada 18 Desember 2026 menyatakan pertumbuhan pembangkit listrik terbarukan tahun ini melampaui ambisi nasional negara-negara, tetapi aksi yang lebih kuat dibutuhkan untuk memenuhi target tripling kapasitas COP28. Laporan Oil Market Report IEA pada 11 Desember 2026 menandai ketegangan pasokan minyak yang berlanjut ke akhir tahun.",
+      "whyItMatters": "Kesenjangan antara realisasi dan target COP28 menyiratkan penambahan kapasitas terbarukan masih bergantung pada target nasional yang lebih rendah, bukan pada target multilateral. Ini memperkuat argumen bahwa kebijakan iklim global saat ini berjalan pada kecepatan ambisi masing-masing negara. Bagi Indonesia, hal ini membatasi tekanan eksternal untuk mempercepat penawaran terbarukan dibanding penambahan kapasitas lain.",
+      "secondOrder": "Tekanan COP28 akan berpindah dari janji kapasitas ke instrumen pelaporan dan verifikasi, sehingga negara yang melaporkan tanpa mekanisme yang dapat diverifikasi akan lebih sering disorot. Untuk pembiayaan, kesenjangan ini menjadi celah arbitrase untuk pendanaan JETP dan ETM, yang menuntut penambahan kapasitas di luar baseline, bukan di atas target nasional yang sudah ada. Konsekuensinya, paket pendanaan luar negeri yang menargetkan realisasi di atas target nasional sulit diverifikasi.",
+      "action": "Minta tim analisis memetakan baseline target nasional untuk penambahan kapasitas terbarukan dan membandingkannya dengan syarat paket pendanaan JETP dan ETM mana pun yang sedang dibahas. Tandai setiap paket yang mensyaratkan penambahan di luar baseline sebagai memerlukan sumber dana tambahan sebelum ditandatangani.",
+      "strength": "material",
+      "sourceUrls": [
+        "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZDlOcElFVzlxNTJUeWtndWRZbXhSUUZLcERxOWU0TUxLSnQyRXhKc0ZGakRfdWE4bHI5RlBqb20tUkl2NGpLR1RRaEVuWWpoWnRac0VWZUpSYWZGMkg1Y1RURkRFMVJXU1loOE5WNHhIdTVWYzBEMm5Id1RBS3JVMks2di1YcmlXemg0RGI3VWtwT1NGcUxMdWF0YmlaTURLRTR6VUhoUGhyeEZUYXRnbkNnQ2k0SHZOSm50VXV1TEdjcjVHMUxoNmhNbk41SDJjLUl4aXhkSQ?oc=5",
+        "https://news.google.com/rss/articles/CBMia0FVX3lxTE4tQXowWXFuNVBmRWE2anY5QkZaZFNFb2E3UmhHRUZTNEpFUVBGZzNnVFV6YUluczd3NE9qZFNyMmFDNlhQQTZwRnZsd0JDQXVGM0tVVzFacFQtVXBFYURMS25NQTVFM1RRNUVn?oc=5"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 1,
+        "hasPrimary": true
+      },
+      "trend": {
+        "themeKey": "renewable-tripling-gap",
+        "status": "new",
+        "occurrences": 1,
+        "firstSeen": "2026-12-22",
+        "spanDays": 0
+      }
+    }
+  ],
+  "watchNext": [
+    {
+      "item": "Tanggapan resmi Anthropic dan regulator atas tuduhan pembatasan akses riset yang menekan pesaing",
+      "dueDate": "2027-01-05"
+    },
+    {
+      "item": "Keputusan FID Proyek Masela yang didorong Kementerian ESDM setelah kunjungan Bahlil ke Tokyo",
+      "dueDate": "2027-03-31"
+    },
+    {
+      "item": "Penetapan tarif listrik dan keputusan subsidi energi 2027 setelah evaluasi Dewan Energi Nasional",
+      "dueDate": "2027-01-01"
+    },
+    {
+      "item": "Laporan final IEEFA dan keputusan urutan pembangkit gas dibanding solar plus baterai dalam rencana usaha PLN",
+      "dueDate": "2027-02-28"
+    },
+    {
+      "item": "Rilis publik model keamanan siber frontier berikutnya dan daftar akses awal yang disetujui",
+      "dueDate": "2027-01-31"
+    }
+  ],
+  "sources": [
+    {
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "tier": 1,
+      "primary": true,
+      "publishedAt": "2026-12-21T06:00:00.000Z"
+    },
+    {
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "publisher": "Google DeepMind",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "tier": 1,
+      "primary": true,
+      "publishedAt": "2026-12-16T16:00:35.000Z"
+    },
+    {
+      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+      "publisher": "Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WUl9Gc3RDdDlSWllGc0RwM3RVMFFNS3Frakg0T2lONGROTGRYZi1ZaVlEYnlfTlpuQlBoeUJ3NW8za2VwTzZ3NFRZQVVWNDZFUDJvR3hSU2RxOWNDUGEtUjZKaGFMY1U?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": true,
+      "publishedAt": "2026-12-21T20:02:35.000Z"
+    },
+    {
+      "title": "Renewable power is growing faster than national ambitions, but stronger action is needed to meet COP28 tripling goal - IEA",
+      "publisher": "IEA - International Energy Agency",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZDlOcElFVzlxNTJUeWtndWRZbXhSUUZLcERxOWU0TUxLSnQyRXhKc0ZGakRfdWE4bHI5RlBqb20tUkl2NGpLR1RRaEVuWWpoWnRac0VWZUpSYWZGMkg1Y1RURkRFMVJXU1loOE5WNHhIdTVWYzBEMm5Id1RBS3JVMks2di1YcmlXemg0RGI3VWtwT1NGcUxMdWF0YmlaTURLRTR6VUhoUGhyeEZUYXRnbkNnQ2k0SHZOSm50VXV1TEdjcjVHMUxoNmhNbk41SDJjLUl4aXhkSQ?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": true,
+      "publishedAt": "2026-12-18T13:32:01.000Z"
+    },
+    {
+      "title": "Report finds solar and battery storage cheaper than Indonesia's planned new gas capacity",
+      "publisher": "Eco-Business",
+      "url": "https://www.eco-business.com/news/report-finds-solar-and-battery-storage-cheaper-than-indonesias-planned-new-gas-capacity/",
+      "tier": 2,
+      "primary": false,
+      "publishedAt": "2026-12-21T08:30:00.000Z"
+    },
+    {
+      "title": "Expanding our safeguards on AI research",
+      "publisher": "Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": true,
+      "publishedAt": "2026-12-19T01:45:19.000Z"
+    },
+    {
+      "title": "Oil Market Report - December 2026 - IEA",
+      "publisher": "IEA - International Energy Agency",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4tQXowWXFuNVBmRWE2anY5QkZaZFNFb2E3UmhHRUZTNEpFUVBGZzNnVFV6YUluczd3NE9qZFNyMmFDNlhQQTZwRnZsd0JDQXVGM0tVVzFacFQtVXBFYURMS25NQTVFM1RRNUVn?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": true,
+      "publishedAt": "2026-12-11T08:00:00.000Z"
+    },
+    {
+      "title": "PLTS 100 GW Tak Otomatis Pensiunkan PLTU",
+      "publisher": "detikFinance",
+      "url": "https://finance.detik.com/energi/d-8808315/plts-100-gw-tak-otomatis-pensiunkan-pltu",
+      "tier": 2,
+      "primary": false,
+      "publishedAt": "2026-12-21T15:25:00.000Z"
+    },
+    {
+      "title": "Dewan Energi Nasional Buka Suara Soal Potensi Evaluasi Subsidi Energi pada 2027",
+      "publisher": "Kontan",
+      "url": "https://industri.kontan.co.id/news/dewan-energi-nasional-buka-suara-soal-potensi-evaluasi-subsidi-energi-pada-2027",
+      "tier": 2,
+      "primary": false,
+      "publishedAt": "2026-12-21T12:51:35.000Z"
+    },
+    {
+      "title": "Anthropic Accused of Undercutting Rivals With Claude Limits",
+      "publisher": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOR3Y2bndueGxycm5aRW1OYng0ZEVNZDRrbzU0QlJSWW8wdkNIVTJmMUlfSjBndi1kdnVRNEZZZVBka09MUUJmSGRITWs0TVhIMEFuZWlVbjd4NmVYR0kwbWtuLURQZWlsS1phNXpNNFNkYTEyQm05U3J2TGduU29lVDNTa1g3ZTd6RWlvY01yWFFKeU5id2FfRlZFc21HZU0xdHlUSm94ZjlpSmlRYk5kdzhvX0czemk4RGdr?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-21T22:17:32.000Z"
+    },
+    {
+      "title": "R&I Pertahankan Rating Indonesia di BBB+, Soroti Risiko Subsidi BBM hingga Danantara - Bisnis.com",
+      "publisher": "Bisnis.com - Ekonomi",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWUVQdndVVzJrYk42cWFHRkNQNmFHLXEteGNSb0JjTjdjVk5vaU9vYmNNOFdyUFFhUEVGQi11cS1JZjRpcVkwVEQ5LVpaQkg3RUE1aVVlZERTS3FEWlBDQllCZjdjWEVlTVFyMkg1MGttZTZVbU5nN1hTaHNEOHRzY09WVlN6YUc2YlNjV1FUQTRvV2IzNDhOTEEwTUN0UU1uMjdPRGg3SDhLbk04YnowcjQyY2gza29CVF9sYW00MXdRMmxSdVY4VVJYTDI?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-21T09:53:04.000Z"
+    },
+    {
+      "title": "PLN Jajaki Swasta Bangun Transmisi Listrik Antarpulau",
+      "publisher": "Bloomberg Technoz",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMVZnWWRMeWJwRzVPTGc5R1ozclNSRWpMbUhta1oyTTdFNTJTWlBwZUhUSGxRb0oyOGJHaXVmX0d5dkhVX25aUDJ4dlpoMU9VOWV2Y0xsQUV4Z3IxVXZjbzZMQ2Itc3VNcHRvUklDbWVGNWwxdDVHMWxqVzBDX2dueC1aY1hncUlNYl9sWDVocC0xTWVkdkNpdWpaZHJMWndjcGFEZENKQjU?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-18T08:58:27.000Z"
+    },
+    {
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "publisher": "TechCrunch",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQU25qRGVRVTF4UnVEQ3FiR1h4U2NiUmxLNkRyTkdjZ3I1SWhhb3NCTHk2UGQ4WDBSR1VUb28yc3c2VkwxUUhZWGwzTERrb3N1RmpXODhkSi1fanpMQnhPX25LeXI5czhKM3A3MkEyRHBJamNneHY4SUtvZEpGMUlOU3hFbDdOVlFsZEV3X2JycHdOeUpYTzh3a2dtZHhIa1hHb1BLNjVtaWZIaENJZlhsZjZn?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-19T20:05:57.000Z"
+    },
+    {
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "tier": 1,
+      "primary": true,
+      "publishedAt": "2026-12-21T00:00:00.000Z"
+    },
+    {
+      "title": "Danantara Pangkas 512 Anak Cucu BUMN, Bisa Hemat dan Cuan Rp22 T",
+      "publisher": "CNBC Indonesia",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeEFHNlhnZExlbFNZYXN2RTRheGxfUVdZb1RvekpvUDllX0t4dzVyYXBaeXZydF9NMVlnSWM3TnNGOUlneGpqdVBkMk53b08zR1Awc3NFOXBLVGtiQzR1QjVZYzVJb1ZFU0NiYjdiYUd5Q3Niem4zcVVnQnF2b0tXaExLLUprLWNZX3gwMVFuR2JwRDh3dEx4X1Q5UjA2TXl0akFqMG9ZTWlSdDY1VVpsZGwzb0x0TDN0SEphZnN1V1k4TWvSAcgBQVVfeXFMT2R4alREOTJ4Ry16Z0RxbWU4Nk8yaUU1OVFIaE9OTmZjd25FZ2FlWmhaVk9EY1p3aVZZMGxQNHlyR1luYk1oRXpHTi1XdFE5TEViaG1yanlsYWhnY1pIaFdVekhwOEFGUEpQWXlNZ1VyTmNob2tJcUxCV2tRX25VbDZINWowUEVTOXZpRjl1Zk5LU1pXRjZ1Zkd6QkhuRUlaNG82ek43Z3oxN1dwU2RaNmRMUERMRkEza2dkazh2SHFTeHhJTEJvNU0?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-18T11:07:25.000Z"
+    },
+    {
+      "title": "Wanti-wanti Serangan Siber, OJK Minta Bank Siaga 24 Jam!",
+      "publisher": "detikFinance",
+      "url": "https://finance.detik.com/moneter/d-8808284/wanti-wanti-serangan-siber-ojk-minta-bank-siaga-24-jam",
+      "tier": 2,
+      "primary": false,
+      "publishedAt": "2026-12-21T14:39:04.000Z"
+    }
+  ],
+  "trends": [
+    {
+      "themeKey": "danantara-bumn-karya-restructuring",
+      "theme": "Danantara mengklaim penghematan Rp22 triliun dari pemangkasan 512 anak dan cucu BUMN, dan mempercepat pengalihan kapal PIS ke Arnantara",
+      "occurrences": 7,
+      "firstSeen": "2026-11-22",
+      "lastSeen": "2026-12-21",
+      "status": "structural",
+      "domain": "corporate"
+    },
+    {
+      "themeKey": "ai-model-safety-frontier",
+      "theme": "Anthropic memperluas pengamanan riset Claude; peneliti dan pesaing mempertanyakan dampaknya pada akses riset",
+      "occurrences": 7,
+      "firstSeen": "2026-11-22",
+      "lastSeen": "2026-12-21",
+      "status": "structural",
+      "domain": "ai"
+    },
+    {
+      "themeKey": "pln-grid-investment",
+      "theme": "PLN membidik investasi USD188 miliar untuk EBT dan transmisi, sekaligus membuka skema lahan untuk PLTS 100 GWp dan memulai PLTS 910 MWp di Bali-Madura",
+      "occurrences": 6,
+      "firstSeen": "2026-11-22",
+      "lastSeen": "2026-12-21",
+      "status": "structural",
+      "domain": "energy"
+    },
+    {
+      "themeKey": "indonesia-geothermal-concession-reform",
+      "theme": "IEA mencatat permintaan batu bara global naik pada 2026 karena krisis Hormuz; HBA Desember menembus USD136,48 per ton, ICP November turun ke USD95,11 per barel",
+      "occurrences": 6,
+      "firstSeen": "2026-11-22",
+      "lastSeen": "2026-12-21",
+      "status": "structural",
+      "domain": "energy"
+    },
+    {
+      "themeKey": "nuclear-ai-datacenter-power",
+      "theme": "Pembangkit 50 MW di Bulukumba mulai beroperasi, Sungguminasa menyusul; benang pasokan listrik untuk beban besar bergerak ke tahap operasi",
+      "occurrences": 5,
+      "firstSeen": "2026-11-22",
+      "lastSeen": "2026-12-21",
+      "status": "structural",
+      "domain": "energy"
+    }
+  ],
+  "meta": {
+    "tierCounts": {
+      "1": 15,
+      "2": 14,
+      "3": 9
+    },
+    "candidateCount": 410,
+    "poolSize": 110,
+    "generatedAt": "2026-12-21T23:15:09.813Z",
+    "engineVersion": "2.1.0",
+    "model": "deepseek-deepseek-chat"
+  }
+}
