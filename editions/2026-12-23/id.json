@@ -1,0 +1,363 @@
+{
+  "slug": "2026-12-23",
+  "date": "2026-12-23",
+  "lang": "id",
+  "title": "Biaya gas PLN dinilai naik US$3,9 miliar, aturan PLTS 100 GW dikebut",
+  "dek": "Dua keputusan energi yang saling mengunci: tambahan pembangkit gas menaikkan biaya bahan bakar PLN, sementara paket aturan PLTS 100 GW sampai nuklir sedang dituntaskan untuk menekan eksposur itu.",
+  "domains": [
+    "energy",
+    "ai",
+    "corporate"
+  ],
+  "summary": "Satu hari menandai pergeseran bauran pembangkit Indonesia. Penambahan kapasitas gas berpotensi menaikkan biaya bahan bakar PLN hingga US$3,9 miliar per tahun, dan laporan IEEFA menyebut surya plus baterai kini lebih murah daripada kapasitas gas baru yang direncanakan. Di sisi lain, kantor Menteri Bahlil mengebut paket aturan PLTS 100 GW sampai nuklir, yang menjadikan kerangka harga sebagai penentu arah belanja pembangkit. Pada domain AI, OpenAI mulai menjual ChatGPT untuk lembaga keuangan dengan GPT-6.3 Astra dan memperjelas cara kerja safety case untuk memulai atau menghentikan training run. Di sisi korporasi, TLKM melanjutkan divestasi entitas usaha dan Danantara menyiapkan AJSI dengan target portofolio tiga UUS rampung Maret 2027.",
+  "signals": [
+    {
+      "rank": 1,
+      "domain": "energy",
+      "themeKey": "pln-grid-investment",
+      "entities": [
+        "PLN",
+        "IEEFA"
+      ],
+      "headline": "Biaya bahan bakar PLN berpotensi naik US$3,9 miliar per tahun karena tambahan pembangkit gas",
+      "whatChanged": "Kontan melaporkan penambahan pembangkit gas berpotensi menaikkan biaya bahan bakar PLN sebesar US$3,9 miliar per tahun. Pada 21 Desember, IEEFA merilis temuan bahwa surya dan penyimpanan baterai dapat memasok energi lebih murah daripada kapasitas gas baru yang direncanakan Indonesia.",
+      "whyItMatters": "Pilihan bauran pembangkit kini menjadi persoalan neraca kas, bukan hanya target kapasitas. Setiap megawatt gas menciptakan kewajiban pembelian bahan bakar berjangka panjang, dan angka US$3,9 miliar menunjukkan skala eksposur itu terhadap arus kas PLN.",
+      "secondOrder": "Bila komitmen gas bertambah sebelum struktur harga surya dan baterai final, ruang fiskal untuk transmisi menyempit karena beban bahan bakar menggerus modal kerja. Pembiayaan grid antarpulau yang sedang diupayakan lewat skema swasta menghadapi ruang yang lebih sempit.",
+      "action": "Minta skenario biaya bahan bakar tahunan untuk setiap alternatif pembangkit gas di rencana PLN, lalu bandingkan dengan biaya rata-rata surya plus baterai dalam laporan IEEFA sebelum rapat investasi berikutnya.",
+      "strength": "actionable",
+      "sourceUrls": [
+        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa2hNTGxzeDRuLXRjUmtRbjVXaFVrb0dKaHZmLWpJMTk4LWt4VTlJd0xtT05aNEpLZHZlODV3VHFhS29CSVFSVmhzRGhiYjNMeExEdm5GQU9Nb3I4VUZPemx4cXJqR2t1Mmc1Um1nM2dmRkVGMzJwMmM2XzcxV1J5YTVHSWFITUxMcVcxVlRkR1JBVVdBUU9paGNHNVhiSG5tLXdER25MZ1ZRdE1IUU5OaXRBbDdlUm5J0gGyAUFVX3lxTE9HX0tYeS1vWmd2c1lDelQwamZtU09vWXo2TWVSYk5zZ2t1M1BuamhlSjA4MHJPSjdMVjJsU2RITnB0OUNXQW1nMUt2Rnd1R3paWnVzTExkUFVOdk03S3Rjbm1sNVVRSUVHUzh0aWx2ZnFYZTd5RGJOQmJfd0N0Y3c5OWFTSlpZREYxdEFxeU8yQnF0QUJhMDczd2cxVDFXVkhOdU9FQ3FxWjI4R2VYSzNjYXc?oc=5",
+        "https://www.eco-business.com/news/report-finds-solar-and-battery-storage-cheaper-than-indonesias-planned-new-gas-capacity/"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 2,
+        "hasPrimary": false
+      },
+      "trend": {
+        "themeKey": "pln-grid-investment",
+        "status": "structural",
+        "occurrences": 7,
+        "firstSeen": "2026-11-23",
+        "spanDays": 30
+      }
+    },
+    {
+      "rank": 2,
+      "domain": "energy",
+      "themeKey": "pln-transmisi-investasi",
+      "entities": [
+        "Kementerian ESDM",
+        "PLN",
+        "PLTS 100 GW"
+      ],
+      "headline": "Kantor Menteri Bahlil mengebut paket aturan PLTS 100 GW sampai nuklir",
+      "whatChanged": "CNBC Indonesia melaporkan kantor Menteri Bahlil mengebut penyelesaian aturan yang mencakup PLTS 100 GW hingga nuklir. Pada 18 Desember, Kementerian ESDM membuka posko Nataru yang menjamin pasokan energi dan stabilitas harga, sementara PLN menyiapkan cadangan daya 12.408 MW untuk periode yang sama.",
+      "whyItMatters": "Aturan ini menjadi kerangka harga dan prosedur bagi skala surya yang jauh melampaui kapasitas terpasang saat ini. Pemerintah bergerak dari target kuantitatif ke instrumen pelaksanaan, dan itu menentukan bentuk belanja PLN berikutnya.",
+      "secondOrder": "Bila paket aturan diterbitkan tanpa jalur transmisi dan penyimpanan yang setara, 100 GW akan menumpuk di pusat beban tertentu dan menaikkan kebutuhan penguatan jaringan, bukan mengurangi biaya sistem. Kesiapan grid menjadi syarat, bukan tambahan.",
+      "action": "Petakan setiap proyek PLTS dalam paket aturan terhadap ketersediaan kapasitas transmisi di wilayahnya, dan daftar proyek yang menunggu penguatan jaringan sebagai prasyarat penutupan keuangan.",
+      "strength": "emerging",
+      "sourceUrls": [
+        "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWWtlMnZaczNyVkRrcGZMYlBVUFVoSkFOSDZkWmJXbjlHeWxVb1p1YU1tQjFkdlZOWUFFYXZfX0t1UGE4dHQzeUxhN2ZtYjZ4MHJfZVVRWWtmanNCVDVCdUZaZW50U2JiZDQ2YzRLcUVsY3pJWUc0MUVScmM2dVdFMnJRM21iMWk5dncxWUhzbTdOdllQTFItc1lXb3BhZS10Ykt2OS04bDhrNDNjcjVvVnhTQlliRjZBdUFDbUtSZ9IBxAFBVV95cUxQYlU3Z1BBaElqZWNodklLeE9OSlRMaXlYZXZPWkRYeUtVdGxXTzBKR2cweHZEZHhmejRwVVMyNHNuVl9mVnA2M2NtaHd0RG1TOE9LZDl1dDRja2JCU0diSkxqU1o1emt4b3JIa1U5NWw0cEhTS2FqM0wzZ2lEQ1lxc0E3dFJWWi04Y3FsZ24tZ0dmSWRpaFVJVGhCaUhkSERtZzVpNERKOHkzbjJkY3phaTJvVUJEaUZ5dFdKaVFWTGNIWUtV?oc=5",
+        "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQ3JKMGpuSDZZN3dMUmUxX0FUbF81Z2E3R1dQc0JEeldIeFlUb09zMlNsdDFIOGtiUXBsMTRJQjdCbFFmTk5XaFlmVGhQQWJZQ3gzZHl1Q19nVExzSDdUTXAyeUliMHFmeGZoNlJValdpeVFDQlNIeHhKeEh4R3ZVLUlMaXA4MktJT2JNUDRlSXBZVHA2MzhMSlRmWmhZNURfVHFGOG84MG8tdDJTRnN5NjBzNFcydTVIQjg2bnpKQmE2RXhuUHMwNWFOM3dIOWFTSDZZ?oc=5",
+        "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQmJjVGhvSDhNR2h1UFJ6c09sYURuZUNmOFdYU2Q3M1dyLVhSMjVHOGVvQlJNOXFZNnFPdkFValJHNXBfYVVkZFJLYTZ3VmkxNmI1RGxkTzZwOW1aZkJ4amtxUlFvcG9Ld0x4MVVycFRDV2RIQ3lGRHRWLW5IS2lZZVc3MDI1ZzlxbVdwNHFpSW1HQU9oOUVpeHFOVzRhcXZRb2xDQ0xVNlE0UdIBowFBVV95cUxOaTJiMHJlQUVxRGYzQWFRXzI3UFlSU0dLdUZVYmU2WExHbHFndEVqc1lzeDFoZTFzd2tWMWlXQmJXbTMteG9DTlFpbGhaSHlGTWFsV0Jnc3luLWxLU2FtODlxb0pxX2tVQzIxTjRWSDhsYzlzaDBGQmcwSFdrWVk3WlF4LWFMUzlXcnktNHBMYjdkdzlvdC1ubXlvb054RV9WaDRr?oc=5"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 3,
+        "hasPrimary": true
+      },
+      "trend": {
+        "themeKey": "pln-transmisi-investasi",
+        "status": "structural",
+        "occurrences": 4,
+        "firstSeen": "2026-11-25",
+        "spanDays": 28
+      }
+    },
+    {
+      "rank": 3,
+      "domain": "ai",
+      "themeKey": "ai-model-safety-frontier",
+      "entities": [
+        "OpenAI",
+        "Anthropic",
+        "Claude",
+        "TechCrunch",
+        "Reuters"
+      ],
+      "headline": "OpenAI memperjelas safety case untuk memulai atau menghentikan training run",
+      "whatChanged": "OpenAI menerbitkan penjelasan tentang pendekatan safety case yang dipakai untuk memutuskan kapan training run dimulai atau dihentikan, mencakup penilaian alignment, containment, dan monitoring. Pada 19 Desember, Reuters melaporkan Anthropic memperluas pengaman Claude pada penelitian AI, dan TechCrunch mempertanyakan apakah pembatasan itu juga menekan riset pesaing.",
+      "whyItMatters": "Praktik keselamatan model berpindah dari pernyataan publik ke prosedur operasional yang menentukan jadwal training. Perusahaan menetapkan sendiri ambang untuk melanjutkan atau menghentikan, dan ambang itu mulai dapat dibandingkan antar pelaku frontier.",
+      "secondOrder": "Bila ambang safety case menjadi standar yang dirujuk kontrak, vendor AI akan diminta menunjukkan bukti prosedur mirip asuransi tanggung jawab. Perbedaan ambang antara OpenAI dan Anthropic berubah menjadi risiko jadwal rilis, bukan risiko reputasi.",
+      "action": "Susun perbandingan satu halaman antara safety case OpenAI dan pengaman Claude Anthropic, lalu identifikasi titik keputusan yang dapat memundurkan jadwal model.",
+      "strength": "material",
+      "sourceUrls": [
+        "https://openai.com/index/openai-safety-cases-update",
+        "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYjFsOWpZZmhyZEVFSTVtWnRpWVZfWXNXLTRpLXktd2c5cUUweC0xOEhiSEFqTWZydzAyaS1mRzZmUXJZNDg4a3VtMmJMQmFEeUpLRmdJOUlXYzZkeVRUZWdoMWtRYVVPdkh1QVRqODZvNUJiY0llOWtmX3BCUnBtQkdkNTkzM29YMmlocUNoNzd0S0dYWUwxLURNYkFsb3hjdzZSWjNFWFZhMTA?oc=5",
+        "https://news.google.com/rss/articles/CBMisgFBVV95cUxQU25qRGVRVTF4UnVEQ3FiR1h4U2NiUmxLNkRyTkdjZ3I1SWhhb3NCTHk2UGQ4WDBSR1VUb28yc3c2VkwxUUhZWGwzTERrb3N1RmpXODhkSi1fanpMQnhPX25LeXI5czhKM3A3MkEyRHBJamNneHY4SUtvZEpGMUlOU3hFbDdOVlFsZEV3X2JycHdOeUpYTzh3a2dtZHhIa1hHb1BLNjVtaWZIaENJZlhsZjZn?oc=5"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 3,
+        "hasPrimary": true
+      },
+      "trend": {
+        "themeKey": "ai-model-safety-frontier",
+        "status": "structural",
+        "occurrences": 8,
+        "firstSeen": "2026-11-23",
+        "spanDays": 30
+      }
+    },
+    {
+      "rank": 4,
+      "domain": "corporate",
+      "themeKey": "danantara-bumn-karya-restructuring",
+      "entities": [
+        "Danantara",
+        "AJSI",
+        "OJK",
+        "Dasco"
+      ],
+      "headline": "Danantara menyiapkan AJSI, target portofolio tiga UUS rampung Maret 2027",
+      "whatChanged": "Republika melaporkan Danantara menyiapkan AJSI dengan target portofolio tiga unit usaha syariah rampung pada Maret 2027. Pada 22 Desember, Ketua MPR Dasco mengumpulkan Mensesneg, pimpinan Danantara, dan OJK untuk membahas hal yang tidak dirinci dalam laporan.",
+      "whyItMatters": "Danantara bergerak dari konsolidasi BUMN ke pembentukan entitas keuangan. Tenggat Maret 2027 memberi tanggal pada integrasi portofolio syariah, dan kehadiran OJK dalam rapat menunjukkan keterlibatan regulator pada tahap ini.",
+      "secondOrder": "Bila tiga UUS digabung ke dalam AJSI, satu entitas akan mengendalikan pangsa besar pasar perbankan syariah nasional. Penetapan harga dan pengujian konsentrasi pasar berubah menjadi isu regulasi, bukan urusan internal grup.",
+      "action": "Petakan kepemilikan dan pangsa pasar tiga UUS yang akan digabung, lalu ajukan pertanyaan tertulis kepada OJK soal metode pengujian konsentrasi yang akan dipakai.",
+      "strength": "emerging",
+      "sourceUrls": [
+        "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTTZpWm04eTdONVJpQ0pqeElJbVFOTW1RSTNZYW1hNy1RcnBZTGNSdDlFbl9lM0ZNd2dwSnNBZVRQbk5PWUE0VUVIUmw5U1JYelc3VkZZeU04Q0FmU1JEY0tVWTFPcHlWNU5GX2ZabnZlLUUzY2hOUkNLQ0ctTDg4dG1HOEd0eFNkYWw0RFJiaDkyVER0ME5BSW5vd3ZzeFFXcFBCc0hSaDRkN0o3akdN?oc=5",
+        "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVmxjN3ZZT1NtQjYtRUxJMWlDdkxLeFR2ZHBPaUFOZTl1UGJXQmR4VURNTFNhTk9KazJSMnBES2NpSHQtTTFIQTMwZlNBRlZHQ2JfdWlRMUhjbE5XWnAxNFlhdm1PRjN6VWo0c1p4NW1ZaFM0UzhTdDBNSlc4OEg3V2ZKdzdVMmFrOFZVdndTTEo1VUwyLTRlYkZyOG1OZWI0WG5hM0dnak1GUWFoS0s5M3A0U3dLRU9wcFI0Si1kd9IBxAFBVV95cUxPTFI2cWZoMm9aNzZNUVdWTDhmclY1U1BHMmxJakg0TWRndmVJU0ZmeUNqZ185X1Z0c2NSNmZwbHNsV2R2NVpyQ1gtNGFHdVg1ZDBrWV9kb09SbTROak9Dd00xNUtzZXVaaDdjWHdSUXhIanRVSlQ3YXREVkxCMXliZi0wY2x2X2M3cm1MVTlzcy0yYkNfZTZOYWc2UXJoYWFyOGI5anNPX0VtbUVtUkV0ajFWclVYamQwaWwxaWJJQUFiSlY5?oc=5"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 2,
+        "hasPrimary": false
+      },
+      "trend": {
+        "themeKey": "danantara-bumn-karya-restructuring",
+        "status": "structural",
+        "occurrences": 8,
+        "firstSeen": "2026-11-23",
+        "spanDays": 30
+      }
+    },
+    {
+      "rank": 5,
+      "domain": "ai",
+      "themeKey": "enterprise-ai-data-privacy-contracts",
+      "entities": [
+        "OpenAI",
+        "GPT-6.3 Astra",
+        "ChatGPT for Financial Services",
+        "Model Context Protocol"
+      ],
+      "headline": "OpenAI menjual ChatGPT untuk lembaga keuangan dengan GPT-6.3 Astra",
+      "whatChanged": "OpenAI meluncurkan ChatGPT for Financial Services bertenaga GPT-6.3 Astra, dengan kemampuan penalaran keuangan yang lebih kuat, pencarian keuangan, alat penyaringan perusahaan, dan data keuangan yang diperluas. Pada 11 Desember, Model Context Protocol merilis v2.8.0 setelah v2.5.0 pada 18 Desember.",
+      "whyItMatters": "AI tingkat frontier masuk ke alur kerja yang diatur ketat (riset kredit, penyaringan emiten, penyusunan dokumen keuangan). Persyaratan tata kelola data vendor berubah menjadi syarat vendor yang dibandingkan bersama biaya dan dukungan.",
+      "secondOrder": "Bila lembaga keuangan mengadopsi asisten tahap riset ini, jejak audit penyaringan kredit mendapat lapisan AI yang harus diuji. Bank dan regulator perlu menetapkan siapa yang bertanggung jawab ketika alat menyaring emiten atau mengekstrak data yang salah.",
+      "action": "Daftar persyaratan tata kelola data untuk asisten AI di lembaga keuangan, dan minta pernyataan tertulis vendor soal lokasi proses data, retensi, dan jejak audit penyaringan.",
+      "strength": "emerging",
+      "sourceUrls": [
+        "https://openai.com/index/chatgpt-financial-services-updates",
+        "https://github.com/modelcontextprotocol/servers/releases/tag/v2.8.0"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 2,
+        "hasPrimary": true
+      },
+      "trend": {
+        "themeKey": "enterprise-ai-data-privacy-contracts",
+        "status": "recurring",
+        "occurrences": 3,
+        "firstSeen": "2026-11-23",
+        "spanDays": 30
+      }
+    }
+  ],
+  "watchNext": [
+    {
+      "item": "Penerbitan paket aturan PLTS 100 GW sampai nuklir dari Kementerian ESDM",
+      "dueDate": "2027-01-31"
+    },
+    {
+      "item": "Tanggapan PLN atas perhitungan biaya bahan bakar US$3,9 miliar dari tambahan pembangkit gas",
+      "dueDate": "2027-01-15"
+    },
+    {
+      "item": "Pembentukan AJSI dan kelanjutan integrasi tiga UUS sebelum tenggat Maret 2027",
+      "dueDate": "2027-03-31"
+    },
+    {
+      "item": "Penerbitan safety case atau materi keselamatan model frontier berikutnya dari OpenAI dan Anthropic",
+      "dueDate": "2027-01-31"
+    }
+  ],
+  "sources": [
+    {
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "tier": 1,
+      "primary": true,
+      "publishedAt": "2026-12-22T19:00:00.000Z"
+    },
+    {
+      "title": "An update on OpenAI’s approach to safety cases",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "tier": 1,
+      "primary": true,
+      "publishedAt": "2026-12-22T12:00:00.000Z"
+    },
+    {
+      "title": "Tambah Pembangkit Gas, Biaya Bahan Bakar PLN Berpotensi Naik US$ 3,9 Miliar per Tahun",
+      "publisher": "kontan.co.id",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa2hNTGxzeDRuLXRjUmtRbjVXaFVrb0dKaHZmLWpJMTk4LWt4VTlJd0xtT05aNEpLZHZlODV3VHFhS29CSVFSVmhzRGhiYjNMeExEdm5GQU9Nb3I4VUZPemx4cXJqR2t1Mmc1Um1nM2dmRkVGMzJwMmM2XzcxV1J5YTVHSWFITUxMcVcxVlRkR1JBVVdBUU9paGNHNVhiSG5tLXdER25MZ1ZRdE1IUU5OaXRBbDdlUm5J0gGyAUFVX3lxTE9HX0tYeS1vWmd2c1lDelQwamZtU09vWXo2TWVSYk5zZ2t1M1BuamhlSjA4MHJPSjdMVjJsU2RITnB0OUNXQW1nMUt2Rnd1R3paWnVzTExkUFVOdk03S3Rjbm1sNVVRSUVHUzh0aWx2ZnFYZTd5RGJOQmJfd0N0Y3c5OWFTSlpZREYxdEFxeU8yQnF0QUJhMDczd2cxVDFXVkhOdU9FQ3FxWjI4R2VYSzNjYXc?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-22T15:11:40.000Z"
+    },
+    {
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "publisher": "TechCrunch",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQU25qRGVRVTF4UnVEQ3FiR1h4U2NiUmxLNkRyTkdjZ3I1SWhhb3NCTHk2UGQ4WDBSR1VUb28yc3c2VkwxUUhZWGwzTERrb3N1RmpXODhkSi1fanpMQnhPX25LeXI5czhKM3A3MkEyRHBJamNneHY4SUtvZEpGMUlOU3hFbDdOVlFsZEV3X2JycHdOeUpYTzh3a2dtZHhIa1hHb1BLNjVtaWZIaENJZlhsZjZn?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-19T20:05:57.000Z"
+    },
+    {
+      "title": "Kantor Bahlil Ngebut Tuntaskan Aturan PLTS 100 GW Sampai Nuklir",
+      "publisher": "CNBC Indonesia",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWWtlMnZaczNyVkRrcGZMYlBVUFVoSkFOSDZkWmJXbjlHeWxVb1p1YU1tQjFkdlZOWUFFYXZfX0t1UGE4dHQzeUxhN2ZtYjZ4MHJfZVVRWWtmanNCVDVCdUZaZW50U2JiZDQ2YzRLcUVsY3pJWUc0MUVScmM2dVdFMnJRM21iMWk5dncxWUhzbTdOdllQTFItc1lXb3BhZS10Ykt2OS04bDhrNDNjcjVvVnhTQlliRjZBdUFDbUtSZ9IBxAFBVV95cUxQYlU3Z1BBaElqZWNodklLeE9OSlRMaXlYZXZPWkRYeUtVdGxXTzBKR2cweHZEZHhmejRwVVMyNHNuVl9mVnA2M2NtaHd0RG1TOE9LZDl1dDRja2JCU0diSkxqU1o1emt4b3JIa1U5NWw0cEhTS2FqM0wzZ2lEQ1lxc0E3dFJWWi04Y3FsZ24tZ0dmSWRpaFVJVGhCaUhkSERtZzVpNERKOHkzbjJkY3phaTJvVUJEaUZ5dFdKaVFWTGNIWUtV?oc=5",
+      "tier": 2,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-22T14:20:05.000Z"
+    },
+    {
+      "title": "Report finds solar and battery storage cheaper than Indonesia's planned new gas capacity",
+      "publisher": "Eco-Business",
+      "url": "https://www.eco-business.com/news/report-finds-solar-and-battery-storage-cheaper-than-indonesias-planned-new-gas-capacity/",
+      "tier": 2,
+      "primary": false,
+      "publishedAt": "2026-12-21T08:30:00.000Z"
+    },
+    {
+      "title": "v2.8.0",
+      "publisher": "Model Context Protocol",
+      "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.8.0",
+      "tier": 3,
+      "primary": false,
+      "publishedAt": "2026-12-11T08:00:33.000Z"
+    },
+    {
+      "title": "Anthropic expands Claude safeguards on AI research",
+      "publisher": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYjFsOWpZZmhyZEVFSTVtWnRpWVZfWXNXLTRpLXktd2c5cUUweC0xOEhiSEFqTWZydzAyaS1mRzZmUXJZNDg4a3VtMmJMQmFEeUpLRmdJOUlXYzZkeVRUZWdoMWtRYVVPdkh1QVRqODZvNUJiY0llOWtmX3BCUnBtQkdkNTkzM29YMmlocUNoNzd0S0dYWUwxLURNYkFsb3hjdzZSWjNFWFZhMTA?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-19T02:01:00.000Z"
+    },
+    {
+      "title": "Menteri Bahlil Buka Posko Nataru, Pemerintah Jamin Pasokan Energi dan Stabiitas Harga",
+      "publisher": "Kementerian ESDM",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQ3JKMGpuSDZZN3dMUmUxX0FUbF81Z2E3R1dQc0JEeldIeFlUb09zMlNsdDFIOGtiUXBsMTRJQjdCbFFmTk5XaFlmVGhQQWJZQ3gzZHl1Q19nVExzSDdUTXAyeUliMHFmeGZoNlJValdpeVFDQlNIeHhKeEh4R3ZVLUlMaXA4MktJT2JNUDRlSXBZVHA2MzhMSlRmWmhZNURfVHFGOG84MG8tdDJTRnN5NjBzNFcydTVIQjg2bnpKQmE2RXhuUHMwNWFOM3dIOWFTSDZZ?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": true,
+      "publishedAt": "2026-12-18T14:08:21.000Z"
+    },
+    {
+      "title": "Danantara Siapkan AJSI, Portofolio Tiga UUS Rampung Maret 2027",
+      "publisher": "republika.co.id",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTTZpWm04eTdONVJpQ0pqeElJbVFOTW1RSTNZYW1hNy1RcnBZTGNSdDlFbl9lM0ZNd2dwSnNBZVRQbk5PWUE0VUVIUmw5U1JYelc3VkZZeU04Q0FmU1JEY0tVWTFPcHlWNU5GX2ZabnZlLUUzY2hOUkNLQ0ctTDg4dG1HOEd0eFNkYWw0RFJiaDkyVER0ME5BSW5vd3ZzeFFXcFBCc0hSaDRkN0o3akdN?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-22T12:17:41.000Z"
+    },
+    {
+      "title": "Dasco Kumpulkan Mensesneg, Bos Danantara & OJK, Ini Yang Dibahas",
+      "publisher": "CNBC Indonesia",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVmxjN3ZZT1NtQjYtRUxJMWlDdkxLeFR2ZHBPaUFOZTl1UGJXQmR4VURNTFNhTk9KazJSMnBES2NpSHQtTTFIQTMwZlNBRlZHQ2JfdWlRMUhjbE5XWnAxNFlhdm1PRjN6VWo0c1p4NW1ZaFM0UzhTdDBNSlc4OEg3V2ZKdzdVMmFrOFZVdndTTEo1VUwyLTRlYkZyOG1OZWI0WG5hM0dnak1GUWFoS0s5M3A0U3dLRU9wcFI0Si1kd9IBxAFBVV95cUxPTFI2cWZoMm9aNzZNUVdWTDhmclY1U1BHMmxJakg0TWRndmVJU0ZmeUNqZ185X1Z0c2NSNmZwbHNsV2R2NVpyQ1gtNGFHdVg1ZDBrWV9kb09SbTROak9Dd00xNUtzZXVaaDdjWHdSUXhIanRVSlQ3YXREVkxCMXliZi0wY2x2X2M3cm1MVTlzcy0yYkNfZTZOYWc2UXJoYWFyOGI5anNPX0VtbUVtUkV0ajFWclVYamQwaWwxaWJJQUFiSlY5?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-22T10:52:32.000Z"
+    },
+    {
+      "title": "PLN Siapkan Cadangan Daya 12.408 MW untuk Amankan Pasokan Listrik Nataru",
+      "publisher": "kontan.co.id",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQmJjVGhvSDhNR2h1UFJ6c09sYURuZUNmOFdYU2Q3M1dyLVhSMjVHOGVvQlJNOXFZNnFPdkFValJHNXBfYVVkZFJLYTZ3VmkxNmI1RGxkTzZwOW1aZkJ4amtxUlFvcG9Ld0x4MVVycFRDV2RIQ3lGRHRWLW5IS2lZZVc3MDI1ZzlxbVdwNHFpSW1HQU9oOUVpeHFOVzRhcXZRb2xDQ0xVNlE0UdIBowFBVV95cUxOaTJiMHJlQUVxRGYzQWFRXzI3UFlSU0dLdUZVYmU2WExHbHFndEVqc1lzeDFoZTFzd2tWMWlXQmJXbTMteG9DTlFpbGhaSHlGTWFsV0Jnc3luLWxLU2FtODlxb0pxX2tVQzIxTjRWSDhsYzlzaDBGQmcwSFdrWVk3WlF4LWFMUzlXcnktNHBMYjdkdzlvdC1ubXlvb054RV9WaDRr?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-22T08:24:20.000Z"
+    }
+  ],
+  "trends": [
+    {
+      "themeKey": "danantara-bumn-karya-restructuring",
+      "theme": "R&I mempertahankan rating Indonesia di BBB+ sambil menyoroti subsidi BBM dan Danantara, bersamaan dengan klaim penghematan Rp22 triliun dari pemangkasan 512 anak cucu BUMN",
+      "occurrences": 7,
+      "firstSeen": "2026-11-23",
+      "lastSeen": "2026-12-22",
+      "status": "structural",
+      "domain": "corporate"
+    },
+    {
+      "themeKey": "ai-model-safety-frontier",
+      "theme": "OpenAI merilis GPT-6.2 Cyber untuk riset kerentanan dan reverse engineering biner lewat program Daybreak",
+      "occurrences": 7,
+      "firstSeen": "2026-11-23",
+      "lastSeen": "2026-12-22",
+      "status": "structural",
+      "domain": "ai"
+    },
+    {
+      "themeKey": "pln-grid-investment",
+      "theme": "PLN jajaki swasta untuk transmisi antarpulau, sementara IEEFA menyebut solar dan baterai lebih murah daripada kapasitas gas baru",
+      "occurrences": 6,
+      "firstSeen": "2026-11-23",
+      "lastSeen": "2026-12-22",
+      "status": "structural",
+      "domain": "energy"
+    },
+    {
+      "themeKey": "indonesia-geothermal-concession-reform",
+      "theme": "IEA mencatat permintaan batu bara global naik pada 2026 karena krisis Hormuz; HBA Desember menembus USD136,48 per ton, ICP November turun ke USD95,11 per barel",
+      "occurrences": 5,
+      "firstSeen": "2026-11-23",
+      "lastSeen": "2026-12-21",
+      "status": "structural",
+      "domain": "energy"
+    },
+    {
+      "themeKey": "nuclear-ai-datacenter-power",
+      "theme": "Pembangkit 50 MW di Bulukumba mulai beroperasi, Sungguminasa menyusul; benang pasokan listrik untuk beban besar bergerak ke tahap operasi",
+      "occurrences": 4,
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-12-21",
+      "status": "structural",
+      "domain": "energy"
+    }
+  ],
+  "meta": {
+    "tierCounts": {
+      "1": 15,
+      "2": 14,
+      "3": 9
+    },
+    "candidateCount": 440,
+    "poolSize": 110,
+    "generatedAt": "2026-12-22T23:57:36.132Z",
+    "engineVersion": "2.1.0",
+    "model": "deepseek-deepseek-chat"
+  }
+}

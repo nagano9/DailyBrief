@@ -1,0 +1,355 @@
+{
+  "slug": "2026-12-23",
+  "date": "2026-12-23",
+  "lang": "en",
+  "title": "PLN's Gas Fuel Bill, Danantara's Sharia Arm, and the Frontier Safety Case",
+  "dek": "Three primary-source moves land on the same question: who holds the cost and the accountability when infrastructure and agentic systems scale.",
+  "domains": [
+    "energy",
+    "corporate",
+    "ai"
+  ],
+  "summary": "PLN's shift toward added gas capacity carries a potential US$3.9 billion annual fuel-cost increase, and IEEFA puts solar-plus-storage below the cost of that planned gas, which turns grid planning into a cost-of-branch decision. Danantara is assembling a sharia insurance arm and completing three sharia business units by March 2027 while a coordination meeting with OJK and the State Secretariat keeps its governance under active watch. OpenAI published how it uses safety cases to start or pause training runs, and Anthropic expanded Claude safeguards on AI research; together with DeepMind's security oversight agent for AI agents, safety is becoming a gate in the release process rather than a post-deployment policy. Mubadala Energy took a final investment decision on the deepwater Tangkulo field, which tests whether Indonesia's gas supply chain can be built on foreign operator timelines.",
+  "signals": [
+    {
+      "rank": 1,
+      "domain": "energy",
+      "themeKey": "pln-grid-investment",
+      "entities": [
+        "PLN",
+        "IEEFA",
+        "Kontan"
+      ],
+      "headline": "Adding gas capacity could raise PLN fuel costs by US$3.9 billion a year",
+      "whatChanged": "Kontan reports that PLN's added gas-fired generation could lift annual fuel costs by up to US$3.9 billion, a figure published the same week that IEEFA concluded solar and battery storage can supply electricity more cheaply than Indonesia's planned new gas capacity.",
+      "whyItMatters": "This continues pln-grid-investment, now at structural status. The archive has tracked PLN's transmission investment and the grid operator's effort to bring in private capital for inter-island lines; the accumulation now implies that the binding constraint is the cost of the marginal generation branch, since a gas-heavy dispatch plan sets the fuel bill that determines how much capital is available for transmission.",
+      "secondOrder": "If gas dominates dispatch, the transmission build financed by state capital is priced against a higher operating cost base, which weakens the case for the very lines that renewables would need and shifts risk onto the buyer of the power rather than the generator. Planning stages that separate fuel-cost exposure from capital expenditure will reach different conclusions from those that bundle them.",
+      "action": "Ask PLN's planning team to model the ten-year fuel-cost trajectory under a gas-dominant branch against a solar-plus-storage branch, then treat the difference as the financing envelope available for transmission and report the gas exposure separately in every power purchase agreement review this week.",
+      "strength": "actionable",
+      "sourceUrls": [
+        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa2hNTGxzeDRuLXRjUmtRbjVXaFVrb0dKaHZmLWpJMTk4LWt4VTlJd0xtT05aNEpLZHZlODV3VHFhS29CSVFSVmhzRGhiYjNMeExEdm5GQU9Nb3I4VUZPemx4cXJqR2t1Mmc1Um1nM2dmRkVGMzJwMmM2XzcxV1J5YTVHSWFITUxMcVcxVlRkR1JBVVdBUU9paGNHNVhiSG5tLXdER25MZ1ZRdE1IUU5OaXRBbDdlUm5J0gGyAUFVX3lxTE9HX0tYeS1vWmd2c1lDelQwamZtU09vWXo2TWVSYk5zZ2t1M1BuamhlSjA4MHJPSjdMVjJsU2RITnB0OUNXQW1nMUt2Rnd1R3paWnVzTExkUFVOdk03S3Rjbm1sNVVRSUVHUzh0aWx2ZnFYZTd5RGJOQmJfd0N0Y3c5OWFTSlpZREYxdEFxeU8yQnF0QUJhMDczd2cxVDFXVkhOdU9FQ3FxWjI4R2VYSzNjYXc?oc=5",
+        "https://www.eco-business.com/news/report-finds-solar-and-battery-storage-cheaper-than-indonesias-planned-new-gas-capacity/"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 2,
+        "hasPrimary": false
+      },
+      "trend": {
+        "themeKey": "pln-grid-investment",
+        "status": "structural",
+        "occurrences": 7,
+        "firstSeen": "2026-11-23",
+        "spanDays": 30
+      }
+    },
+    {
+      "rank": 2,
+      "domain": "corporate",
+      "themeKey": "danantara-bumn-karya-restructuring",
+      "entities": [
+        "Danantara",
+        "AJSI",
+        "OJK",
+        "Dasco"
+      ],
+      "headline": "Danantara assembles AJSI and targets March 2027 for three sharia units",
+      "whatChanged": "Republika reports Danantara is preparing AJSI and that the portfolios of three sharia business units (UUS) will be completed by March 2027; separately, CNBC Indonesia reports a meeting convened by Dasco with the State Secretariat, Danantara leadership and OJK.",
+      "whyItMatters": "This continues danantara-bumn-karya-restructuring, a structural theme at seven mentions since late November. The archive already holds rating commentary flagging Danantara alongside fuel subsidies; the accumulation now implies the fund is building a regulated financial-services perimeter inside the state corporate structure, which is a supervisory problem as much as a financing one.",
+      "secondOrder": "A sharia insurance arm and completed sharia units place Danantara entities inside OJK's licensing and prudential reach, which means consolidation decisions, related-party transactions and capital injections become examiner questions rather than internal restructuring choices. The fund's capacity to move capital quickly across SOEs narrows once an entity on the other side of the transaction is a supervised financial institution.",
+      "action": "Map which Danantara entities will sit inside the OJK perimeter after March 2027 and flag any transfer priced between related parties, before the first quarter's capital actions are committed.",
+      "strength": "material",
+      "sourceUrls": [
+        "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTTZpWm04eTdONVJpQ0pqeElJbVFOTW1RSTNZYW1hNy1RcnBZTGNSdDlFbl9lM0ZNd2dwSnNBZVRQbk5PWUE0VUVIUmw5U1JYelc3VkZZeU04Q0FmU1JEY0tVWTFPcHlWNU5GX2ZabnZlLUUzY2hOUkNLQ0ctTDg4dG1HOEd0eFNkYWw0RFJiaDkyVER0ME5BSW5vd3ZzeFFXcFBCc0hSaDRkN0o3akdN?oc=5",
+        "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVmxjN3ZZT1NtQjYtRUxJMWlDdkxLeFR2ZHBPaUFOZTl1UGJXQmR4VURNTFNhTk9KazJSMnBES2NpSHQtTTFIQTMwZlNBRlZHQ2JfdWlRMUhjbE5XWnAxNFlhdm1PRjN6VWo0c1p4NW1ZaFM0UzhTdDBNSlc4OEg3V2ZKdzdVMmFrOFZVdndTTEo1VUwyLTRlYkZyOG1OZWI0WG5hM0dnak1GUWFoS0s5M3A0U3dLRU9wcFI0Si1kd9IBxAFBVV95cUxPTFI2cWZoMm9aNzZNUVdWTDhmclY1U1BHMmxJakg0TWRndmVJU0ZmeUNqZ185X1Z0c2NSNmZwbHNsV2R2NVpyQ1gtNGFHdVg1ZDBrWV9kb09SbTROak9Dd00xNUtzZXVaaDdjWHdSUXhIanRVSlQ3YXREVkxCMXliZi0wY2x2X2M3cm1MVTlzcy0yYkNfZTZOYWc2UXJoYWFyOGI5anNPX0VtbUVtUkV0ajFWclVYamQwaWwxaWJJQUFiSlY5?oc=5"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 2,
+        "hasPrimary": false
+      },
+      "trend": {
+        "themeKey": "danantara-bumn-karya-restructuring",
+        "status": "structural",
+        "occurrences": 8,
+        "firstSeen": "2026-11-23",
+        "spanDays": 30
+      }
+    },
+    {
+      "rank": 3,
+      "domain": "ai",
+      "themeKey": "ai-model-safety-frontier",
+      "entities": [
+        "OpenAI",
+        "Anthropic",
+        "Claude",
+        "Reuters"
+      ],
+      "headline": "OpenAI publishes its safety-case method and Anthropic widens Claude research safeguards",
+      "whatChanged": "OpenAI published an update explaining how it uses safety cases to decide when to start or pause a training run, covering alignment, containment and monitoring assessments; Reuters reports that Anthropic expanded Claude safeguards on AI research, and TechCrunch reported questions about whether the restriction serves safety or shields Anthropic from competitors.",
+      "whyItMatters": "This continues ai-model-safety-frontier, at structural status. The archive has tracked GPT-6.2 Cyber and the same labs' frontier releases; the accumulation now implies safety evaluation is a gate on the release calendar, so the pace of a launch depends on an internal assessment a competitor cannot observe.",
+      "secondOrder": "When a lab pauses or restricts research access on its own safety assessment, rivals gain nothing verifiable from the disclosure and customers cannot audit the claim, so procurement teams will start demanding contractual evidence of evaluation thresholds. Safety methodology becomes a negotiating term in enterprise contracts and a barrier-to-entry argument in licensing debates rather than a research footnote.",
+      "action": "In vendor diligence, ask each frontier provider for the written criteria that trigger a training pause and for the monitoring records that would be produced if it happened, then compare those answers against the published safety-case text before any multi-year commitment.",
+      "strength": "material",
+      "sourceUrls": [
+        "https://openai.com/index/openai-safety-cases-update",
+        "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYjFsOWpZZmhyZEVFSTVtWnRpWVZfWXNXLTRpLXktd2c5cUUweC0xOEhiSEFqTWZydzAyaS1mRzZmUXJZNDg4a3VtMmJMQmFEeUpLRmdJOUlXYzZkeVRUZWdoMWtRYVVPdkh1QVRqODZvNUJiY0llOWtmX3BCUnBtQkdkNTkzM29YMmlocUNoNzd0S0dYWUwxLURNYkFsb3hjdzZSWjNFWFZhMTA?oc=5"
+      ],
+      "secondOrderUrls": [
+        "https://news.google.com/rss/articles/CBMisgFBVV95cUxQU25qRGVRVTF4UnVEQ3FiR1h4U2NiUmxLNkRyTkdjZ3I1SWhhb3NCTHk2UGQ4WDBSR1VUb28yc3c2VkwxUUhZWGwzTERrb3N1RmpXODhkSi1fanpMQnhPX25LeXI5czhKM3A3MkEyRHBJamNneHY4SUtvZEpGMUlOU3hFbDdOVlFsZEV3X2JycHdOeUpYTzh3a2dtZHhIa1hHb1BLNjVtaWZIaENJZlhsZjZn?oc=5"
+      ],
+      "corroboration": {
+        "publishers": 2,
+        "hasPrimary": true
+      },
+      "trend": {
+        "themeKey": "ai-model-safety-frontier",
+        "status": "structural",
+        "occurrences": 8,
+        "firstSeen": "2026-11-23",
+        "spanDays": 30
+      }
+    },
+    {
+      "rank": 4,
+      "domain": "ai",
+      "themeKey": "enterprise-ai-data-privacy-contracts",
+      "entities": [
+        "Google DeepMind",
+        "Gemini Titanium",
+        "OpenRouter"
+      ],
+      "headline": "DeepMind puts a security oversight agent inside AI agents",
+      "whatChanged": "Google DeepMind published an early assessment of its built-in security oversight agent for AI agents, alongside a separate December 16 release on frontier cyber defense with Gemini Titanium; on the same day OpenRouter announced a Verified ZDR option for zero data retention.",
+      "whyItMatters": "This continues enterprise-ai-data-privacy-contracts, a recurring theme the archive has followed through Model Context Protocol patches and vulnerability counts. The pattern is that agent security and data-handling controls are shipping as features inside agent runtimes, so the control layer is moving from the buyer's perimeter into the vendor's product.",
+      "secondOrder": "Auditors who previously inspected the buyer's gateway will now need evidence from inside the agent framework itself, and a vendor that supplies both the agent and its oversight agent is assessing its own work. Security attestation will depend on logs the vendor controls, and the Verified ZDR announcement indicates providers are already turning data retention into an auditable product claim.",
+      "action": "Add two questions to every agent vendor review: which third party can read the oversight agent's logs, and what retention guarantee the contract states in verifiable terms. Require the answer before signature.",
+      "strength": "emerging",
+      "sourceUrls": [
+        "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+        "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+        "https://openrouter.ai/blog/announcements/verified-zdr/"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 2,
+        "hasPrimary": true
+      },
+      "trend": {
+        "themeKey": "enterprise-ai-data-privacy-contracts",
+        "status": "recurring",
+        "occurrences": 3,
+        "firstSeen": "2026-11-23",
+        "spanDays": 30
+      }
+    },
+    {
+      "rank": 5,
+      "domain": "energy",
+      "themeKey": "pln-grid-investment",
+      "entities": [
+        "Mubadala Energy",
+        "Tangkulo",
+        "South Andaman"
+      ],
+      "headline": "Mubadala Energy takes final investment decision on deepwater Tangkulo field",
+      "whatChanged": "DetikFinance reports Mubadala Energy decided to invest in the deepwater Tangkulo field in the South Andaman block, with first production expected in 2029.",
+      "whyItMatters": "Foreign-operated gas projects arriving on a 2029 timeline give Indonesia's added gas capacity an offtake partner without state capital. The decision moves the country's gas expansion from a PLN planning assumption to a supplier commitment, which locks in the dispatch expectation behind the fuel-cost exposure.",
+      "secondOrder": "Deepwater production arriving in three years commits the system to gas-shaped infrastructure long after the 2030 renewable targets are due, so the onshore facilities and contracts built for that gas are hard to write down. Procurement of turbines and pipelines is a sunk signal against switching the branch to solar-plus-storage.",
+      "action": "Track Tangkulo through the government's approval stages and ask whether its volumes are contracted to PLN or to industrial offtakers, since that answer decides whether the project competes with or underwrites the gas fuel-cost trajectory.",
+      "strength": "emerging",
+      "sourceUrls": [
+        "https://finance.detik.com/energi/d-8810026/mubadala-garap-proyek-gas-laut-dalam-ri-produksi-awal-2029"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 1,
+        "hasPrimary": false
+      },
+      "trend": {
+        "themeKey": "pln-grid-investment",
+        "status": "structural",
+        "occurrences": 7,
+        "firstSeen": "2026-11-23",
+        "spanDays": 30
+      }
+    }
+  ],
+  "watchNext": [
+    {
+      "item": "PLN discloses the fuel-cost assumption behind its added gas capacity in the 2027 corporate plan",
+      "dueDate": "2027-01-31"
+    },
+    {
+      "item": "Danantara files the AJSI sharia insurance entity with OJK and completes the three sharia business units",
+      "dueDate": "2027-03-31"
+    },
+    {
+      "item": "First production from Mubadala Energy's Tangkulo field in the South Andaman block",
+      "dueDate": "2029-06-30"
+    },
+    {
+      "item": "OpenAI or Anthropic discloses an actual training pause or a published safety-case evaluation result",
+      "dueDate": "2027-03-31"
+    },
+    {
+      "item": "Next Model Context Protocol release and whether Verified ZDR appears in enterprise contracts",
+      "dueDate": "2027-01-31"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bringing real-time security oversight to AI agents",
+      "publisher": "Google DeepMind",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "tier": 1,
+      "primary": true,
+      "publishedAt": "2026-12-22T14:02:46.000Z"
+    },
+    {
+      "title": "An update on OpenAI’s approach to safety cases",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "tier": 1,
+      "primary": true,
+      "publishedAt": "2026-12-22T12:00:00.000Z"
+    },
+    {
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "publisher": "Google DeepMind",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "tier": 1,
+      "primary": true,
+      "publishedAt": "2026-12-16T16:00:35.000Z"
+    },
+    {
+      "title": "Tambah Pembangkit Gas, Biaya Bahan Bakar PLN Berpotensi Naik US$ 3,9 Miliar per Tahun",
+      "publisher": "kontan.co.id",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa2hNTGxzeDRuLXRjUmtRbjVXaFVrb0dKaHZmLWpJMTk4LWt4VTlJd0xtT05aNEpLZHZlODV3VHFhS29CSVFSVmhzRGhiYjNMeExEdm5GQU9Nb3I4VUZPemx4cXJqR2t1Mmc1Um1nM2dmRkVGMzJwMmM2XzcxV1J5YTVHSWFITUxMcVcxVlRkR1JBVVdBUU9paGNHNVhiSG5tLXdER25MZ1ZRdE1IUU5OaXRBbDdlUm5J0gGyAUFVX3lxTE9HX0tYeS1vWmd2c1lDelQwamZtU09vWXo2TWVSYk5zZ2t1M1BuamhlSjA4MHJPSjdMVjJsU2RITnB0OUNXQW1nMUt2Rnd1R3paWnVzTExkUFVOdk03S3Rjbm1sNVVRSUVHUzh0aWx2ZnFYZTd5RGJOQmJfd0N0Y3c5OWFTSlpZREYxdEFxeU8yQnF0QUJhMDczd2cxVDFXVkhOdU9FQ3FxWjI4R2VYSzNjYXc?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-22T15:11:40.000Z"
+    },
+    {
+      "title": "Mubadala Garap Proyek Gas Laut Dalam RI, Produksi Awal 2029",
+      "publisher": "detikFinance",
+      "url": "https://finance.detik.com/energi/d-8810026/mubadala-garap-proyek-gas-laut-dalam-ri-produksi-awal-2029",
+      "tier": 2,
+      "primary": false,
+      "publishedAt": "2026-12-22T15:59:30.000Z"
+    },
+    {
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "publisher": "TechCrunch",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQU25qRGVRVTF4UnVEQ3FiR1h4U2NiUmxLNkRyTkdjZ3I1SWhhb3NCTHk2UGQ4WDBSR1VUb28yc3c2VkwxUUhZWGwzTERrb3N1RmpXODhkSi1fanpMQnhPX25LeXI5czhKM3A3MkEyRHBJamNneHY4SUtvZEpGMUlOU3hFbDdOVlFsZEV3X2JycHdOeUpYTzh3a2dtZHhIa1hHb1BLNjVtaWZIaENJZlhsZjZn?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-19T20:05:57.000Z"
+    },
+    {
+      "title": "Report finds solar and battery storage cheaper than Indonesia's planned new gas capacity",
+      "publisher": "Eco-Business",
+      "url": "https://www.eco-business.com/news/report-finds-solar-and-battery-storage-cheaper-than-indonesias-planned-new-gas-capacity/",
+      "tier": 2,
+      "primary": false,
+      "publishedAt": "2026-12-21T08:30:00.000Z"
+    },
+    {
+      "title": "OpenRouter Introduces \"Verified ZDR\"",
+      "publisher": "Hacker News",
+      "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+      "tier": 3,
+      "primary": false,
+      "publishedAt": "2026-12-22T20:33:31.000Z"
+    },
+    {
+      "title": "Anthropic expands Claude safeguards on AI research",
+      "publisher": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYjFsOWpZZmhyZEVFSTVtWnRpWVZfWXNXLTRpLXktd2c5cUUweC0xOEhiSEFqTWZydzAyaS1mRzZmUXJZNDg4a3VtMmJMQmFEeUpLRmdJOUlXYzZkeVRUZWdoMWtRYVVPdkh1QVRqODZvNUJiY0llOWtmX3BCUnBtQkdkNTkzM29YMmlocUNoNzd0S0dYWUwxLURNYkFsb3hjdzZSWjNFWFZhMTA?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-19T02:01:00.000Z"
+    },
+    {
+      "title": "Danantara Siapkan AJSI, Portofolio Tiga UUS Rampung Maret 2027",
+      "publisher": "republika.co.id",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTTZpWm04eTdONVJpQ0pqeElJbVFOTW1RSTNZYW1hNy1RcnBZTGNSdDlFbl9lM0ZNd2dwSnNBZVRQbk5PWUE0VUVIUmw5U1JYelc3VkZZeU04Q0FmU1JEY0tVWTFPcHlWNU5GX2ZabnZlLUUzY2hOUkNLQ0ctTDg4dG1HOEd0eFNkYWw0RFJiaDkyVER0ME5BSW5vd3ZzeFFXcFBCc0hSaDRkN0o3akdN?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-22T12:17:41.000Z"
+    },
+    {
+      "title": "Dasco Kumpulkan Mensesneg, Bos Danantara & OJK, Ini Yang Dibahas",
+      "publisher": "CNBC Indonesia",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVmxjN3ZZT1NtQjYtRUxJMWlDdkxLeFR2ZHBPaUFOZTl1UGJXQmR4VURNTFNhTk9KazJSMnBES2NpSHQtTTFIQTMwZlNBRlZHQ2JfdWlRMUhjbE5XWnAxNFlhdm1PRjN6VWo0c1p4NW1ZaFM0UzhTdDBNSlc4OEg3V2ZKdzdVMmFrOFZVdndTTEo1VUwyLTRlYkZyOG1OZWI0WG5hM0dnak1GUWFoS0s5M3A0U3dLRU9wcFI0Si1kd9IBxAFBVV95cUxPTFI2cWZoMm9aNzZNUVdWTDhmclY1U1BHMmxJakg0TWRndmVJU0ZmeUNqZ185X1Z0c2NSNmZwbHNsV2R2NVpyQ1gtNGFHdVg1ZDBrWV9kb09SbTROak9Dd00xNUtzZXVaaDdjWHdSUXhIanRVSlQ3YXREVkxCMXliZi0wY2x2X2M3cm1MVTlzcy0yYkNfZTZOYWc2UXJoYWFyOGI5anNPX0VtbUVtUkV0ajFWclVYamQwaWwxaWJJQUFiSlY5?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-22T10:52:32.000Z"
+    }
+  ],
+  "trends": [
+    {
+      "themeKey": "danantara-bumn-karya-restructuring",
+      "theme": "R&I mempertahankan rating Indonesia di BBB+ sambil menyoroti subsidi BBM dan Danantara, bersamaan dengan klaim penghematan Rp22 triliun dari pemangkasan 512 anak cucu BUMN",
+      "occurrences": 7,
+      "firstSeen": "2026-11-23",
+      "lastSeen": "2026-12-22",
+      "status": "structural",
+      "domain": "corporate"
+    },
+    {
+      "themeKey": "ai-model-safety-frontier",
+      "theme": "OpenAI merilis GPT-6.2 Cyber untuk riset kerentanan dan reverse engineering biner lewat program Daybreak",
+      "occurrences": 7,
+      "firstSeen": "2026-11-23",
+      "lastSeen": "2026-12-22",
+      "status": "structural",
+      "domain": "ai"
+    },
+    {
+      "themeKey": "pln-grid-investment",
+      "theme": "PLN jajaki swasta untuk transmisi antarpulau, sementara IEEFA menyebut solar dan baterai lebih murah daripada kapasitas gas baru",
+      "occurrences": 6,
+      "firstSeen": "2026-11-23",
+      "lastSeen": "2026-12-22",
+      "status": "structural",
+      "domain": "energy"
+    },
+    {
+      "themeKey": "indonesia-geothermal-concession-reform",
+      "theme": "IEA mencatat permintaan batu bara global naik pada 2026 karena krisis Hormuz; HBA Desember menembus USD136,48 per ton, ICP November turun ke USD95,11 per barel",
+      "occurrences": 5,
+      "firstSeen": "2026-11-23",
+      "lastSeen": "2026-12-21",
+      "status": "structural",
+      "domain": "energy"
+    },
+    {
+      "themeKey": "nuclear-ai-datacenter-power",
+      "theme": "Pembangkit 50 MW di Bulukumba mulai beroperasi, Sungguminasa menyusul; benang pasokan listrik untuk beban besar bergerak ke tahap operasi",
+      "occurrences": 4,
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-12-21",
+      "status": "structural",
+      "domain": "energy"
+    }
+  ],
+  "meta": {
+    "tierCounts": {
+      "1": 15,
+      "2": 14,
+      "3": 9
+    },
+    "candidateCount": 440,
+    "poolSize": 110,
+    "generatedAt": "2026-12-22T23:57:45.435Z",
+    "engineVersion": "2.1.0",
+    "model": "deepseek-deepseek-chat"
+  }
+}
