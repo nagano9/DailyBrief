@@ -1,0 +1,343 @@
+{
+  "slug": "2026-12-24",
+  "date": "2026-12-24",
+  "lang": "id",
+  "title": "Danantara menata ulang sekuritas dan asuransi BUMN, OpenAI mengunci safety case, tarif listrik 13 golongan berlaku",
+  "dek": "Tiga perkembangan struktural sekaligus: restrukturisasi portofolio jasa keuangan BUMN di bawah Danantara, safety case OpenAI menjadi tata kelola training run, dan reformasi tarif serta pengawasan sambungan pusat data mengubah kalkulasi investasi listrik.",
+  "domains": [
+    "corporate",
+    "ai",
+    "energy"
+  ],
+  "summary": "Danantara memperluas mandatnya ke jasa keuangan: BRIDS berpindah dari BRI ke BNI dan portofolio BRI Life serta AXA Mandiri dialihkan ke asuransi jiwa syariah baru, melanjutkan konsolidasi portofolio UUS. Di sisi AI, OpenAI mempublikasikan kerangka safety case yang menentukan kapan training run dimulai atau dihentikan, sementara regulator grid AS menyerukan penghentian sambungan pusat data, menandakan listrik menjadi kendala nyata. Di energi, tarif listrik 13 golongan PLN resmi berlaku 24 Desember 2026 dan IEA menyatakan kapasitas terbarukan tumbuh lebih cepat dari target nasional namun belum cukup untuk tripling COP28. Benang penghubungnya: keputusan investasi kini bergantung pada tata kelola portofolio, kerangka risiko AI, dan ketersediaan grid.",
+  "signals": [
+    {
+      "rank": 1,
+      "domain": "corporate",
+      "themeKey": "danantara-bumn-karya-restructuring",
+      "entities": [
+        "Danantara",
+        "BRI",
+        "BNI",
+        "BRIDS",
+        "BRI Life",
+        "AXA Mandiri"
+      ],
+      "headline": "Danantara pindahkan BRIDS dari BRI ke BNI dan bentuk asuransi jiwa syariah",
+      "whatChanged": "BRI melepas BRIDS ke BNI dalam penataan bisnis sekuritas BUMN, dan Danantara membentuk asuransi jiwa syariah dengan portofolio BRI Life hingga AXA Mandiri dialihkan [99][72].",
+      "whyItMatters": "Konsolidasi ini melampaui konsolidasi UUS yang ditargetkan rampung Maret 2027, karena kini mencakup sekuritas dan asuransi jiwa. Danantara berperan sebagai pemegang saham yang mendikte alokasi lini usaha antar bank BUMN, bukan sekadar pemilik pasif.",
+      "secondOrder": "Jika sekuritas dan asuransi dikonsolidasikan di bawah satu payung, valuasi dan risiko jasa keuangan BUMN akan dinilai sebagai satu blok, sehingga penawaran saham perdana atau masuknya investor strategis menuntut disclosure gabungan dan tata kelola benturan kepentingan antar entitas.",
+      "action": "Petakan rantai kepemilikan BRI, BNI, BRIDS, BRI Life, dan AXA Mandiri pasca transaksi, lalu tandai keputusan yang memerlukan persetujuan OJK dan benturan kepentingan yang harus diungkap.",
+      "strength": "material",
+      "sourceUrls": [
+        "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRWdfbjFzamJpMXlPT095T3Y2XzV4TmlGNEJNd0tEQzdjVGxTRUJqNHB2eUFjTDFDalVPVmN2V3RNcEdBX0JqejBndjNRSGxud2ExeXZFXzV6bUVOUDdhTGZ0d0ptQWoxUkdOeElIOGFuYkt2TnRuTElVRkIwQWRueXFCbk42WGNkQmZwMUhiYTJrQjhTQ3hjNEVQdDdhZG9fbUHSAZsBQVVfeXFMTnNhcFRpY3JBLV9DcWNkNWJ6dXE0TENHaHVkZ1FoWG1xYVZwNEFCOTF1Yzc5cEYwaUZFUWRFWjZXZXNqcXM1T1pkT0F1ZEg3al9XY3BFVVZSVnFyaWZYZmFCSjhTZkZBZ055aVdNN21YWnpfMm8xVlRrZXVhNzlDU1BORXExSmNKbjk1OXg4eEhveVZ5Z2ZtWjBvZmM?oc=5",
+        "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWm5obk5NcGhoZlNzMVhzSlRGdVRrWC0wdFhzUzBqaXZjZWZ6cktVczFxRE5NQTRHNjhreFVEV1A4dlhQU2ZBb21yWUx3MFdvZTQ1Q3U0djQyMmd6amVGTzduWHA1cDVXVzJrNGt0ZFVBT0JRTVdJOUtJbGlleUFVaXo3ZGdmTGc4VjlCZ2FhMi1iSm15S05JbVVwZmFpZklDRnV1RWpiaTFndFBBQ0VoTkFJMjlFLWxOaG9tbTFTRV9tOTcwM2lv?oc=5"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 2,
+        "hasPrimary": false
+      },
+      "trend": {
+        "themeKey": "danantara-bumn-karya-restructuring",
+        "status": "structural",
+        "occurrences": 8,
+        "firstSeen": "2026-11-24",
+        "spanDays": 30
+      }
+    },
+    {
+      "rank": 2,
+      "domain": "ai",
+      "themeKey": "ai-model-safety-frontier",
+      "entities": [
+        "OpenAI",
+        "alignment",
+        "containment",
+        "monitoring"
+      ],
+      "headline": "OpenAI mempublikasikan kerangka safety case untuk memulai atau menghentikan training run",
+      "whatChanged": "OpenAI menjelaskan bagaimana tim menilai alignment, containment, dan monitoring untuk memutuskan apakah training run dimulai atau dijeda [15].",
+      "whyItMatters": "Safety case berubah dari dokumen kepatuhan menjadi gerbang operasional yang menentukan jadwal training model frontier. Ini melanjutkan benang yang sama sejak 24 November, dan kini mekanismenya eksplisit.",
+      "secondOrder": "Jika kapasitas training dibatasi oleh safety case, keunggulan kompetitif bergeser dari jumlah GPU ke kualitas evaluasi dan dokumentasi risiko. Pembeli enterprise akan menuntut bukti safety case sebagai bagian kontrak, sehingga biaya kepatuhan masuk ke struktur biaya model.",
+      "action": "Minta ringkasan safety case dari vendor model yang dipakai, lalu masukkan klausul hak audit dan kewajiban notifikasi jeda training ke kontrak pengadaan AI.",
+      "strength": "material",
+      "sourceUrls": [
+        "https://openai.com/index/openai-safety-cases-update"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 1,
+        "hasPrimary": true
+      },
+      "trend": {
+        "themeKey": "ai-model-safety-frontier",
+        "status": "structural",
+        "occurrences": 8,
+        "firstSeen": "2026-11-24",
+        "spanDays": 30
+      }
+    },
+    {
+      "rank": 3,
+      "domain": "energy",
+      "themeKey": "pln-grid-investment",
+      "entities": [
+        "pusat data",
+        "jaringan listrik AS",
+        "Reuters",
+        "PLN"
+      ],
+      "headline": "Regulator grid AS menyerukan penghentian sambungan pusat data baru",
+      "whatChanged": "Pengawas grid terbesar AS menyerukan penghentian sambungan pusat data ke jaringan listrik [58], sementara Reuters mencatat kebutuhan listrik AI sedang mengubah jaringan listrik AS [32].",
+      "whyItMatters": "Kendala AI berpindah dari chip ke interkoneksi listrik. Antrean sambungan menjadi variabel penentu lokasi pusat data, dan negara dengan kapasitas grid lebih longgar seperti Indonesia mendapat peluang menarik investasi komputasi.",
+      "secondOrder": "Jika sambungan ditunda di AS, operator pusat data akan mencari yurisdiksi dengan aturan interkoneksi lebih cepat, sehingga permintaan listrik Indonesia dari pusat data dapat naik lebih cepat dari proyeksi RUPTL dan menekan PLN menyiapkan kapasitas serta skema tarif khusus.",
+      "action": "Perbarui asumsi permintaan listrik pusat data dalam rencana perluasan PLN dengan skenario relokasi beban dari AS, dan siapkan kerangka tarif interkoneksi untuk beban besar.",
+      "strength": "emerging",
+      "sourceUrls": [
+        "https://news.google.com/rss/articles/CBMiswFBVV95cUxQV0lQb1p3eXNCbURxTS1SQUlfWTNPXzdqaUNTdWQyTlVYc1EzODN0MklqYll6QkpIbnZ1T2FxOWkxM0tqVUJSVklxNTdKMmVXUHc0YURnWjNnX3IzZjR6Ujdxd3lDODlwNGxpRUl5ZUVkVTJXVDJYOHRiSkFadVVnWjZDT29rZzJEV1h0TkpYcUZ3alFlT1N1dVQ0bndCWjVuS1pBYjRIU19ZMUU0Z3d1b2Zkbw?oc=5",
+        "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeXV2ZDhyNllNME8wUHdPOGVZTHFnYTZjR2JiaFozd3dzQXE4YnE3RlpFWmxXVEZ1YlZuOTBuUFRyNk9uaFRjckx2U1g5alJ0Z0pKNElIVWxqY0NvY3hRcHltYWJraU5Sbjg1Z2NqdEJfazRDYTR5M2p5QUs0cWt2X2RLbGkxRml2blAtMlBTYnBmQW5oRWhGX1kxNW4zSnlkZW9BbEJB?oc=5"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 2,
+        "hasPrimary": false
+      },
+      "trend": {
+        "themeKey": "pln-grid-investment",
+        "status": "structural",
+        "occurrences": 7,
+        "firstSeen": "2026-11-24",
+        "spanDays": 30
+      }
+    },
+    {
+      "rank": 4,
+      "domain": "energy",
+      "themeKey": "pln-transmisi-investasi",
+      "entities": [
+        "PLN",
+        "transmisi Jawa-Bali",
+        "Kementerian Keuangan",
+        "Nataru"
+      ],
+      "headline": "Tarif listrik 13 golongan pelanggan PLN resmi berlaku 24 Desember 2026",
+      "whatChanged": "Tarif listrik untuk 13 golongan pelanggan PLN resmi berlaku mulai 24 Desember 2026 [23], bersamaan dengan penguatan transmisi Jawa-Bali untuk keandalan selama Nataru [100].",
+      "whyItMatters": "Penyesuaian tarif mengubah penerimaan PLN tepat saat biaya bahan bakar berpotensi naik hingga US$3,9 miliar per tahun akibat tambahan pembangkit gas. Tarif menjadi instrumen untuk menutup selisih biaya pasokan.",
+      "secondOrder": "Jika tarif disesuaikan bertahap, tekanan pada kompensasi energi dari Kementerian Keuangan dapat berkurang, sehingga ruang fiskal untuk transmisi dan energi terbarukan lebih besar, tetapi konsumen industri akan meninjau ulang kontrak pasokan jangka panjang.",
+      "action": "Bandingkan tarif baru per golongan dengan struktur biaya bahan bakar 2026, lalu hitung dampaknya pada kompensasi energi dan kas PLN.",
+      "strength": "material",
+      "sourceUrls": [
+        "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSkM0Z1R4dkpYXzdlSm5Bc2o0OW5FdmFLN0tyOHNOTHZqVnFPUF95a01YMWZDOS1iUnQza2tucWVKQ2J6enhTRHdUN3F5N1RIX1NkODloNWczaTBGR18xb1dXbXN3U01NQmdGQmhGUHdRTXZtY0hELU9fSHpSaDBTb013QXZBMGwtRGR2SGlRUEd1ZjNkQnN3Q1A2cWRQaUVqcDBfWnFySE0xTGZLenVZQTNlU0lxZlBraVhXRmJHMEc3c2vSAcgBQVVfeXFMUDBOWGJZSUkxVzJ1OWFyUjN1d0dlU2JuZFNla2tQQktac0dpMy03d2g2QVEtOUVfMk1fZ2FhUXNPM2U5THI5QzJzZW51ZmVycDVKXzdYOEpWMEROSG1JZ1VxVlBNUTlRS1IyTkhUVHdhWEQ5MWxEb1JxWE5IbFJINFJ2TE9RS2F6NnY4NGtZd3R0emF4U25wbFNYMHVncWRVZFVjM0NCeEdTQTA1VnNFTHMxaG5Xb1FYVmNaWnQ5T2ktalZXeGc5bU8?oc=5",
+        "https://news.google.com/rss/articles/CBMirgFBVV95cUxOblhoVV9WcElETmdzcUI2UG1uNHNsZE10MVJXQ3FROEVpUklyOUs1blRmS1pReUxmTHhWUlFXM1UtVDRZVGFZSkluTFpYQl8ydDczYVU4bWh6Z3daZkc0c29ha1htaThSUDQ3aXdZWmdJM0ZYaUx3VFF2Tzhya0tEZV9td0tXQU1hNFFZMHBGeThRaWg2Ym05dHl0S0hlUEU3dEFGWTlDOEhZREh0NlHSAacBQVVfeXFMTThkVDMtRkhjRFlJRC1IR3doaEsteENPQ2dsdHNpMk1mNGIxQkcxU0JwUXdxbFRyNExPM3JVc0UzR3U3VlExTHFtVjNCUjBiLXVNQ0RObERDV2Uxcm9JTXNFZ0dMNktsanZldXNvai00VzFHRTZ6cjRJSV9BWGRqQVRnS0E5b1RwSnVZZXhKNVVkaDFnaFBfbjBJWTlTQmktem82SlBKOW8?oc=5"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 2,
+        "hasPrimary": false
+      },
+      "trend": {
+        "themeKey": "pln-transmisi-investasi",
+        "status": "structural",
+        "occurrences": 5,
+        "firstSeen": "2026-11-25",
+        "spanDays": 29
+      }
+    },
+    {
+      "rank": 5,
+      "domain": "energy",
+      "themeKey": "indonesia-geothermal-concession-reform",
+      "entities": [
+        "IEA",
+        "COP28",
+        "RUPTL"
+      ],
+      "headline": "IEA menilai kapasitas terbarukan tumbuh lebih cepat dari target nasional, tetapi belum cukup untuk tripling COP28",
+      "whatChanged": "IEA menyatakan kapasitas terbarukan dunia tumbuh lebih cepat daripada target nasional, namun aksi lebih kuat dibutuhkan untuk memenuhi target tripling COP28 [21][47].",
+      "whyItMatters": "Target nasional kini menjadi lantai, bukan plafon. Negara yang kapasitas terbarukannya tumbuh lebih cepat dari rencana seperti Indonesia akan menghadapi tekanan untuk menaikkan target dalam dokumen perencanaan berikutnya.",
+      "secondOrder": "Jika target dinaikkan, jalur investasi bergeser ke transmisi dan penyimpanan, bukan sekadar pembangkit. Penundaan transmisi akan menjadi risiko utama pencapaian target dan menekan lembaga pembiayaan untuk mengalihkan prioritas ke grid.",
+      "action": "Tinjau target terbarukan dalam RUPTL terhadap metrik IEA, lalu identifikasi bagian yang bergantung pada penambahan kapasitas transmisi dan penyimpanan.",
+      "strength": "emerging",
+      "sourceUrls": [
+        "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZDlOcElFVzlxNTJUeWtndWRZbXhSUUZLcERxOWU0TUxLSnQyRXhKc0ZGakRfdWE4bHI5RlBqb20tUkl2NGpLR1RRaEVuWWpoWnRac0VWZUpSYWZGMkg1Y1RURkRFMVJXU1loOE5WNHhIdTVWYzBEMm5Id1RBS3JVMks2di1YcmlXemg0RGI3VWtwT1NGcUxMdWF0YmlaTURLRTR6VUhoUGhyeEZUYXRnbkNnQ2k0SHZOSm50VXV1TEdjcjVHMUxoNmhNbk41SDJjLUl4aXhkSQ?oc=5",
+        "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbjR4dEhjVTFORjFEQjVCT2cxWUt0NkVXY0JmSjJqUTRYVDU4VnM0dC1VUEtYbXdxNkdkUTUzS3JzWnZlMFNmWFI0NHp6VURvTGd3OWlrTVZ5clpVV2pjZmNJU0taQUNFenhXZDRFZ1pGMGVJS3IxN1ZtNzVVTkdJMC1nTUpzWTA?oc=5"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 1,
+        "hasPrimary": true
+      },
+      "trend": {
+        "themeKey": "indonesia-geothermal-concession-reform",
+        "status": "structural",
+        "occurrences": 5,
+        "firstSeen": "2026-11-24",
+        "spanDays": 30
+      }
+    }
+  ],
+  "watchNext": [
+    {
+      "item": "Persetujuan OJK atas pindahnya BRIDS ke BNI dan pembentukan asuransi jiwa syariah Danantara",
+      "dueDate": "2027-01-31"
+    },
+    {
+      "item": "Tanggapan vendor model frontier atas kerangka safety case OpenAI dalam kontrak enterprise",
+      "dueDate": "2027-01-15"
+    },
+    {
+      "item": "Keputusan regulator grid AS soal penundaan sambungan pusat data dan dampaknya pada arus investasi ke Asia Tenggara",
+      "dueDate": "2027-01-31"
+    },
+    {
+      "item": "Dampak tarif listrik 13 golongan terhadap kompensasi energi Kementerian Keuangan",
+      "dueDate": "2027-01-31"
+    },
+    {
+      "item": "Pembaruan target terbarukan Indonesia dalam dokumen perencanaan menyusul laporan IEA",
+      "dueDate": "2027-03-31"
+    }
+  ],
+  "sources": [
+    {
+      "title": "An update on OpenAI’s approach to safety cases",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "tier": 1,
+      "primary": true,
+      "publishedAt": "2026-12-22T12:00:00.000Z"
+    },
+    {
+      "title": "Renewable power is growing faster than national ambitions, but stronger action is needed to meet COP28 tripling goal - IEA",
+      "publisher": "IEA - International Energy Agency",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZDlOcElFVzlxNTJUeWtndWRZbXhSUUZLcERxOWU0TUxLSnQyRXhKc0ZGakRfdWE4bHI5RlBqb20tUkl2NGpLR1RRaEVuWWpoWnRac0VWZUpSYWZGMkg1Y1RURkRFMVJXU1loOE5WNHhIdTVWYzBEMm5Id1RBS3JVMks2di1YcmlXemg0RGI3VWtwT1NGcUxMdWF0YmlaTURLRTR6VUhoUGhyeEZUYXRnbkNnQ2k0SHZOSm50VXV1TEdjcjVHMUxoNmhNbk41SDJjLUl4aXhkSQ?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": true,
+      "publishedAt": "2026-12-18T13:32:01.000Z"
+    },
+    {
+      "title": "Resmi, Tarif Listrik 13 Golongan Pelanggan PLN per 24 Desember 2026",
+      "publisher": "CNBC Indonesia",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSkM0Z1R4dkpYXzdlSm5Bc2o0OW5FdmFLN0tyOHNOTHZqVnFPUF95a01YMWZDOS1iUnQza2tucWVKQ2J6enhTRHdUN3F5N1RIX1NkODloNWczaTBGR18xb1dXbXN3U01NQmdGQmhGUHdRTXZtY0hELU9fSHpSaDBTb013QXZBMGwtRGR2SGlRUEd1ZjNkQnN3Q1A2cWRQaUVqcDBfWnFySE0xTGZLenVZQTNlU0lxZlBraVhXRmJHMEc3c2vSAcgBQVVfeXFMUDBOWGJZSUkxVzJ1OWFyUjN1d0dlU2JuZFNla2tQQktac0dpMy03d2g2QVEtOUVfMk1fZ2FhUXNPM2U5THI5QzJzZW51ZmVycDVKXzdYOEpWMEROSG1JZ1VxVlBNUTlRS1IyTkhUVHdhWEQ5MWxEb1JxWE5IbFJINFJ2TE9RS2F6NnY4NGtZd3R0emF4U25wbFNYMHVncWRVZFVjM0NCeEdTQTA1VnNFTHMxaG5Xb1FYVmNaWnQ5T2ktalZXeGc5bU8?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-23T23:45:00.000Z"
+    },
+    {
+      "title": "COMMENTARY: AI's power grab is rewiring the US grid",
+      "publisher": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeXV2ZDhyNllNME8wUHdPOGVZTHFnYTZjR2JiaFozd3dzQXE4YnE3RlpFWmxXVEZ1YlZuOTBuUFRyNk9uaFRjckx2U1g5alJ0Z0pKNElIVWxqY0NvY3hRcHltYWJraU5Sbjg1Z2NqdEJfazRDYTR5M2p5QUs0cWt2X2RLbGkxRml2blAtMlBTYnBmQW5oRWhGX1kxNW4zSnlkZW9BbEJB?oc=5",
+      "tier": 2,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-23T11:02:26.000Z"
+    },
+    {
+      "title": "COP28 Tripling Renewable Capacity Pledge 2026: Update - IEA",
+      "publisher": "IEA - International Energy Agency",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbjR4dEhjVTFORjFEQjVCT2cxWUt0NkVXY0JmSjJqUTRYVDU4VnM0dC1VUEtYbXdxNkdkUTUzS3JzWnZlMFNmWFI0NHp6VURvTGd3OWlrTVZ5clpVV2pjZmNJU0taQUNFenhXZDRFZ1pGMGVJS3IxN1ZtNzVVTkdJMC1nTUpzWTA?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": true,
+      "publishedAt": "2026-12-18T08:00:00.000Z"
+    },
+    {
+      "title": "Biggest US Grid Watchdog Calls for Halt to Data Center Hookups",
+      "publisher": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQV0lQb1p3eXNCbURxTS1SQUlfWTNPXzdqaUNTdWQyTlVYc1EzODN0MklqYll6QkpIbnZ1T2FxOWkxM0tqVUJSVklxNTdKMmVXUHc0YURnWjNnX3IzZjR6Ujdxd3lDODlwNGxpRUl5ZUVkVTJXVDJYOHRiSkFadVVnWjZDT29rZzJEV1h0TkpYcUZ3alFlT1N1dVQ0bndCWjVuS1pBYjRIU19ZMUU0Z3d1b2Zkbw?oc=5",
+      "tier": 2,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-22T23:41:20.000Z"
+    },
+    {
+      "title": "Danantara Bentuk Asuransi Jiwa Syariah, Portofolio BRI Life hingga AXA Mandiri Dialihkan",
+      "publisher": "Kompas.com",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWm5obk5NcGhoZlNzMVhzSlRGdVRrWC0wdFhzUzBqaXZjZWZ6cktVczFxRE5NQTRHNjhreFVEV1A4dlhQU2ZBb21yWUx3MFdvZTQ1Q3U0djQyMmd6amVGTzduWHA1cDVXVzJrNGt0ZFVBT0JRTVdJOUtJbGlleUFVaXo3ZGdmTGc4VjlCZ2FhMi1iSm15S05JbVVwZmFpZklDRnV1RWpiaTFndFBBQ0VoTkFJMjlFLWxOaG9tbTFTRV9tOTcwM2lv?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-23T11:01:00.000Z"
+    },
+    {
+      "title": "Danantara Tata Ulang Bisnis Sekuritas BUMN, BRI Lepas BRIDS ke BNI",
+      "publisher": "kontan.co.id",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRWdfbjFzamJpMXlPT095T3Y2XzV4TmlGNEJNd0tEQzdjVGxTRUJqNHB2eUFjTDFDalVPVmN2V3RNcEdBX0JqejBndjNRSGxud2ExeXZFXzV6bUVOUDdhTGZ0d0ptQWoxUkdOeElIOGFuYkt2TnRuTElVRkIwQWRueXFCbk42WGNkQmZwMUhiYTJrQjhTQ3hjNEVQdDdhZG9fbUHSAZsBQVVfeXFMTnNhcFRpY3JBLV9DcWNkNWJ6dXE0TENHaHVkZ1FoWG1xYVZwNEFCOTF1Yzc5cEYwaUZFUWRFWjZXZXNqcXM1T1pkT0F1ZEg3al9XY3BFVVZSVnFyaWZYZmFCSjhTZkZBZ055aVdNN21YWnpfMm8xVlRrZXVhNzlDU1BORXExSmNKbjk1OXg4eEhveVZ5Z2ZtWjBvZmM?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-23T04:24:38.000Z"
+    },
+    {
+      "title": "PLN Perkuat Transmisi Jawa-Bali untuk Jaga Keandalan Listrik selama Nataru",
+      "publisher": "kontan.co.id",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOblhoVV9WcElETmdzcUI2UG1uNHNsZE10MVJXQ3FROEVpUklyOUs1blRmS1pReUxmTHhWUlFXM1UtVDRZVGFZSkluTFpYQl8ydDczYVU4bWh6Z3daZkc0c29ha1htaThSUDQ3aXdZWmdJM0ZYaUx3VFF2Tzhya0tEZV9td0tXQU1hNFFZMHBGeThRaWg2Ym05dHl0S0hlUEU3dEFGWTlDOEhZREh0NlHSAacBQVVfeXFMTThkVDMtRkhjRFlJRC1IR3doaEsteENPQ2dsdHNpMk1mNGIxQkcxU0JwUXdxbFRyNExPM3JVc0UzR3U3VlExTHFtVjNCUjBiLXVNQ0RObERDV2Uxcm9JTXNFZ0dMNktsanZldXNvai00VzFHRTZ6cjRJSV9BWGRqQVRnS0E5b1RwSnVZZXhKNVVkaDFnaFBfbjBJWTlTQmktem82SlBKOW8?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-23T14:34:10.000Z"
+    }
+  ],
+  "trends": [
+    {
+      "themeKey": "danantara-bumn-karya-restructuring",
+      "theme": "Danantara menyiapkan AJSI, target portofolio tiga UUS rampung Maret 2027",
+      "occurrences": 7,
+      "firstSeen": "2026-11-24",
+      "lastSeen": "2026-12-23",
+      "status": "structural",
+      "domain": "corporate"
+    },
+    {
+      "themeKey": "ai-model-safety-frontier",
+      "theme": "OpenAI memperjelas safety case untuk memulai atau menghentikan training run",
+      "occurrences": 7,
+      "firstSeen": "2026-11-24",
+      "lastSeen": "2026-12-23",
+      "status": "structural",
+      "domain": "ai"
+    },
+    {
+      "themeKey": "pln-grid-investment",
+      "theme": "Biaya bahan bakar PLN berpotensi naik US$3,9 miliar per tahun karena tambahan pembangkit gas",
+      "occurrences": 6,
+      "firstSeen": "2026-11-24",
+      "lastSeen": "2026-12-23",
+      "status": "structural",
+      "domain": "energy"
+    },
+    {
+      "themeKey": "pln-transmisi-investasi",
+      "theme": "Kantor Menteri Bahlil mengebut paket aturan PLTS 100 GW sampai nuklir",
+      "occurrences": 4,
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-12-23",
+      "status": "structural",
+      "domain": "energy"
+    },
+    {
+      "themeKey": "indonesia-geothermal-concession-reform",
+      "theme": "IEA mencatat permintaan batu bara global naik pada 2026 karena krisis Hormuz; HBA Desember menembus USD136,48 per ton, ICP November turun ke USD95,11 per barel",
+      "occurrences": 4,
+      "firstSeen": "2026-11-24",
+      "lastSeen": "2026-12-21",
+      "status": "structural",
+      "domain": "energy"
+    }
+  ],
+  "meta": {
+    "tierCounts": {
+      "1": 15,
+      "2": 14,
+      "3": 9
+    },
+    "candidateCount": 403,
+    "poolSize": 110,
+    "generatedAt": "2026-12-24T00:46:29.521Z",
+    "engineVersion": "2.1.0",
+    "model": "deepseek-deepseek-chat"
+  }
+}
