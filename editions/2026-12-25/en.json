@@ -1,0 +1,399 @@
+{
+  "slug": "2026-12-25",
+  "date": "2026-12-25",
+  "lang": "en",
+  "title": "Danantara builds a guarantee book, and the year ends with grid and safety arithmetic",
+  "dek": "Five signals: PT Adhi Karya (ADHI) obtains a Rp1 trillion Danantara guarantee as Waskita Karya restructuring deepens, PLN and Pertamina move a 45 MW geothermal project, PGE targets 1.8 GW by 2033, and both OpenAI and Anthropic publish frontier safety governance frameworks.",
+  "domains": [
+    "corporate",
+    "energy",
+    "ai"
+  ],
+  "summary": "The corporate domain is the sharpest today: two outlets report a Rp1 trillion Danantara guarantee backing Adhi Karya (ADHI), which alongside the Waskita Karya restructuring shows Danantara shifting from restructuring to underwriting construction risk. Energy shows a worked example of the geothermal thread: PLN and Pertamina signing a 45 MW geothermal project while PT Pertamina Geothermal Energy sets a 1.8 GW target by 2033. On AI, OpenAI's safety-case methodology and Anthropic's published alignment approach extend the frontier-safety thread, and Anthropic's added research safeguards give a second data point on how labs are restricting access. The common thread across domains is that grid and safety governance now set the boundary conditions for AI expansion.",
+  "signals": [
+    {
+      "rank": 1,
+      "domain": "corporate",
+      "themeKey": "danantara-bumn-karya-restructuring",
+      "entities": [
+        "Danantara",
+        "Adhi Karya (ADHI)",
+        "Waskita Karya"
+      ],
+      "headline": "Danantara extends a Rp1 trillion guarantee to Adhi Karya while Waskita Karya debt restructuring continues",
+      "whatChanged": "Bisnis.com and investor.id both report Adhi Karya (ADHI) secured Rp1 trillion in guarantee support from Danantara, with the company saying it will pursue new projects. Kompas.com separately reports Danantara is restructuring Waskita Karya, focusing on toll-road assets and debt burden.",
+      "whyItMatters": "This continues the danantara-bumn-karya-restructuring thread, now past restructuring and into underwriting: a BUMN lender and guarantor holds the obligation of a listed construction contractor, which reclassifies workability risk from the company balance sheet to the sovereign fund balance sheet.",
+      "secondOrder": "Contractors competing for state projects now face an uneven credit surface: those inside the guarantee perimeter price lower and bid more aggressively, while outside contractors must match on price without the same backstop. Project selection becomes a financing question before a technical one.",
+      "action": "When reviewing any Karya-group tender or contract this quarter, ask whether the contractor carries a Danantara guarantee, what portion of the obligation it covers, and how the guarantee ranks against project debt, Before assuming the award reflects cost competitiveness.",
+      "strength": "material",
+      "sourceUrls": [
+        "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNkZobG4xWGpVdE1wbm1wNHhieUtreEttWXZEWW5XWVFyMTdXVjZOSm1ZckFQYkdZc2w2c2piTlM5SzFOWm53UUJrbFZEbV9DYXVaNjFRQ3pLNHc0Q0gzbjFHUnFuazkzQ29iTjJHWlRvQW9ZSi16V0RGZng5aTVxaVBRZDZIYlctUXpVQXZiU29oMnAxZjJmU2FOQVNpYmhnc3ZXcXRCSEJTeFA1ZUhCUEhEd0Qta3QySHFIbWdmMWI?oc=5",
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxORjhaR0lVRGRoaDgzVWplWlZFajRtdVg3YVB1TWtrelFuY0cyZmh5dV9Nb2JmUmtReTRBVkx6MF9qVVlyaEdzb29ud0xBZl9vbjVva1lsTk0yLTQza2xsMmRHbzF0dnZ5ZXlOS2IxV0JYekJjUDViUGJSMFVsM21pWGczN3ZTR3ROdGk1cFJnUVg1cEFHalcyNWpoZFNHVFE?oc=5",
+        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMkthbHE4dGZxd3dyaEJtQk45VXBZX2hMazNHdng1Ty1iX3RGc1A3SlJTR3V5SDl0d1JhZ0JCWTUxSEJTM1daMnIzdkt5YXNPMFBWdWd3bkJ1WFFqc3VKOUpIWlF3NUZ4NjZ4c2p2M05fNmtReEVISXdqczZyejF3eGthSEhHMmM0azBuckNiTUkyd1NxR0ZjbUs2Y0dCcjJkV2lfaUlySEFYbjZqb185SWFtTHhFdjJJ?oc=5"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 3,
+        "hasPrimary": false
+      },
+      "trend": {
+        "themeKey": "danantara-bumn-karya-restructuring",
+        "status": "structural",
+        "occurrences": 8,
+        "firstSeen": "2026-11-25",
+        "spanDays": 30
+      }
+    },
+    {
+      "rank": 2,
+      "domain": "energy",
+      "themeKey": "pln-transmisi-investasi",
+      "entities": [
+        "PLN",
+        "Pertamina",
+        "PGE",
+        "45 MW"
+      ],
+      "headline": "PLN and Pertamina sign a 45 MW geothermal project, as PGE sets a 1.8 GW target by 2033",
+      "whatChanged": "Bisnis.com and ANTARA News Yogyakarta both report PLN and Pertamina agreed to develop a 45 MW geothermal power plant. Kompas.com and Republika report Pertamina Geothermal Energy (PGE) targeting 1.8 GW of geothermal capacity by 2033, with Republika noting the company is also pursuing business beyond electricity.",
+      "whyItMatters": "This continues the geothermal concession reform thread: after years of concession and tariff reform, the first visible output is a joint-development agreement whose size (45 MW) is small against PGE's stated 1.8 GW target. The gap between project-level execution and target-level ambition is the real variable.",
+      "secondOrder": "If 45 MW is the template transaction size, achieving 1.8 GW by 2033 requires dozens of similar agreements, each with its own drilling risk and financing. Geothermal capacity build-out will be limited by the pace of concession and drilling approvals, not by resource estimates.",
+      "action": "Track the 45 MW project's timeline to financial close and first power. Compare its duration against the 1.8 GW target's implied annual build rate to judge whether the 2033 target is achievable under the current contracting template.",
+      "strength": "material",
+      "sourceUrls": [
+        "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMzMxZ0w0d1ZUVGlhM3piUTZWSXdocUlWd0JQSkFyVTFDVnNoWnRvVWM3aFdVRFBqM1VERW9DVkFISHlOOTgwczFlaWxacjI0UUFIR2E1OFR6UGttZFRoWVc4WlJERzVITUNjSkx2N2RwWkRUT2VQckUwbnh4U282TXo2U1hxMU9UbllGbFFJVjZ6aWxQcVVmZzJpNjhRZ3JRWERRSmFpbVc4Ulg0VTk3Q2hmTTFhT0oyemc?oc=5",
+        "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUUdaOVo0eVprWnlHOXFESEduWXpXUHB0YTlXakxSNlRMZFZsYmlMdFFHNGNPWERiM2dJZ1daVnluQ09UWGVWN25ObGZ1WGFXV1JqRktxc2JOSF9GT083eE5keDNjYjFGUGpsdENnMEJsYnFLa2JYNW5hSFpOSkQtUGRHdHBia3pqQ3RwWQ?oc=5",
+        "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZWJOek5MY2dYRVUyTmEtSGlrWmxQUHI4MTFXVFRWRDBYNmtlT2lQbUhZMm9mVzBZeWlaSFM1NE5Wd0FqamZBZmdEYlVEWjdPNk1CdGYwdzVueVhCbmtfcGtndW9TblBaSGN1TF9aeVQ3b2Frd2dzZDdneklabl9HbHZ5WmViUGsyZTVMb3M1Ri1fSWZ2YmNVRC1DRmp5TTY2Q1RMWUpaZ0dObzhsZHBXV3hpQlZ1dFNTMUZSTg?oc=5",
+        "https://news.google.com/rss/articles/CBMivwFBVV95cUxPd1g2bkNpUF8yT2ZYUUFLZ3g1N2ZnS0NBeXhzMHJHTDlrQWFmZTZteFpqWG5qOWI2WGdqa0VWYXpRYTkycnN0dml1U19aMUIyUjhYUEUtNFdrcUlJd2F3Rmh6NkZuSkwzaldUa0VhVUQ5Vzc1ZlhXOFVZU1dkUlNweDNMcjdrd09ENVhVbDhOVFlDNHdNcmVhT3FnVUM2RG1UMG5LUWktN2IxdVFjUW96b2IwSHdDblJMV2hKUWh6VQ?oc=5"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 4,
+        "hasPrimary": false
+      },
+      "trend": {
+        "themeKey": "pln-transmisi-investasi",
+        "status": "structural",
+        "occurrences": 6,
+        "firstSeen": "2026-11-25",
+        "spanDays": 30
+      }
+    },
+    {
+      "rank": 3,
+      "domain": "ai",
+      "themeKey": "ai-model-safety-frontier",
+      "entities": [
+        "OpenAI",
+        "Anthropic",
+        "Claude",
+        "safety cases"
+      ],
+      "headline": "OpenAI publishes safety-case methodology for training runs, Anthropic publishes its current alignment approach",
+      "whatChanged": "OpenAI published a description of the safety cases it uses to decide when to start or pause a training run, stating teams assess alignment, containment, and monitoring [91]. Anthropic published its current approach to aligning Claude [46] and, per Reuters, expanded Claude safeguards on AI research [69].",
+      "whyItMatters": "This continues the ai-model-safety-frontier thread, now with enough accumulation to be a planning condition: frontier labs are moving from stated safety principles to published go/no-go criteria and access restrictions, which is a procurement and compliance variable for anyone embedding these models in regulated workflows.",
+      "secondOrder": "Enterprisers will ask for the safety case, not the benchmark. Model selection starts to involve a documented pause trigger and an access restriction list, which changes evaluation criteria, audit trails, and contract terms for AI vendors.",
+      "action": "Add three questions to any AI vendor risk review this quarter: what is the published pause condition for the model, what access restrictions apply to our use case, and what notice period exists if a training run is paused or a safeguard is expanded.",
+      "strength": "material",
+      "sourceUrls": [
+        "https://openai.com/index/openai-safety-cases-update",
+        "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DUUp6UUxRWFQwX0x3SGhuZ2VKZTFQUHRQZUhIeUIwcUR5aDI1V1drM2VGSWtmeHZkdFlDc2EtU2tGcHBJekkyTkRXdlhRMF9RY1N1dWJ1X0NaNGtPYmhj?oc=5",
+        "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYjFsOWpZZmhyZEVFSTVtWnRpWVZfWXNXLTRpLXktd2c5cUUweC0xOEhiSEFqTWZydzAyaS1mRzZmUXJZNDg4a3VtMmJMQmFEeUpLRmdJOUlXYzZkeVRUZWdoMWtRYVVPdkh1QVRqODZvNUJiY0llOWtmX3BCUnBtQkdkNTkzM29YMmlocUNoNzd0S0dYWUwxLURNYkFsb3hjdzZSWjNFWFZhMTA?oc=5"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 3,
+        "hasPrimary": true
+      },
+      "trend": {
+        "themeKey": "ai-model-safety-frontier",
+        "status": "structural",
+        "occurrences": 8,
+        "firstSeen": "2026-11-25",
+        "spanDays": 30
+      }
+    },
+    {
+      "rank": 4,
+      "domain": "energy",
+      "themeKey": "pln-grid-investment",
+      "entities": [
+        "PLN",
+        "Kalimantan",
+        "renewable power"
+      ],
+      "headline": "PLN signs 11 renewable power and grid contracts as year-end supply security takes priority",
+      "whatChanged": "detikFinance reports PLN signed 11 strategic contracts for renewable power and electricity infrastructure development [102]. ANTARA reports PLN confirmed Kalimantan electricity supply security through the Christmas and New Year period [23], while Kementerian ESDM reported backup fuel routes and 24-hour electricity standby for West Sumatra [45].",
+      "whyItMatters": "This continues the pln-grid-investment thread from a different angle: the same utility is simultaneously signing generation interconnection deals and running emergency supply security for holiday peaks, which shows the dispatchability gap is being filled with operational measures rather than capacity.",
+      "secondOrder": "Each renewable interconnection contract adds dispatch variability that the grid must absorb, which raises the value of storage, demand response, and reserve capacity faster than the connection count alone suggests. Grid spending will shift from new lines to firming capacity and control systems.",
+      "action": "Review the 11 contracts for whether they include firming or storage obligations. If not, treat them as a growing reserve requirement, and price that requirement into any grid investment model for 2027.",
+      "strength": "emerging",
+      "sourceUrls": [
+        "https://finance.detik.com/energi/d-8812277/pln-teken-11-kontrak-jual-beli-ebt-jaringan-listrik",
+        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbjJSNHh1ZnFCd3BwWUdHY1NjTDlQUzJhMEJQRDhvQlgybHhGRGpiOUNjRm5RVXVhcEdGYVZPb0FKZXBUSUJpT1lTWll0R3AwTlNva01JdDloNDVwTXUxajF4WV9abEh2OVZXUXlqWERPU0h4bWt5Mmo1cjgzOVU1YkgtYXNaYUNudnk3Y3VPZU8wQmV5NFpvM1dKSDZReWZfLXM1UWdzVTdXZTF4aWxQQkpKTnk4RlFC?oc=5",
+        "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQSVpTeUZHaV9vMDFFT0trSlZXU25vNW0zTDdRamx5R0lNdl85MzNWazUxeVNDOXNnVTlNbWdpR1JBSzR0YWJKYUZNWEFXeWcxa1hRTDE2bjFFUGJjdVRPbnlPNUJuaHIxM1RSVWRLdlZpZS15clc1VlZzZkNnbFBZcHR1Qk5KNnA5T09maVU5ZmtiQ25VaG9NdFRWNm90TTJwMFhIdzBkenBYT2pKZExzQ2xtSmZTcnBocjJaU2pFS29wajhZVk1VdUJKMjZMUmZ1aEtMTEVGbGtMb25WMHZ4eDVGRWEzc1lFRHZ0cEIxMVA?oc=5"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 3,
+        "hasPrimary": true
+      },
+      "trend": {
+        "themeKey": "pln-grid-investment",
+        "status": "structural",
+        "occurrences": 7,
+        "firstSeen": "2026-11-25",
+        "spanDays": 30
+      }
+    },
+    {
+      "rank": 5,
+      "domain": "ai",
+      "themeKey": "ai-grid-connection-moratorium",
+      "entities": [
+        "Bloomberg",
+        "US grid watchdog",
+        "Sam Altman",
+        "federal agency"
+      ],
+      "headline": "US grid watchdog calls for a halt on new data center hookups, and Altman proposes a federal AI safety agency",
+      "whatChanged": "Bloomberg reports the biggest US grid watchdog called for a halt to new data center hookups [33]. Separately, TechCrunch reports Sam Altman proposed a new federal agency for AI safety, saying safety requires federal government attention [32].",
+      "whyItMatters": "This is a single-publisher item on the grid call, resting on Bloomberg alone, and should be treated as a signal rather than settled policy. It continues the pln-grid-investment and nuclear-ai-datacenter-power threads: the constraint on AI expansion is now moving from chips to interconnection queues and safety oversight.",
+      "secondOrder": "If the moratorium argument holds with state regulators, AI compute development will follow transmission capacity and safety approval rather than capital availability. Data center site selection starts to look like a regulatory siting process, with interconnection the first milestone.",
+      "action": "Ask any data center proposal for its interconnection queue position and the relevant grid operator's stated rules on new hookups, then map the safety oversight regime that would apply before assuming the project proceeds on timeline.",
+      "strength": "emerging",
+      "sourceUrls": [
+        "https://news.google.com/rss/articles/CBMiswFBVV95cUxQV0lQb1p3eXNCbURxTS1SQUlfWTNPXzdqaUNTdWQyTlVYc1EzODN0MklqYll6QkpIbnZ1T2FxOWkxM0tqVUJSVklxNTdKMmVXUHc0YURnWjNnX3IzZjR6Ujdxd3lDODlwNGxpRUl5ZUVkVTJXVDJYOHRiSkFadVVnWjZDT29rZzJEV1h0TkpYcUZ3alFlT1N1dVQ0bndCWjVuS1pBYjRIU19ZMUU0Z3d1b2Zkbw?oc=5",
+        "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQOFNZRUJiU2lSRDZmUVdKQW1nSG9TWEY5dE5hN05sTlN5STk2OGJickJjRU5WRGZrYWp1YWx6a3pjY01NLU51cnFENTFzRlB4VEl4endVTjdtZEs2Uk54LUZPRjZWbFBhN21rTFdRalg3N2Q1XzYzOUlaUWcybTY5TGpkWnNtVkVfVUF4UGJEbzBKMHVDZjNHckFBNGVYZ0tJcUFYbFU5SlFZd2ZhUVNack5RU05NRTIxOHhWTm9Jekc2U3FRY2tTSDN6UkluWEl4OFIxZVVB?oc=5"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 2,
+        "hasPrimary": false
+      },
+      "trend": {
+        "themeKey": "ai-grid-connection-moratorium",
+        "status": "new",
+        "occurrences": 1,
+        "firstSeen": "2026-12-25",
+        "spanDays": 0
+      }
+    }
+  ],
+  "watchNext": [
+    {
+      "item": "Danantara guarantee terms for Adhi Karya (ADHI): coverage ratio, ranking, and whether other Karya contractors receive comparable support",
+      "dueDate": "2027-01-15"
+    },
+    {
+      "item": "Final contract terms for the PLN and Pertamina 45 MW geothermal project and its financial close timeline",
+      "dueDate": "2027-03-31"
+    },
+    {
+      "item": "PLN's 11 renewable and grid contracts: whether firming or storage obligations are written into them",
+      "dueDate": "2027-01-31"
+    },
+    {
+      "item": "Whether the US grid watchdog call for a data center hookup halt becomes formal policy at the relevant regulator",
+      "dueDate": "2027-02-28"
+    },
+    {
+      "item": "Any follow-up from OpenAI or Anthropic on safety-case publication standards or access restrictions",
+      "dueDate": "2027-01-31"
+    }
+  ],
+  "sources": [
+    {
+      "title": "PLN pastikan pasokan listrik Kalimantan aman selama Natal dan Tahun Baru",
+      "publisher": "ANTARA News Kalteng",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbjJSNHh1ZnFCd3BwWUdHY1NjTDlQUzJhMEJQRDhvQlgybHhGRGpiOUNjRm5RVXVhcEdGYVZPb0FKZXBUSUJpT1lTWll0R3AwTlNva01JdDloNDVwTXUxajF4WV9abEh2OVZXUXlqWERPU0h4bWt5Mmo1cjgzOVU1YkgtYXNaYUNudnk3Y3VPZU8wQmV5NFpvM1dKSDZReWZfLXM1UWdzVTdXZTF4aWxQQkpKTnk4RlFC?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-25T07:36:56.000Z"
+    },
+    {
+      "title": "Sam Altman proposes a new federal agency, says AI safety 'requires the attention of the federal government'",
+      "publisher": "TechCrunch",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQOFNZRUJiU2lSRDZmUVdKQW1nSG9TWEY5dE5hN05sTlN5STk2OGJickJjRU5WRGZrYWp1YWx6a3pjY01NLU51cnFENTFzRlB4VEl4endVTjdtZEs2Uk54LUZPRjZWbFBhN21rTFdRalg3N2Q1XzYzOUlaUWcybTY5TGpkWnNtVkVfVUF4UGJEbzBKMHVDZjNHckFBNGVYZ0tJcUFYbFU5SlFZd2ZhUVNack5RU05NRTIxOHhWTm9Jekc2U3FRY2tTSDN6UkluWEl4OFIxZVVB?oc=5",
+      "tier": 2,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-23T22:19:38.000Z"
+    },
+    {
+      "title": "Biggest US Grid Watchdog Calls for Halt to Data Center Hookups",
+      "publisher": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQV0lQb1p3eXNCbURxTS1SQUlfWTNPXzdqaUNTdWQyTlVYc1EzODN0MklqYll6QkpIbnZ1T2FxOWkxM0tqVUJSVklxNTdKMmVXUHc0YURnWjNnX3IzZjR6Ujdxd3lDODlwNGxpRUl5ZUVkVTJXVDJYOHRiSkFadVVnWjZDT29rZzJEV1h0TkpYcUZ3alFlT1N1dVQ0bndCWjVuS1pBYjRIU19ZMUU0Z3d1b2Zkbw?oc=5",
+      "tier": 2,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-22T23:41:20.000Z"
+    },
+    {
+      "title": "Jaga Pasokan Energi Nataru di Sumatera Barat, Pemerintah Siapkan Jalur Cadangan BBM dan Siaga Listrik 24 Jam",
+      "publisher": "Kementerian ESDM",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQSVpTeUZHaV9vMDFFT0trSlZXU25vNW0zTDdRamx5R0lNdl85MzNWazUxeVNDOXNnVTlNbWdpR1JBSzR0YWJKYUZNWEFXeWcxa1hRTDE2bjFFUGJjdVRPbnlPNUJuaHIxM1RSVWRLdlZpZS15clc1VlZzZkNnbFBZcHR1Qk5KNnA5T09maVU5ZmtiQ25VaG9NdFRWNm90TTJwMFhIdzBkenBYT2pKZExzQ2xtSmZTcnBocjJaU2pFS29wajhZVk1VdUJKMjZMUmZ1aEtMTEVGbGtMb25WMHZ4eDVGRWEzc1lFRHZ0cEIxMVA?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": true,
+      "publishedAt": "2026-12-23T13:40:06.000Z"
+    },
+    {
+      "title": "Sharing our current approach to aligning Claude",
+      "publisher": "Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DUUp6UUxRWFQwX0x3SGhuZ2VKZTFQUHRQZUhIeUIwcUR5aDI1V1drM2VGSWtmeHZkdFlDc2EtU2tGcHBJekkyTkRXdlhRMF9RY1N1dWJ1X0NaNGtPYmhj?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": true,
+      "publishedAt": "2026-12-21T17:54:12.000Z"
+    },
+    {
+      "title": "Adhi Karya (ADHI) Kantongi Dukungan Penjaminan Rp1 Triliun dari Danantara - Bisnis.com",
+      "publisher": "Bisnis.com - Market",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNkZobG4xWGpVdE1wbm1wNHhieUtreEttWXZEWW5XWVFyMTdXVjZOSm1ZckFQYkdZc2w2c2piTlM5SzFOWm53UUJrbFZEbV9DYXVaNjFRQ3pLNHc0Q0gzbjFHUnFuazkzQ29iTjJHWlRvQW9ZSi16V0RGZng5aTVxaVBRZDZIYlctUXpVQXZiU29oMnAxZjJmU2FOQVNpYmhnc3ZXcXRCSEJTeFA1ZUhCUEhEd0Qta3QySHFIbWdmMWI?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-25T09:15:03.000Z"
+    },
+    {
+      "title": "Berawal dari Kamojang, PGE Bidik Kapasitas Panas Bumi 1,8 GW pada 2033",
+      "publisher": "Kompas.com",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZWJOek5MY2dYRVUyTmEtSGlrWmxQUHI4MTFXVFRWRDBYNmtlT2lQbUhZMm9mVzBZeWlaSFM1NE5Wd0FqamZBZmdEYlVEWjdPNk1CdGYwdzVueVhCbmtfcGtndW9TblBaSGN1TF9aeVQ3b2Frd2dzZDdneklabl9HbHZ5WmViUGsyZTVMb3M1Ri1fSWZ2YmNVRC1DRmp5TTY2Q1RMWUpaZ0dObzhsZHBXV3hpQlZ1dFNTMUZSTg?oc=5",
+      "tier": 2,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-25T09:16:00.000Z"
+    },
+    {
+      "title": "Anthropic expands Claude safeguards on AI research",
+      "publisher": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYjFsOWpZZmhyZEVFSTVtWnRpWVZfWXNXLTRpLXktd2c5cUUweC0xOEhiSEFqTWZydzAyaS1mRzZmUXJZNDg4a3VtMmJMQmFEeUpLRmdJOUlXYzZkeVRUZWdoMWtRYVVPdkh1QVRqODZvNUJiY0llOWtmX3BCUnBtQkdkNTkzM29YMmlocUNoNzd0S0dYWUwxLURNYkFsb3hjdzZSWjNFWFZhMTA?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-19T02:01:00.000Z"
+    },
+    {
+      "title": "ADHI Dapat Jaminan Rp 1 Triliun dari Danantara, Bidik Proyek Baru",
+      "publisher": "investor.id",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORjhaR0lVRGRoaDgzVWplWlZFajRtdVg3YVB1TWtrelFuY0cyZmh5dV9Nb2JmUmtReTRBVkx6MF9qVVlyaEdzb29ud0xBZl9vbjVva1lsTk0yLTQza2xsMmRHbzF0dnZ5ZXlOS2IxV0JYekJjUDViUGJSMFVsM21pWGczN3ZTR3ROdGk1cFJnUVg1cEFHalcyNWpoZFNHVFE?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-25T06:36:24.000Z"
+    },
+    {
+      "title": "PLN-Pertamina Kerja Sama Garap Pembangkit Listrik Panas Bumi 45 MW - Bisnis.com",
+      "publisher": "Bisnis.com - Ekonomi",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMzMxZ0w0d1ZUVGlhM3piUTZWSXdocUlWd0JQSkFyVTFDVnNoWnRvVWM3aFdVRFBqM1VERW9DVkFISHlOOTgwczFlaWxacjI0UUFIR2E1OFR6UGttZFRoWVc4WlJERzVITUNjSkx2N2RwWkRUT2VQckUwbnh4U282TXo2U1hxMU9UbllGbFFJVjZ6aWxQcVVmZzJpNjhRZ3JRWERRSmFpbVc4Ulg0VTk3Q2hmTTFhT0oyemc?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-25T03:06:43.000Z"
+    },
+    {
+      "title": "Satu Abad Panas Bumi, PGE Bidik Kapasitas 1,8 GW dan Bisnis di Luar Listrik",
+      "publisher": "republika.co.id",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPd1g2bkNpUF8yT2ZYUUFLZ3g1N2ZnS0NBeXhzMHJHTDlrQWFmZTZteFpqWG5qOWI2WGdqa0VWYXpRYTkycnN0dml1U19aMUIyUjhYUEUtNFdrcUlJd2F3Rmh6NkZuSkwzaldUa0VhVUQ5Vzc1ZlhXOFVZU1dkUlNweDNMcjdrd09ENVhVbDhOVFlDNHdNcmVhT3FnVUM2RG1UMG5LUWktN2IxdVFjUW96b2IwSHdDblJMV2hKUWh6VQ?oc=5",
+      "tier": 2,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-25T08:27:35.000Z"
+    },
+    {
+      "title": "An update on OpenAI’s approach to safety cases",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "tier": 1,
+      "primary": true,
+      "publishedAt": "2026-12-22T12:00:00.000Z"
+    },
+    {
+      "title": "Danantara Benahi Waskita Karya, Aset Tol dan Beban Utang Jadi Fokus",
+      "publisher": "Kompas.com",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMkthbHE4dGZxd3dyaEJtQk45VXBZX2hMazNHdng1Ty1iX3RGc1A3SlJTR3V5SDl0d1JhZ0JCWTUxSEJTM1daMnIzdkt5YXNPMFBWdWd3bkJ1WFFqc3VKOUpIWlF3NUZ4NjZ4c2p2M05fNmtReEVISXdqczZyejF3eGthSEhHMmM0azBuckNiTUkyd1NxR0ZjbUs2Y0dCcjJkV2lfaUlySEFYbjZqb185SWFtTHhFdjJJ?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-25T06:16:00.000Z"
+    },
+    {
+      "title": "PLN-Pertamina kembangkan panas bumi 45 MW",
+      "publisher": "ANTARA News Yogyakarta",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUUdaOVo0eVprWnlHOXFESEduWXpXUHB0YTlXakxSNlRMZFZsYmlMdFFHNGNPWERiM2dJZ1daVnluQ09UWGVWN25ObGZ1WGFXV1JqRktxc2JOSF9GT083eE5keDNjYjFGUGpsdENnMEJsYnFLa2JYNW5hSFpOSkQtUGRHdHBia3pqQ3RwWQ?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-25T00:01:46.000Z"
+    },
+    {
+      "title": "PLN Teken 11 Kontrak Jual Beli EBT-Jaringan Listrik",
+      "publisher": "detikFinance",
+      "url": "https://finance.detik.com/energi/d-8812277/pln-teken-11-kontrak-jual-beli-ebt-jaringan-listrik",
+      "tier": 2,
+      "primary": false,
+      "publishedAt": "2026-12-24T12:00:16.000Z"
+    }
+  ],
+  "trends": [
+    {
+      "themeKey": "ai-model-safety-frontier",
+      "theme": "OpenAI mempublikasikan kerangka safety case untuk memulai atau menghentikan training run",
+      "occurrences": 7,
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-12-24",
+      "status": "structural",
+      "domain": "ai"
+    },
+    {
+      "themeKey": "danantara-bumn-karya-restructuring",
+      "theme": "Danantara pindahkan BRIDS dari BRI ke BNI dan bentuk asuransi jiwa syariah",
+      "occurrences": 7,
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-12-24",
+      "status": "structural",
+      "domain": "corporate"
+    },
+    {
+      "themeKey": "pln-grid-investment",
+      "theme": "Regulator grid AS menyerukan penghentian sambungan pusat data baru",
+      "occurrences": 6,
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-12-24",
+      "status": "structural",
+      "domain": "energy"
+    },
+    {
+      "themeKey": "pln-transmisi-investasi",
+      "theme": "Tarif listrik 13 golongan pelanggan PLN resmi berlaku 24 Desember 2026",
+      "occurrences": 5,
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-12-24",
+      "status": "structural",
+      "domain": "energy"
+    },
+    {
+      "themeKey": "nuclear-ai-datacenter-power",
+      "theme": "Largest US grid watchdog calls for a halt to new data-centre hookups, shifting the AI bottleneck to interconnection",
+      "occurrences": 5,
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-12-24",
+      "status": "structural",
+      "domain": "ai"
+    }
+  ],
+  "meta": {
+    "tierCounts": {
+      "1": 15,
+      "2": 14,
+      "3": 9
+    },
+    "candidateCount": 415,
+    "poolSize": 110,
+    "generatedAt": "2026-12-25T10:17:43.043Z",
+    "engineVersion": "2.1.0",
+    "model": "deepseek-deepseek-chat"
+  }
+}
