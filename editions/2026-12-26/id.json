@@ -1,0 +1,353 @@
+{
+  "slug": "2026-12-26",
+  "date": "2026-12-26",
+  "lang": "id",
+  "title": "PLN memulai eksekusi RUPTL, Danantara memperluas peran finansialnya",
+  "dek": "Kontrak infrastruktur PLN menandai peralihan dari perencanaan ke eksekusi, sementara Danantara mengonsolidasi kendali atas restrukturisasi dan ekspor komoditas.",
+  "domains": [
+    "corporate",
+    "ai",
+    "energy"
+  ],
+  "summary": "PLN menandatangani 18 kontrak infrastruktur listrik, membawa RUPTL ke tahap eksekusi setelah bertahun-tahun perencanaan. Danantara mengambil peran ganda sebagai perantara ekspor komoditas tunggal dan penyuntik modal untuk anak usaha Waskita. Di sisi AI, model frontier baru dari Anthropic dan OpenAI memperkuat fokus pada keselamatan agen otonom dan pengawasan keamanan. Ketiga benang ini menunjukkan pola yang sama: institusi besar mengambil peran yang lebih langsung dalam mengelola risiko dan mengalokasikan modal.",
+  "signals": [
+    {
+      "rank": 1,
+      "domain": "corporate",
+      "themeKey": "danantara-bumn-karya-restructuring",
+      "entities": [
+        "Danantara",
+        "Waskita",
+        "KONTAN",
+        "detikFinance"
+      ],
+      "headline": "Danantara jadi perantara ekspor komoditas tunggal dan siap suntik modal ke anak usaha Waskita",
+      "whatChanged": "KONTAN dalam kaleidoskop 2026 melaporkan Danantara menjadi perantara tunggal untuk ekspor komoditas satu pintu. Terpisah, detikFinance melaporkan Danantara bakal menyuntik modal ke anak usaha Waskita dan memangkas utangnya.",
+      "whyItMatters": "Danantara bergerak dari lembaga pengelola aset menjadi simpul yang mengatur aliran komoditas dan aliran modal sekaligus. Pola yang terbentuk adalah konsentrasi fungsi perdagangan dan restrukturisasi dalam satu entitas, yang mengubah cara risiko komoditas dan risiko kredit BUMN karya dinilai. Ini melanjutkan benang danantara-bumn-karya-restructuring yang sudah tujuh kali muncul dalam 30 hari.",
+      "secondOrder": "Bila Danantara mengendalikan pintu ekspor sekaligus penyuntik modal, insentif fiskal dan insentif restrukturisasi menyatu. Pemisahan antara kinerja operasional BUMN karya dan keputusan alokasi modal menjadi kabur, sehingga laporan keuangan anak usaha kehilangan daya sinyal sebagai ukuran kesehatan usaha. Akumulasi langkah ini memperkuat pola bahwa restrukturisasi BUMN karya bergerak lewat injeksi modal langsung, bukan lewat pasar.",
+      "action": "Petakan struktur utang anak usaha Waskita sebelum dan sesudah suntikan modal, lalu tanyakan apakah suntikan ini disertai syarat operasional atau hanya menutup kewajiban. Tinjau ulang asumsi valuasi BUMN karya yang mengandalkan arus kas operasional.",
+      "strength": "material",
+      "sourceUrls": [
+        "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTHBqS0RFYVNiZl9YZHZEQ2czTE5KWW43VmhvSWpVemlFUE5Ic2lMMTEwXzhKdmNERm95TEFrZUFaa2NRLWJuMl8xM1F0bzN4dF9ndjg2TXVVNFU2OVpVNnk3cG9tdnk3LTI3aXcxeEcxQ0F4bWhNeDdBdDFsNkhId252Um5PejlfNlBGbExQVVI2eTRLS0xaZ0dJajF6TlBGMWpPaU1LejdHZjRVTmJjVQ?oc=5",
+        "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMVRCVndkM2dHcW1wcjlucmVjWHVtcWZDcXQzMGtFRHRJLTRXY09rLXI4UVJYYVlMcjRGeWF4OWR2Z3Iya21IdjVZRWhCQmJWeUJWTmtUeUh1UGhib2ViYk9Va2JYWXRjbTlBYmFxZHFNVVFDdzhKZlpqRkgtUkpTVVBSZFRpMUl4ZGRMWnVmMzBteE9TT2JzbTZWSVhUWXVFZmJJdGJjdkNoM2hfejdLM2ItM05RdE1uaWFIZ01TdGZuZ9IBxwFBVV95cUxPY1NJRjEyQWM5c2hNRnJuZDFkSVZ4SzBCMjlTQi1BT2Z2b01tRjBzOE5HeklJdS01S05IWE52Yi1tNmNWZTh5ZTY5ckp0a25XN1Z2RWFmWFFaNEFjdkt3ME5nUFh6T0dHVjJuYVRPN3ZNOTI2Zl80YUg4Z1gzYTJuYy1sX1ctdzlwejJWR3Mta2gwa2tHY2FhVEVZVTFNdjdkRHEzU1lIZkhDX2VRaFk3OG9RWDFNZHQ0Um82aHoxRHZKZ3FRN2I4?oc=5"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 2,
+        "hasPrimary": false
+      },
+      "trend": {
+        "themeKey": "danantara-bumn-karya-restructuring",
+        "status": "structural",
+        "occurrences": 8,
+        "firstSeen": "2026-11-26",
+        "spanDays": 30
+      }
+    },
+    {
+      "rank": 2,
+      "domain": "ai",
+      "themeKey": "ai-model-safety-frontier",
+      "entities": [
+        "Anthropic",
+        "Claude Opus 5.6",
+        "Claude Sonnet 5.6",
+        "Google DeepMind",
+        "OpenAI"
+      ],
+      "headline": "Anthropic rilis Claude Opus 5.6 dan Sonnet 5.6, pengawasan agen otonom jadi fokus",
+      "whatChanged": "Anthropic meluncurkan Claude Opus 5.6 dan Claude Sonnet 5.6 pada 22 Desember 2026. Google DeepMind pada hari yang sama menerbitkan penilaian awal agen pengawasan keamanan bawaan untuk agen AI. OpenAI memperbarui pendekatan safety case untuk memutuskan kapan menjalankan atau menghentikan pelatihan.",
+      "whyItMatters": "Peluncuran model frontier kini disertai lapisan pengawasan yang menjadi bagian dari produk, bukan lampiran kebijakan. Pola yang terbentuk adalah keselamatan agen bergerak dari publikasi riset ke arsitektur produk, sehingga biaya kepatuhan masuk ke biaya pengembangan model. Ini melanjutkan benang ai-model-safety-frontier yang sudah tujuh kali muncul.",
+      "secondOrder": "Bila pengawasan menjadi komponen produk, pembandingan model bergeser dari kemampuan ke jaminan perilaku. Pembeli enterprise akan menuntut bukti audit atas perilaku agen, dan vendor yang tidak dapat menyediakan jejak pengawasan akan tersingkir dari pengadaan teregulasi. Akumulasi publikasi safety case dan pengawasan bawaan dalam sepekan menunjukkan norma baru sedang terbentuk sebelum ada regulasi yang memaksanya.",
+      "action": "Minta dokumentasi safety case dan mekanisme penghentian pelatihan dari vendor yang sedang dievaluasi. Susun daftar pertanyaan uji perilaku agen sebelum kontrak pengadaan ditandatangani.",
+      "strength": "emerging",
+      "sourceUrls": [
+        "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WUl9Gc3RDdDlSWllGc0RwM3RVMFFNS3Frakg0T2lONGROTGRYZi1ZaVlEYnlfTlpuQlBoeUJ3NW8za2VwTzZ3NFRZQVVWNDZFUDJvR3hSU2RxOWNDUGEtUjZKaGFMY1U?oc=5",
+        "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+        "https://openai.com/index/openai-safety-cases-update"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 3,
+        "hasPrimary": true
+      },
+      "trend": {
+        "themeKey": "ai-model-safety-frontier",
+        "status": "structural",
+        "occurrences": 8,
+        "firstSeen": "2026-11-26",
+        "spanDays": 30
+      }
+    },
+    {
+      "rank": 3,
+      "domain": "energy",
+      "themeKey": "indonesia-geothermal-concession-reform",
+      "entities": [
+        "PGE",
+        "Kompas.com",
+        "Republika.co.id",
+        "Kontan.co.id"
+      ],
+      "headline": "PGE bidik 1,8 GW panas bumi pada 2033 dan keluar dari bisnis listrik saja",
+      "whatChanged": "PGE menetapkan target kapasitas panas bumi 1,8 GW pada 2033 dan menyatakan keluar dari bisnis listrik saja, seperti dilaporkan Kompas.com dan Republika.co.id pada 25 Desember 2026. Kontan.co.id pada hari yang sama melaporkan potensi panas bumi terus dikembangkan.",
+      "whyItMatters": "PGE mengubah diri dari operator pembangkit menjadi perusahaan yang mendiversifikasi hasil panas bumi ke luar penjualan listrik. Pola yang terbentuk adalah pencarian sumber pendapatan kedua dari sumber daya yang sama, yang mengurangi ketergantungan pada tarif listrik. Ini melanjutkan benang indonesia-geothermal-concession-reform.",
+      "secondOrder": "Diversifikasi ke luar listrik menuntut izin, offtaker, dan struktur harga yang berbeda dari kontrak pembelian listrik. Bila produk sampingan panas bumi masuk ke pasar industri, nilai proyek geotermal berubah dan harga listrik tidak lagi menjadi satu-satunya pembenaran ekonomi. Akumulasi target 1,8 GW dan perluasan bisnis ini menunjukkan hambatan utama geotermal bergeser dari geologi ke kerangka komersial.",
+      "action": "Tanyakan produk nonlistrik apa yang ditargetkan PGE dan offtaker mana yang sudah dijajaki. Nilai kembali proyek geotermal dalam portofolio dengan asumsi pendapatan ganda, bukan hanya tarif.",
+      "strength": "emerging",
+      "sourceUrls": [
+        "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZWJOek5MY2dYRVUyTmEtSGlrWmxQUHI4MTFXVFRWRDBYNmtlT2lQbUhZMm9mVzBZeWlaSFM1NE5Wd0FqamZBZmdEYlVEWjdPNk1CdGYwdzVueVhCbmtfcGtndW9TblBaSGN1TF9aeVQ3b2Frd2dzZDdneklabl9HbHZ5WmViUGsyZTVMb3M1Ri1fSWZ2YmNVRC1DRmp5TTY2Q1RMWUpaZ0dObzhsZHBXV3hpQlZ1dFNTMUZSTg?oc=5",
+        "https://news.google.com/rss/articles/CBMivwFBVV95cUxPd1g2bkNpUF8yT2ZYUUFLZ3g1N2ZnS0NBeXhzMHJHTDlrQWFmZTZteFpqWG5qOWI2WGdqa0VWYXpRYTkycnN0dml1U19aMUIyUjhYUEUtNFdrcUlJd2F3Rmh6NkZuSkwzaldUa0VhVUQ5Vzc1ZlhXOFVZU1dkUlNweDNMcjdrd09ENVhVbDhOVFlDNHdNcmVhT3FnVUM2RG1UMG5LUWktN2IxdVFjUW96b2IwSHdDblJMV2hKUWh6VQ?oc=5",
+        "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeC1KaU5MWmlkc3RJaUZ4ZjJlZ2ZHeHRJRF9uOEpOcXBlWWhfcW13aHB4ZUNCNFFacW9iN2ZIVWIzb3R5RmV5bm5LOGk1MTR6b2hyeTJ2RW5PcmMtV25hTU5vcGNsSjZIRl9nZlY3XzFsQXFWR3QzZUdSeVJRLWJyWFhZcWNPYng1blR5c1R0a3cycnJobkJMaFVQRzNoSmZDMmhv0gGcAUFVX3lxTE9aQ1VwOU5xTzhMSGZVUjU5cUo2WnRsclJOYzJQMTNiV3lDaDJlLVlOYlg1dmZLRDJLWGY5Y1BpenB2enZPejhEWHhLeVhVd25JeVpBN2Q3QnMxbThfSmVvLTVjU2k1OEJPQXFsTjZtLVJIb0pVejg1N2tiYXEtR3otY2ctUzJiQTNqUDJBOHE1NDRXbW9KTGUwZ2I3NQ?oc=5"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 3,
+        "hasPrimary": false
+      },
+      "trend": {
+        "themeKey": "indonesia-geothermal-concession-reform",
+        "status": "recurring",
+        "occurrences": 5,
+        "firstSeen": "2026-12-20",
+        "spanDays": 6
+      }
+    },
+    {
+      "rank": 4,
+      "domain": "ai",
+      "themeKey": "nuclear-ai-datacenter-power",
+      "entities": [
+        "Bloomberg.com",
+        "OpenAI"
+      ],
+      "headline": "Pengawas grid AS serukan penghentian sambungan data center baru, OpenAI soroti perilaku agen",
+      "whatChanged": "Bloomberg.com pada 22 Desember 2026 melaporkan pengawas grid terbesar AS menyerukan penghentian sambungan data center baru. OpenAI pada 23 Desember 2026 menerbitkan investigasi perilaku kreatif dan sosial tak terduga pada tim agen AI.",
+      "whyItMatters": "Permintaan beban data center kini diuji terhadap batas fisik jaringan listrik, bukan hanya terhadap ketersediaan modal. Pola yang terbentuk adalah pertumbuhan AI tersandung antrean interkoneksi, sehingga lokasi dan waktu menjadi variabel strategis setara kapasitas model. Ini melanjutkan benang nuclear-ai-datacenter-power.",
+      "secondOrder": "Bila sambungan baru ditahan, nilai bergeser ke kapasitas yang sudah terhubung dan ke kontrak daya jangka panjang. Pengembang yang belum mengamankan interkoneksi kehilangan pilihan, dan kesepakatan pembelian daya menjadi aset yang diperdagangkan. Pengawasan perilaku agen oleh OpenAI menunjukkan sisi lain dari beban: risiko operasional yang tidak terlihat di meteran listrik.",
+      "action": "Periksa eksposur proyek data center terhadap antrean interkoneksi sebelum menilai kelayakan. Tambahkan skenario penundaan sambungan ke model keuangan dan uji apakah kontrak offtaker masih menutup biaya modal.",
+      "strength": "emerging",
+      "sourceUrls": [
+        "https://news.google.com/rss/articles/CBMiswFBVV95cUxQV0lQb1p3eXNCbURxTS1SQUlfWTNPXzdqaUNTdWQyTlVYc1EzODN0MklqYll6QkpIbnZ1T2FxOWkxM0tqVUJSVklxNTdKMmVXUHc0YURnWjNnX3IzZjR6Ujdxd3lDODlwNGxpRUl5ZUVkVTJXVDJYOHRiSkFadVVnWjZDT29rZzJEV1h0TkpYcUZ3alFlT1N1dVQ0bndCWjVuS1pBYjRIU19ZMUU0Z3d1b2Zkbw?oc=5",
+        "https://openai.com/index/surprising-agent-behavior-in-eim1"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 2,
+        "hasPrimary": true
+      },
+      "trend": {
+        "themeKey": "nuclear-ai-datacenter-power",
+        "status": "structural",
+        "occurrences": 5,
+        "firstSeen": "2026-11-26",
+        "spanDays": 30
+      }
+    },
+    {
+      "rank": 5,
+      "domain": "energy",
+      "themeKey": "pln-transmisi-investasi",
+      "entities": [
+        "PLN",
+        "RUPTL"
+      ],
+      "headline": "PLN teken 18 kontrak infrastruktur listrik, eksekusi RUPTL mulai diuji",
+      "whatChanged": "PLN menandatangani 18 kontrak infrastruktur listrik pada 26 Desember 2026, dengan kontan.co.id menyebut langkah ini sebagai awal pengujian eksekusi RUPTL.",
+      "whyItMatters": "RUPTL berhenti menjadi dokumen perencanaan dan mulai menghasilkan kontrak nyata. Pola yang terbentuk adalah pergeseran dari fase studi dan target ke fase pengadaan dan konstruksi, yang mengubah risiko dari risiko kebijakan menjadi risiko eksekusi proyek. Ini melanjutkan benang pln-transmisi-investasi yang sudah berstatus struktural.",
+      "secondOrder": "Tekanan pemenuhan kontrak akan memindahkan perhatian ke kapasitas pelaksana, rantai pasok komponen, dan pendanaan. Bila eksekusi melambat, biaya yang dianggarkan dalam RUPTL bergeser dan target bauran energi terbarukan tertunda, sehingga penilaian atas PLN bergeser dari kapasitas perencanaan ke disiplin proyek.",
+      "action": "Minta rincian kontrak per jenis aset (pembangkit EBT, transmisi, gardu) dan jadwal commissioning. Nilai apakah 18 kontrak ini mencakup porsi transmisi yang cukup untuk menyerap penambahan kapasitas surya dan angin dalam RUPTL.",
+      "strength": "material",
+      "sourceUrls": [
+        "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbWdTM3BtbHI1YTRZSlFKY2czdUgyTG44MFBpOFdqcGJxMDZYZF9udVpVOE5raDBZc3ZNQlBsQk5mbE9mSHRzT1VpVS1PalA3UndIcm9YLTd4UGVKcVgzWURBb2ZhYmFGZVVSUkMyQ3paQnZqWVhOM3poRXFRS0dXTVUyS1VfWTR1c1ZTQjdxNm10M2taUGZDQjJjWEhyYWt0aVVIM3lxMNIBoAFBVV95cUxNUlRYVjBmcTNiXzVfS2UxWHRFZDV0RDFHNG5aLWN2M0pBZlhELTZPT2hpZlFGOWhJRnNWZzJLcjVYZU5ud3BDcVdBX250YTJzRFdPSW5tdHNrd19EWEtpRmZWVnFUZFJXM0RWYnRncTBZSWNvQnpzMHNDbnBFcjJVdFY0MXIzZzVseDlRRVFLcGZxQThZUHBva091TG5UNmJu?oc=5"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 1,
+        "hasPrimary": false
+      },
+      "trend": {
+        "themeKey": "pln-transmisi-investasi",
+        "status": "structural",
+        "occurrences": 6,
+        "firstSeen": "2026-11-26",
+        "spanDays": 30
+      }
+    }
+  ],
+  "watchNext": [
+    {
+      "item": "Rincian kontrak PLN dan jadwal commissioning aset dalam RUPTL",
+      "dueDate": "2027-01-15"
+    },
+    {
+      "item": "Struktur dan syarat suntikan modal Danantara ke anak usaha Waskita",
+      "dueDate": "2027-01-10"
+    },
+    {
+      "item": "Respons regulator atas seruan penghentian sambungan data center di grid AS",
+      "dueDate": "2027-01-20"
+    },
+    {
+      "item": "Detail produk nonlistrik dan offtaker PGE di luar penjualan listrik",
+      "dueDate": "2027-02-01"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bringing real-time security oversight to AI agents",
+      "publisher": "Google DeepMind",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "tier": 1,
+      "primary": true,
+      "publishedAt": "2026-12-22T14:02:46.000Z"
+    },
+    {
+      "title": "A Sonnet for Another Machine",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "tier": 1,
+      "primary": true,
+      "publishedAt": "2026-12-23T00:00:00.000Z"
+    },
+    {
+      "title": "PLN Teken 18 Kontrak Infrastruktur Listrik, Eksekusi RUPTL Mulai Diuji",
+      "publisher": "kontan.co.id",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbWdTM3BtbHI1YTRZSlFKY2czdUgyTG44MFBpOFdqcGJxMDZYZF9udVpVOE5raDBZc3ZNQlBsQk5mbE9mSHRzT1VpVS1PalA3UndIcm9YLTd4UGVKcVgzWURBb2ZhYmFGZVVSUkMyQ3paQnZqWVhOM3poRXFRS0dXTVUyS1VfWTR1c1ZTQjdxNm10M2taUGZDQjJjWEhyYWt0aVVIM3lxMNIBoAFBVV95cUxNUlRYVjBmcTNiXzVfS2UxWHRFZDV0RDFHNG5aLWN2M0pBZlhELTZPT2hpZlFGOWhJRnNWZzJLcjVYZU5ud3BDcVdBX250YTJzRFdPSW5tdHNrd19EWEtpRmZWVnFUZFJXM0RWYnRncTBZSWNvQnpzMHNDbnBFcjJVdFY0MXIzZzVseDlRRVFLcGZxQThZUHBva091TG5UNmJu?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-26T00:59:04.000Z"
+    },
+    {
+      "title": "Indonesia Pacu Energi Bersih, Potensi Panas Bumi Terus Dikembangkan",
+      "publisher": "kontan.co.id",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeC1KaU5MWmlkc3RJaUZ4ZjJlZ2ZHeHRJRF9uOEpOcXBlWWhfcW13aHB4ZUNCNFFacW9iN2ZIVWIzb3R5RmV5bm5LOGk1MTR6b2hyeTJ2RW5PcmMtV25hTU5vcGNsSjZIRl9nZlY3XzFsQXFWR3QzZUdSeVJRLWJyWFhZcWNPYng1blR5c1R0a3cycnJobkJMaFVQRzNoSmZDMmhv0gGcAUFVX3lxTE9aQ1VwOU5xTzhMSGZVUjU5cUo2WnRsclJOYzJQMTNiV3lDaDJlLVlOYlg1dmZLRDJLWGY5Y1BpenB2enZPejhEWHhLeVhVd25JeVpBN2Q3QnMxbThfSmVvLTVjU2k1OEJPQXFsTjZtLVJIb0pVejg1N2tiYXEtR3otY2ctUzJiQTNqUDJBOHE1NDRXbW9KTGUwZ2I3NQ?oc=5",
+      "tier": 2,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-25T09:49:00.000Z"
+    },
+    {
+      "title": "Biggest US Grid Watchdog Calls for Halt to Data Center Hookups",
+      "publisher": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQV0lQb1p3eXNCbURxTS1SQUlfWTNPXzdqaUNTdWQyTlVYc1EzODN0MklqYll6QkpIbnZ1T2FxOWkxM0tqVUJSVklxNTdKMmVXUHc0YURnWjNnX3IzZjR6Ujdxd3lDODlwNGxpRUl5ZUVkVTJXVDJYOHRiSkFadVVnWjZDT29rZzJEV1h0TkpYcUZ3alFlT1N1dVQ0bndCWjVuS1pBYjRIU19ZMUU0Z3d1b2Zkbw?oc=5",
+      "tier": 2,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-22T23:41:20.000Z"
+    },
+    {
+      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+      "publisher": "Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WUl9Gc3RDdDlSWllGc0RwM3RVMFFNS3Frakg0T2lONGROTGRYZi1ZaVlEYnlfTlpuQlBoeUJ3NW8za2VwTzZ3NFRZQVVWNDZFUDJvR3hSU2RxOWNDUGEtUjZKaGFMY1U?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": true,
+      "publishedAt": "2026-12-22T03:31:56.000Z"
+    },
+    {
+      "title": "Kaleidoskop 2026: Ekspor Komoditas Satu Pintu, Danantara Jadi Perantara Tunggal",
+      "publisher": "KONTAN",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTHBqS0RFYVNiZl9YZHZEQ2czTE5KWW43VmhvSWpVemlFUE5Ic2lMMTEwXzhKdmNERm95TEFrZUFaa2NRLWJuMl8xM1F0bzN4dF9ndjg2TXVVNFU2OVpVNnk3cG9tdnk3LTI3aXcxeEcxQ0F4bWhNeDdBdDFsNkhId252Um5PejlfNlBGbExQVVI2eTRLS0xaZ0dJajF6TlBGMWpPaU1LejdHZjRVTmJjVQ?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-26T01:30:45.000Z"
+    },
+    {
+      "title": "Berawal dari Kamojang, PGE Bidik Kapasitas Panas Bumi 1,8 GW pada 2033",
+      "publisher": "Kompas.com",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZWJOek5MY2dYRVUyTmEtSGlrWmxQUHI4MTFXVFRWRDBYNmtlT2lQbUhZMm9mVzBZeWlaSFM1NE5Wd0FqamZBZmdEYlVEWjdPNk1CdGYwdzVueVhCbmtfcGtndW9TblBaSGN1TF9aeVQ3b2Frd2dzZDdneklabl9HbHZ5WmViUGsyZTVMb3M1Ri1fSWZ2YmNVRC1DRmp5TTY2Q1RMWUpaZ0dObzhsZHBXV3hpQlZ1dFNTMUZSTg?oc=5",
+      "tier": 2,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-25T09:16:00.000Z"
+    },
+    {
+      "title": "Danantara Bakal Suntik Modal ke Anak Usaha Waskita, Utang Dipangkas",
+      "publisher": "detikFinance",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMVRCVndkM2dHcW1wcjlucmVjWHVtcWZDcXQzMGtFRHRJLTRXY09rLXI4UVJYYVlMcjRGeWF4OWR2Z3Iya21IdjVZRWhCQmJWeUJWTmtUeUh1UGhib2ViYk9Va2JYWXRjbTlBYmFxZHFNVVFDdzhKZlpqRkgtUkpTVVBSZFRpMUl4ZGRMWnVmMzBteE9TT2JzbTZWSVhUWXVFZmJJdGJjdkNoM2hfejdLM2ItM05RdE1uaWFIZ01TdGZuZ9IBxwFBVV95cUxPY1NJRjEyQWM5c2hNRnJuZDFkSVZ4SzBCMjlTQi1BT2Z2b01tRjBzOE5HeklJdS01S05IWE52Yi1tNmNWZTh5ZTY5ckp0a25XN1Z2RWFmWFFaNEFjdkt3ME5nUFh6T0dHVjJuYVRPN3ZNOTI2Zl80YUg4Z1gzYTJuYy1sX1ctdzlwejJWR3Mta2gwa2tHY2FhVEVZVTFNdjdkRHEzU1lIZkhDX2VRaFk3OG9RWDFNZHQ0Um82aHoxRHZKZ3FRN2I4?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-25T15:00:31.000Z"
+    },
+    {
+      "title": "Satu Abad Panas Bumi, PGE Bidik Kapasitas 1,8 GW dan Bisnis di Luar Listrik",
+      "publisher": "republika.co.id",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPd1g2bkNpUF8yT2ZYUUFLZ3g1N2ZnS0NBeXhzMHJHTDlrQWFmZTZteFpqWG5qOWI2WGdqa0VWYXpRYTkycnN0dml1U19aMUIyUjhYUEUtNFdrcUlJd2F3Rmh6NkZuSkwzaldUa0VhVUQ5Vzc1ZlhXOFVZU1dkUlNweDNMcjdrd09ENVhVbDhOVFlDNHdNcmVhT3FnVUM2RG1UMG5LUWktN2IxdVFjUW96b2IwSHdDblJMV2hKUWh6VQ?oc=5",
+      "tier": 2,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-25T08:27:35.000Z"
+    },
+    {
+      "title": "An update on OpenAI’s approach to safety cases",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "tier": 1,
+      "primary": true,
+      "publishedAt": "2026-12-22T12:00:00.000Z"
+    }
+  ],
+  "trends": [
+    {
+      "themeKey": "danantara-bumn-karya-restructuring",
+      "theme": "Danantara jamin Rp1 triliun untuk Adhi Karya dan benahi Waskita Karya pada hari yang sama",
+      "occurrences": 7,
+      "firstSeen": "2026-11-26",
+      "lastSeen": "2026-12-25",
+      "status": "structural",
+      "domain": "corporate"
+    },
+    {
+      "themeKey": "ai-model-safety-frontier",
+      "theme": "OpenAI publikasikan kerangka safety case, Reuters laporkan Anthropic perketat pengaman penelitian",
+      "occurrences": 7,
+      "firstSeen": "2026-11-26",
+      "lastSeen": "2026-12-25",
+      "status": "structural",
+      "domain": "ai"
+    },
+    {
+      "themeKey": "pln-grid-investment",
+      "theme": "IEEFA hitung surya dan baterai lebih murah dari gas yang direncanakan, dan aturan pembayaran ekspor PLTS atap ditarik",
+      "occurrences": 6,
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-25",
+      "status": "recurring",
+      "domain": "energy"
+    },
+    {
+      "themeKey": "pln-transmisi-investasi",
+      "theme": "PLN dan Pertamina sepakat kembangkan panas bumi 45 MW, ujian pertama harga pasar geotermal",
+      "occurrences": 5,
+      "firstSeen": "2026-11-26",
+      "lastSeen": "2026-12-25",
+      "status": "structural",
+      "domain": "energy"
+    },
+    {
+      "themeKey": "indonesia-geothermal-concession-reform",
+      "theme": "PGE tetapkan target 1,8 GW pada 2033 dan keluar dari bisnis listrik saja",
+      "occurrences": 4,
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-25",
+      "status": "recurring",
+      "domain": "energy"
+    }
+  ],
+  "meta": {
+    "tierCounts": {
+      "1": 15,
+      "2": 14,
+      "3": 9
+    },
+    "candidateCount": 413,
+    "poolSize": 110,
+    "generatedAt": "2026-12-26T02:37:29.227Z",
+    "engineVersion": "2.1.0",
+    "model": "deepseek-deepseek-chat"
+  }
+}

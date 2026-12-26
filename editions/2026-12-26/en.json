@@ -1,0 +1,366 @@
+{
+  "slug": "2026-12-26",
+  "date": "2026-12-26",
+  "lang": "en",
+  "title": "PLN signs 18 RUPTL contracts as Danantara takes over single-window commodity exports",
+  "dek": "Execution risk on the Indonesian grid, ownership of the export trade, and frontier-model guardrails all moved today.",
+  "domains": [
+    "energy",
+    "corporate",
+    "ai"
+  ],
+  "summary": "PLN closed 2026 by signing 18 electricity infrastructure contracts, including 11 renewable generation and transmission packages, which moves the RUPTL from planning to procurement but reveals how little of the programme is yet physically built. The same day, Danantara was confirmed as single intermediary for commodity exports, concentrating a revenue chokepoint that the Ministry of Finance is separately supporting with a restructuring tax facility. On the AI side, Anthropic shipped a new model pair while its own employee confirmed the guardrail behaviour Reuters reported earlier, and OpenAI published a safety-case framework that conditions training runs on evidence rather than on launch timing. Generative and grid costs in Indonesia remain the quiet third thread: IEEFA's finding that solar and storage undercut planned gas capacity now sits beneath rising coal demand driven by the Hormuz gas price shock.",
+  "signals": [
+    {
+      "rank": 1,
+      "domain": "energy",
+      "themeKey": "pln-transmisi-investasi",
+      "entities": [
+        "PLN",
+        "RUPTL 2025-2034",
+        "ANTARA"
+      ],
+      "headline": "PLN signs 18 electricity infrastructure contracts, with 11 renewable and transmission packages",
+      "whatChanged": "PLN signed 18 electricity infrastructure contracts, reported by kontan.co.id and ANTARA as including 11 strategic renewable generation and national transmission packages [23][98]. This continues the pln-transmisi-investasi thread and the pln-grid-investment thread already at recurring status.",
+      "whyItMatters": "The RUPTL 2025-2034 has been a planning document; these signatures are the first batch of binding supplier commitments, which shifts the binding constraint from ministerial approval to execution capacity and counterparties.",
+      "secondOrder": "Once PLN has contracted generation and lines, the quantity that matters for lenders and independent power producers becomes which contracts survive the interconnection queue and payment-terms review, so the marginal value of each further signature declines and the political cost of slippage rises.",
+      "action": "Build a contract-level tracker for the 18 packages: counterparty, capacity, commissioning date, payment regime, and grid connection point. Re-examine any gas-heavy assumptions in client models against the 11 renewable and transmission packages.",
+      "strength": "material",
+      "sourceUrls": [
+        "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbWdTM3BtbHI1YTRZSlFKY2czdUgyTG44MFBpOFdqcGJxMDZYZF9udVpVOE5raDBZc3ZNQlBsQk5mbE9mSHRzT1VpVS1PalA3UndIcm9YLTd4UGVKcVgzWURBb2ZhYmFGZVVSUkMyQ3paQnZqWVhOM3poRXFRS0dXTVUyS1VfWTR1c1ZTQjdxNm10M2taUGZDQjJjWEhyYWt0aVVIM3lxMNIBoAFBVV95cUxNUlRYVjBmcTNiXzVfS2UxWHRFZDV0RDFHNG5aLWN2M0pBZlhELTZPT2hpZlFGOWhJRnNWZzJLcjVYZU5ud3BDcVdBX250YTJzRFdPSW5tdHNrd19EWEtpRmZWVnFUZFJXM0RWYnRncTBZSWNvQnpzMHNDbnBFcjJVdFY0MXIzZzVseDlRRVFLcGZxQThZUHBva091TG5UNmJu?oc=5",
+        "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZFJmb0FQbENYbXk1cUdBNUlhQXNjcjNkM1pYVHpsMGFuMjViMWlMR2JPWVpuV0N0M3FvUHAxdXBOZGozU2lScEtYbW9ZNWtMeUZ5bzhMank1eElLbXp3eFlQazZTdzB3VWlwQnpCclVKemtfYU9vWi1UX21YVWRISTNfdzVRbUplZlpmV3NHdFpCLUxXRGtLS1l1T0VCOUxHLW45Z3RWVHBqa0VlTHBTeQ?oc=5"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 2,
+        "hasPrimary": false
+      },
+      "trend": {
+        "themeKey": "pln-transmisi-investasi",
+        "status": "structural",
+        "occurrences": 6,
+        "firstSeen": "2026-11-26",
+        "spanDays": 30
+      }
+    },
+    {
+      "rank": 2,
+      "domain": "corporate",
+      "themeKey": "danantara-bumn-karya-restructuring",
+      "entities": [
+        "Danantara",
+        "KONTAN",
+        "Waskita"
+      ],
+      "headline": "Danantara confirmed as the single intermediary for commodity exports, alongside a new tax facility for SOE restructuring",
+      "whatChanged": "KONTAN's 2026 review reports commodity exports moving to a single window with Danantara as the sole intermediary [47], while the Finance Ministry has prepared a tax-facility ministerial regulation for SOE restructuring [49] and Danantara is set to inject capital into a Waskita subsidiary with debt reduced [70].",
+      "whyItMatters": "This extends the danantara-bumn-karya-restructuring thread from balance-sheet repair to revenue intermediation. Danantara now sits between exporters and buyers of commodity revenue while simultaneously funding the construction companies that restructure, so one institution controls the cash inflow and the capital injection.",
+      "secondOrder": "Buyers, banks, and exporters will price counterparty risk against Danantara actions rather than company accounts, so the subsidiaries' standalone creditworthiness loses meaning and restructuring decisions become quasi-fiscal policy.",
+      "action": "For any exposure to Waskita, Adhi, or commodity exporters, map at which points Danantara appears: offtake, payment clearing, capital injection, or guarantee. Establish what recourse exists if Danantara delays settlement.",
+      "strength": "material",
+      "sourceUrls": [
+        "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTHBqS0RFYVNiZl9YZHZEQ2czTE5KWW43VmhvSWpVemlFUE5Ic2lMMTEwXzhKdmNERm95TEFrZUFaa2NRLWJuMl8xM1F0bzN4dF9ndjg2TXVVNFU2OVpVNnk3cG9tdnk3LTI3aXcxeEcxQ0F4bWhNeDdBdDFsNkhId252Um5PejlfNlBGbExQVVI2eTRLS0xaZ0dJajF6TlBGMWpPaU1LejdHZjRVTmJjVQ?oc=5",
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVHItOUplNW1aT0hoZ2FtYlZLNXg0ZUhQcTV6cnEyS1Rod2dWTm5rbUdzTlpuaHJtTGJJbWZMQzFnSnNkTWVkOTFCajRfQjdsWUhKRnY2dXNuN3pDd0ZpM0NJVjZrbEtlVWJYNUlheTBsaDRwVGtiUHAxSFo2M2tieHZHdVZVY0RzcHg0OG5xRHYtX2dIa3h1SWJPLVVxY3fSAZgBQVVfeXFMT2w4U1pialM2X0phMDRCdkVpYUdiSzN1YXBEZ1BxUC1rajY4OXJRbFBWcFU2U01VOGxPYkFzb3FacTZwQm1TZ3hFbEdnbVVUN3p6Ykk3cFJrNGFKck1PeTNrS2RPYXJiVUdDYU5FWE93RExFU0dOUlpEcHc0eXZ6SHBLMUFMNkVRa3dxWVZKYXRSTGZFTHp0T0k?oc=5",
+        "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMVRCVndkM2dHcW1wcjlucmVjWHVtcWZDcXQzMGtFRHRJLTRXY09rLXI4UVJYYVlMcjRGeWF4OWR2Z3Iya21IdjVZRWhCQmJWeUJWTmtUeUh1UGhib2ViYk9Va2JYWXRjbTlBYmFxZHFNVVFDdzhKZlpqRkgtUkpTVVBSZFRpMUl4ZGRMWnVmMzBteE9TT2JzbTZWSVhUWXVFZmJJdGJjdkNoM2hfejdLM2ItM05RdE1uaWFIZ01TdGZuZ9IBxwFBVV95cUxPY1NJRjEyQWM5c2hNRnJuZDFkSVZ4SzBCMjlTQi1BT2Z2b01tRjBzOE5HeklJdS01S05IWE52Yi1tNmNWZTh5ZTY5ckp0a25XN1Z2RWFmWFFaNEFjdkt3ME5nUFh6T0dHVjJuYVRPN3ZNOTI2Zl80YUg4Z1gzYTJuYy1sX1ctdzlwejJWR3Mta2gwa2tHY2FhVEVZVTFNdjdkRHEzU1lIZkhDX2VRaFk3OG9RWDFNZHQ0Um82aHoxRHZKZ3FRN2I4?oc=5"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 3,
+        "hasPrimary": false
+      },
+      "trend": {
+        "themeKey": "danantara-bumn-karya-restructuring",
+        "status": "structural",
+        "occurrences": 8,
+        "firstSeen": "2026-11-26",
+        "spanDays": 30
+      }
+    },
+    {
+      "rank": 3,
+      "domain": "ai",
+      "themeKey": "ai-model-safety-frontier",
+      "entities": [
+        "Anthropic",
+        "Claude Opus 5.6",
+        "Claude Sonnet 5.6",
+        "Reuters"
+      ],
+      "headline": "Anthropic ships Claude Opus 5.6 and Sonnet 5.6 while an employee confirms heightened guardrail sensitivity",
+      "whatChanged": "Anthropic announced Claude Opus 5.6 and Claude Sonnet 5.6 [45], following its December 21 statement on alignment approach [68] and Reuters' December 19 report of expanded safeguards on AI research [92]. A separate Hacker News thread reported an Anthropic employee confirming Opus 5.6's sensitivity to rules and guardrails [66].",
+      "whyItMatters": "This continues the ai-model-safety-frontier thread. A new frontier release now arrives bundled with a published alignment approach and a third-party report of tighter research safeguards, so the safety posture is part of the product specification.",
+      "secondOrder": "Users evaluating models on regulated or safety-relevant tasks will increasingly treat documented guardrail behaviour, not benchmark scores, as the gating variable; the vendor's own alignment policy becomes procurement evidence.",
+      "action": "Before migrating any workflow to Opus 5.6 or Sonnet 5.6, run a fixed set of rule-following and refusal prompts and compare against the current model; record which guardrail-triggering prompts matter for your use case.",
+      "strength": "emerging",
+      "sourceUrls": [
+        "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WUl9Gc3RDdDlSWllGc0RwM3RVMFFNS3Frakg0T2lONGROTGRYZi1ZaVlEYnlfTlpuQlBoeUJ3NW8za2VwTzZ3NFRZQVVWNDZFUDJvR3hSU2RxOWNDUGEtUjZKaGFMY1U?oc=5",
+        "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DUUp6UUxRWFQwX0x3SGhuZ2VKZTFQUHRQZUhIeUIwcUR5aDI1V1drM2VGSWtmeHZkdFlDc2EtU2tGcHBJekkyTkRXdlhRMF9RY1N1dWJ1X0NaNGtPYmhj?oc=5",
+        "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYjFsOWpZZmhyZEVFSTVtWnRpWVZfWXNXLTRpLXktd2c5cUUweC0xOEhiSEFqTWZydzAyaS1mRzZmUXJZNDg4a3VtMmJMQmFEeUpLRmdJOUlXYzZkeVRUZWdoMWtRYVVPdkh1QVRqODZvNUJiY0llOWtmX3BCUnBtQkdkNTkzM29YMmlocUNoNzd0S0dYWUwxLURNYkFsb3hjdzZSWjNFWFZhMTA?oc=5"
+      ],
+      "secondOrderUrls": [
+        "https://twitter.com/_sholtodouglas/status/2136543791209455758"
+      ],
+      "corroboration": {
+        "publishers": 2,
+        "hasPrimary": true
+      },
+      "trend": {
+        "themeKey": "ai-model-safety-frontier",
+        "status": "structural",
+        "occurrences": 8,
+        "firstSeen": "2026-11-26",
+        "spanDays": 30
+      }
+    },
+    {
+      "rank": 4,
+      "domain": "ai",
+      "themeKey": "ai-model-safety-frontier",
+      "entities": [
+        "OpenAI"
+      ],
+      "headline": "OpenAI publishes safety-case framework that gates training-run starts and pauses",
+      "whatChanged": "OpenAI published an update describing how safety cases are used to decide when to start or pause a training run, with assessments across alignment, containment, and monitoring [91]. This continues the ai-model-safety-frontier thread and extends the archive's series on frontier safety frameworks.",
+      "whyItMatters": "Publishing the trigger logic for starting and pausing a run converts an internal governance document into a reference point that regulators, auditors, and competitors can cite, which raises the cost of retreating from it.",
+      "secondOrder": "If the practice spreads, procurement and oversight will ask for a safety case before access, and the burden of proof for deploying capable systems shifts from regulator to developer.",
+      "action": "Ask vendors for the safety-case summary and the named conditions under which a training run is paused; treat answers as a differentiator in evaluation.",
+      "strength": "material",
+      "sourceUrls": [
+        "https://openai.com/index/openai-safety-cases-update"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 1,
+        "hasPrimary": true
+      },
+      "trend": {
+        "themeKey": "ai-model-safety-frontier",
+        "status": "structural",
+        "occurrences": 8,
+        "firstSeen": "2026-11-26",
+        "spanDays": 30
+      }
+    },
+    {
+      "rank": 5,
+      "domain": "ai",
+      "themeKey": "ai-datacenter-project-finance",
+      "entities": [
+        "Bloomberg",
+        "IEEE Spectrum"
+      ],
+      "headline": "US grid watchdog calls for a halt on new data-centre hookups, shifting the AI bottleneck to interconnection",
+      "whatChanged": "Bloomberg reported that the largest US grid watchdog called for a halt to new data-centre hookups [32], continuing the nuclear-ai-datacenter-power thread. A separate IEEE Spectrum report describes a data centre that slows AI workloads to keep the grid stable [56].",
+      "whyItMatters": "This continues the nuclear-ai-datacenter-power thread as a structural condition: grid interconnection, not GPU supply or model capability, is the binding constraint on new compute capacity.",
+      "secondOrder": "Compute capacity decisions will be made in the interconnection queue rather than in procurement; sites with existing grid rights rise in value relative to greenfield sites, and vendors may shift from selling compute to selling power access.",
+      "action": "For any AI capacity plan, sequence evaluation by grid operator, interconnection queue position, and power contract before hardware; treat unqueued sites as speculative.",
+      "strength": "emerging",
+      "sourceUrls": [
+        "https://news.google.com/rss/articles/CBMiswFBVV95cUxQV0lQb1p3eXNCbURxTS1SQUlfWTNPXzdqaUNTdWQyTlVYc1EzODN0MklqYll6QkpIbnZ1T2FxOWkxM0tqVUJSVklxNTdKMmVXUHc0YURnWjNnX3IzZjR6Ujdxd3lDODlwNGxpRUl5ZUVkVTJXVDJYOHRiSkFadVVnWjZDT29rZzJEV1h0TkpYcUZ3alFlT1N1dVQ0bndCWjVuS1pBYjRIU19ZMUU0Z3d1b2Zkbw?oc=5"
+      ],
+      "secondOrderUrls": [
+        "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Pc3VpQVB3eWREY0dyaFp0YXBQT1VzYUtOQjJLVTNsMGk1MFViZjlkMlZqVDgzYk1mTTBtYUoxYmhZM2tVT2JoTHFYczRUR3RVbXZkcGY2VXZvd241SEZSSnhfcXFLU3VPYWdVUw?oc=5"
+      ],
+      "corroboration": {
+        "publishers": 1,
+        "hasPrimary": false
+      },
+      "trend": {
+        "themeKey": "ai-datacenter-project-finance",
+        "status": "structural",
+        "occurrences": 5,
+        "firstSeen": "2026-11-26",
+        "spanDays": 30
+      }
+    }
+  ],
+  "watchNext": [
+    {
+      "item": "PLN releases the names, capacities, and commissioning dates for the 18 signed packages",
+      "dueDate": "2027-01-15"
+    },
+    {
+      "item": "Finance Ministry issues the ministerial regulation on tax facilities for SOE restructuring",
+      "dueDate": "2027-01-31"
+    },
+    {
+      "item": "First Danantara commodity exports cleared through the single window; exporters and buyers respond",
+      "dueDate": "2027-02-15"
+    },
+    {
+      "item": "Anthropic publishes detailed alignment guidance for Claude Opus 5.6 and Sonnet 5.6 and testers report guardrail behaviour",
+      "dueDate": "2027-01-15"
+    },
+    {
+      "item": "US grid operator proceedings on data-centre hookup rules",
+      "dueDate": "2027-03-01"
+    }
+  ],
+  "sources": [
+    {
+      "title": "PLN Teken 18 Kontrak Infrastruktur Listrik, Eksekusi RUPTL Mulai Diuji",
+      "publisher": "kontan.co.id",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbWdTM3BtbHI1YTRZSlFKY2czdUgyTG44MFBpOFdqcGJxMDZYZF9udVpVOE5raDBZc3ZNQlBsQk5mbE9mSHRzT1VpVS1PalA3UndIcm9YLTd4UGVKcVgzWURBb2ZhYmFGZVVSUkMyQ3paQnZqWVhOM3poRXFRS0dXTVUyS1VfWTR1c1ZTQjdxNm10M2taUGZDQjJjWEhyYWt0aVVIM3lxMNIBoAFBVV95cUxNUlRYVjBmcTNiXzVfS2UxWHRFZDV0RDFHNG5aLWN2M0pBZlhELTZPT2hpZlFGOWhJRnNWZzJLcjVYZU5ud3BDcVdBX250YTJzRFdPSW5tdHNrd19EWEtpRmZWVnFUZFJXM0RWYnRncTBZSWNvQnpzMHNDbnBFcjJVdFY0MXIzZzVseDlRRVFLcGZxQThZUHBva091TG5UNmJu?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-26T00:59:04.000Z"
+    },
+    {
+      "title": "Biggest US Grid Watchdog Calls for Halt to Data Center Hookups",
+      "publisher": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQV0lQb1p3eXNCbURxTS1SQUlfWTNPXzdqaUNTdWQyTlVYc1EzODN0MklqYll6QkpIbnZ1T2FxOWkxM0tqVUJSVklxNTdKMmVXUHc0YURnWjNnX3IzZjR6Ujdxd3lDODlwNGxpRUl5ZUVkVTJXVDJYOHRiSkFadVVnWjZDT29rZzJEV1h0TkpYcUZ3alFlT1N1dVQ0bndCWjVuS1pBYjRIU19ZMUU0Z3d1b2Zkbw?oc=5",
+      "tier": 2,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-22T23:41:20.000Z"
+    },
+    {
+      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+      "publisher": "Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WUl9Gc3RDdDlSWllGc0RwM3RVMFFNS3Frakg0T2lONGROTGRYZi1ZaVlEYnlfTlpuQlBoeUJ3NW8za2VwTzZ3NFRZQVVWNDZFUDJvR3hSU2RxOWNDUGEtUjZKaGFMY1U?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": true,
+      "publishedAt": "2026-12-22T03:31:56.000Z"
+    },
+    {
+      "title": "Kaleidoskop 2026: Ekspor Komoditas Satu Pintu, Danantara Jadi Perantara Tunggal",
+      "publisher": "KONTAN",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTHBqS0RFYVNiZl9YZHZEQ2czTE5KWW43VmhvSWpVemlFUE5Ic2lMMTEwXzhKdmNERm95TEFrZUFaa2NRLWJuMl8xM1F0bzN4dF9ndjg2TXVVNFU2OVpVNnk3cG9tdnk3LTI3aXcxeEcxQ0F4bWhNeDdBdDFsNkhId252Um5PejlfNlBGbExQVVI2eTRLS0xaZ0dJajF6TlBGMWpPaU1LejdHZjRVTmJjVQ?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-26T01:30:45.000Z"
+    },
+    {
+      "title": "Kemenkeu Siapkan PMK Fasilitas Pajak untuk Restrukturisasi BUMN",
+      "publisher": "kontan.co.id",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVHItOUplNW1aT0hoZ2FtYlZLNXg0ZUhQcTV6cnEyS1Rod2dWTm5rbUdzTlpuaHJtTGJJbWZMQzFnSnNkTWVkOTFCajRfQjdsWUhKRnY2dXNuN3pDd0ZpM0NJVjZrbEtlVWJYNUlheTBsaDRwVGtiUHAxSFo2M2tieHZHdVZVY0RzcHg0OG5xRHYtX2dIa3h1SWJPLVVxY3fSAZgBQVVfeXFMT2w4U1pialM2X0phMDRCdkVpYUdiSzN1YXBEZ1BxUC1rajY4OXJRbFBWcFU2U01VOGxPYkFzb3FacTZwQm1TZ3hFbEdnbVVUN3p6Ykk3cFJrNGFKck1PeTNrS2RPYXJiVUdDYU5FWE93RExFU0dOUlpEcHc0eXZ6SHBLMUFMNkVRa3dxWVZKYXRSTGZFTHp0T0k?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-08T08:00:00.000Z"
+    },
+    {
+      "title": "Aurora Data Center Slows AI to Keep the Power Grid Stable",
+      "publisher": "IEEE Spectrum",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Pc3VpQVB3eWREY0dyaFp0YXBQT1VzYUtOQjJLVTNsMGk1MFViZjlkMlZqVDgzYk1mTTBtYUoxYmhZM2tVT2JoTHFYczRUR3RVbXZkcGY2VXZvd241SEZSSnhfcXFLU3VPYWdVUw?oc=5",
+      "tier": 2,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-12T08:00:00.000Z"
+    },
+    {
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "publisher": "Hacker News",
+      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "tier": 3,
+      "primary": false,
+      "publishedAt": "2026-12-25T19:58:31.000Z"
+    },
+    {
+      "title": "Sharing our current approach to aligning Claude",
+      "publisher": "Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DUUp6UUxRWFQwX0x3SGhuZ2VKZTFQUHRQZUhIeUIwcUR5aDI1V1drM2VGSWtmeHZkdFlDc2EtU2tGcHBJekkyTkRXdlhRMF9RY1N1dWJ1X0NaNGtPYmhj?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": true,
+      "publishedAt": "2026-12-21T17:54:12.000Z"
+    },
+    {
+      "title": "Danantara Bakal Suntik Modal ke Anak Usaha Waskita, Utang Dipangkas",
+      "publisher": "detikFinance",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMVRCVndkM2dHcW1wcjlucmVjWHVtcWZDcXQzMGtFRHRJLTRXY09rLXI4UVJYYVlMcjRGeWF4OWR2Z3Iya21IdjVZRWhCQmJWeUJWTmtUeUh1UGhib2ViYk9Va2JYWXRjbTlBYmFxZHFNVVFDdzhKZlpqRkgtUkpTVVBSZFRpMUl4ZGRMWnVmMzBteE9TT2JzbTZWSVhUWXVFZmJJdGJjdkNoM2hfejdLM2ItM05RdE1uaWFIZ01TdGZuZ9IBxwFBVV95cUxPY1NJRjEyQWM5c2hNRnJuZDFkSVZ4SzBCMjlTQi1BT2Z2b01tRjBzOE5HeklJdS01S05IWE52Yi1tNmNWZTh5ZTY5ckp0a25XN1Z2RWFmWFFaNEFjdkt3ME5nUFh6T0dHVjJuYVRPN3ZNOTI2Zl80YUg4Z1gzYTJuYy1sX1ctdzlwejJWR3Mta2gwa2tHY2FhVEVZVTFNdjdkRHEzU1lIZkhDX2VRaFk3OG9RWDFNZHQ0Um82aHoxRHZKZ3FRN2I4?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-25T15:00:31.000Z"
+    },
+    {
+      "title": "An update on OpenAI’s approach to safety cases",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "tier": 1,
+      "primary": true,
+      "publishedAt": "2026-12-22T12:00:00.000Z"
+    },
+    {
+      "title": "Anthropic expands Claude safeguards on AI research",
+      "publisher": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYjFsOWpZZmhyZEVFSTVtWnRpWVZfWXNXLTRpLXktd2c5cUUweC0xOEhiSEFqTWZydzAyaS1mRzZmUXJZNDg4a3VtMmJMQmFEeUpLRmdJOUlXYzZkeVRUZWdoMWtRYVVPdkh1QVRqODZvNUJiY0llOWtmX3BCUnBtQkdkNTkzM29YMmlocUNoNzd0S0dYWUwxLURNYkFsb3hjdzZSWjNFWFZhMTA?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-19T02:01:00.000Z"
+    },
+    {
+      "title": "PLN teken 11 kontrak strategis pembangkit EBT dan transmisi nasional",
+      "publisher": "ANTARA News Yogyakarta",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZFJmb0FQbENYbXk1cUdBNUlhQXNjcjNkM1pYVHpsMGFuMjViMWlMR2JPWVpuV0N0M3FvUHAxdXBOZGozU2lScEtYbW9ZNWtMeUZ5bzhMank1eElLbXp3eFlQazZTdzB3VWlwQnpCclVKemtfYU9vWi1UX21YVWRISTNfdzVRbUplZlpmV3NHdFpCLUxXRGtLS1l1T0VCOUxHLW45Z3RWVHBqa0VlTHBTeQ?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-25T00:00:04.000Z"
+    }
+  ],
+  "trends": [
+    {
+      "themeKey": "danantara-bumn-karya-restructuring",
+      "theme": "Danantara jamin Rp1 triliun untuk Adhi Karya dan benahi Waskita Karya pada hari yang sama",
+      "occurrences": 7,
+      "firstSeen": "2026-11-26",
+      "lastSeen": "2026-12-25",
+      "status": "structural",
+      "domain": "corporate"
+    },
+    {
+      "themeKey": "ai-model-safety-frontier",
+      "theme": "OpenAI publikasikan kerangka safety case, Reuters laporkan Anthropic perketat pengaman penelitian",
+      "occurrences": 7,
+      "firstSeen": "2026-11-26",
+      "lastSeen": "2026-12-25",
+      "status": "structural",
+      "domain": "ai"
+    },
+    {
+      "themeKey": "pln-grid-investment",
+      "theme": "IEEFA hitung surya dan baterai lebih murah dari gas yang direncanakan, dan aturan pembayaran ekspor PLTS atap ditarik",
+      "occurrences": 6,
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-25",
+      "status": "recurring",
+      "domain": "energy"
+    },
+    {
+      "themeKey": "pln-transmisi-investasi",
+      "theme": "PLN dan Pertamina sepakat kembangkan panas bumi 45 MW, ujian pertama harga pasar geotermal",
+      "occurrences": 5,
+      "firstSeen": "2026-11-26",
+      "lastSeen": "2026-12-25",
+      "status": "structural",
+      "domain": "energy"
+    },
+    {
+      "themeKey": "indonesia-geothermal-concession-reform",
+      "theme": "PGE tetapkan target 1,8 GW pada 2033 dan keluar dari bisnis listrik saja",
+      "occurrences": 4,
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-25",
+      "status": "recurring",
+      "domain": "energy"
+    }
+  ],
+  "meta": {
+    "tierCounts": {
+      "1": 15,
+      "2": 14,
+      "3": 9
+    },
+    "candidateCount": 413,
+    "poolSize": 110,
+    "generatedAt": "2026-12-26T02:37:37.918Z",
+    "engineVersion": "2.1.0",
+    "model": "deepseek-deepseek-chat"
+  }
+}
