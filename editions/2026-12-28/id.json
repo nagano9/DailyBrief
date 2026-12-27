@@ -2,38 +2,37 @@
   "slug": "2026-12-28",
   "date": "2026-12-28",
   "lang": "id",
-  "title": "Jaminan ADHI, Biaya Utang AI, dan Uji Eksekusi Transmisi PLN",
-  "dek": "Tiga keputusan pembiayaan dan infrastruktur bergerak bersamaan: Danantara memberi jaminan utang bank ke ADHI, biaya asuransi utang AI mencetak rekor, dan Indonesia menguji kecepatan eksekusi RUPTL lewat tambahan kapasitas serta kesiapan pembangkit Nataru.",
+  "title": "Jaminan ADHI, rantai pembiayaan AI, dan beban 41,7 GW di malam tahun baru",
+  "dek": "Lima sinyal hari ini menunjukkan beban negara, korporasi, dan grid yang sama: kewajiban kontinjensi yang belum diuji.",
   "domains": [
     "corporate",
     "ai",
     "energy"
   ],
-  "summary": "Jaminan Rp 1 triliun dari Danantara untuk utang bank ADHI memperkuat pola restrukturisasi BUMN yang bertumpu pada pembiayaan, sementara biaya asuransi utang AI global melonjak ke rekor dan menekan perhitungan kelayakan pusat data di Indonesia. Di energi, penambahan kapasitas 100 MW di Sulawesi Selatan, kesiapan PLTU Pelabuhan Ratu, dan penambahan stok BBM Nataru menunjukkan eksekusi RUPTL mulai diukur dari keandalan pasokan, bukan pengumuman proyek. Sinyal geopolitik dari IESR soal krisis energi 2026 dan temuan cost gap tenaga surya menghubungkan ketahanan energi dengan pilihan pembiayaan. Kelima sinyal mengarah pada satu pertanyaan: siapa menanggung risiko eksekusi, pembiayaan, dan pasokan.",
+  "summary": "Danantara memberi jaminan utang bank Rp 1 triliun kepada ADHI, melanjutkan restrukturisasi BUMN yang memindahkan risiko dari neraca perusahaan ke lembaga jaminan negara tanpa dukungan publik. Di sisi AI, biaya asuransi utang AI melonjak ke level rekam dan rencana pusat data Masayoshi Son terguncang oleh penundaan IPO unit, menunjukkan rantai pembiayaan yang kini dinilai seperti project finance. Pada energi, PLN memproyeksikan beban puncak 41,7 GW pada 1 Januari 2027 dan PGE menargetkan 1,8 GW panas bumi pada 2033 sambil keluar dari bisnis listrik saja, dua kondisi yang menguji kesiapan pasokan dan model bisnis transisi. Kelima sinyal berbagi satu pola: kewajiban yang belum diuji dan pasokan yang bergantung pada eksekusi.",
   "signals": [
     {
       "rank": 1,
       "domain": "corporate",
       "themeKey": "danantara-bumn-karya-restructuring",
       "entities": [
-        "Danantara Indonesia",
-        "PT Adhi Karya (ADHI)",
-        "detikFinance",
-        "Kompas.id"
+        "Danantara",
+        "ADHI",
+        "PT Adhi Karya (Persero) Tbk",
+        "CNBC Indonesia",
+        "detikFinance"
       ],
-      "headline": "Danantara memberi jaminan utang bank Rp 1 triliun ke ADHI",
-      "whatChanged": "Danantara Indonesia memberikan jaminan utang bank senilai Rp 1 triliun kepada PT Adhi Karya (ADHI), seperti diberitakan detikFinance pada 26 Desember 2026 [70]. Ini melanjutkan tema danantara-bumn-karya-restructuring yang sudah muncul delapan kali sejak 20 Desember 2026.",
-      "whyItMatters": "Jaminan itu memindahkan sebagian risiko kredit bank ke institusi negara, sehingga kemampuan ADHI membayar bukan lagi satu-satunya penentu akses pinjaman. Pola danantara-bumn-karya-restructuring menjadi makin struktural: persoalan tata kelola dan likuiditas BUMN karya diselesaikan dengan instrumen penjaminan, bukan dengan restrukturisasi kontrak atau ekuitas.",
-      "secondOrder": "Jika mekanisme jaminan ini dipakai berulang, bank akan menilai ADHI dari ada atau tidaknya jaminan Danantara dan menghitung risiko mereka sebagai risiko sovereign-like. Akibatnya, insentif disiplin proyek melemah dan risiko berpindah ke neraca negara tanpa alokasi anggaran yang terlihat di APBN, seperti yang dibahas Kompas.id dalam kerangka APBN dan Danantara sebagai dua lengan negara [47].",
-      "action": "Tim risiko kredit merilis daftar semua jaminan Danantara yang sudah keluar sampai Q4 2026, mencatat nomor perjanjian, nilai, syarat, dan trigger pencairan, lalu mengajukan pertanyaan resmi ke Danantara dan Kemenkeu tentang perlakuan akuntansi dan ruang fiskal dari kewajiban kontinjensi ini sebelum rapat anggaran berikutnya.",
+      "headline": "Danantara memberi jaminan utang bank Rp 1 triliun kepada ADHI",
+      "whatChanged": "Danantara memberikan jaminan utang bank senilai Rp 1 triliun kepada PT Adhi Karya (Persero) Tbk (ADHI), menurut laporan CNBC Indonesia dan detikFinance pada 27 Desember 2026. Jaminan ini melanjutkan satu rangkaian langkah restrukturisasi BUMN yang sudah tercatat delapan kali selama sebulan terakhir.",
+      "whyItMatters": "Jaminan negara atas utang anak usaha konstruksi memindahkan risiko kredit dari bank ke lembaga jaminan negara, sehingga bank tidak lagi menanggung kerugian bila ADHI gagal bayar. Rantai nilai pembiayaan infrastruktur bergeser dari project finance menuju sovereign-backed revolving support yang memindahkan penilaian ke seberapa besar kewajiban kontinjensi yang dapat ditampung APBN.",
+      "secondOrder": "Bila pola jaminan berulang, bank akan menuntut persetujuan jaminan Danantara untuk setiap fasilitas baru ke BUMN karya, sehingga penyetujuan konsorsium proyek menjadi penentu jadwal, bukan kualitas proyek. Penerbitan obligasi BUMN karya akan dinilai berdasarkan kemauan negara membayar, bukan berdasarkan arus kas proyek.",
+      "action": "Minta Sekretaris Perusahaan ADHI mengeluarkan bukti jaminan dan daftar proyek yang menjadi objeknya sebelum 9 Januari 2027. Pada penerimaan LHP 2026, minta Kemenkeu melampirkan daftar kewajiban kontinjensi ADHI dan seluruh entitas yang dijamin Danantara, lengkap dengan rasio terhadap PDB.",
       "strength": "material",
       "sourceUrls": [
-        "https://news.google.com/rss/articles/CBMingFBVV95cUxNTDlxU1NENS1GN3p4RVNYcXNMMGNYZUZEWEx0RWpKSlZlRkQtMDZEYlRmSFU3cUloOUwtUm1JaW5hWnRVMmhYNnhvYTVVUVhCbTJRTVRJNVB0dUhpWVNFNlp6Uko1WFhlXzZvdVNBTXVYRHoxVzIwS3phZVFtenhLWlRQTW1VQ3UzanNkb2VhalhMYmRSdWVFTmVscl9fUdIBowFBVV95cUxOWnhjYTM1UFRUTV9zdDI2cjFvMHlja1NrWmpPamxCYWZoZXltNnpQOThvTE9XVWFkbWJBcGwxTFNXekxmOXpqa1g4clg5ZkdKZ2d6d2o1MVBiZVZUZjRQN05rd2pTbWRIdjRJcDBUX3lqaExzUzdlSlJDTmZEMGFUbWR3NElLRHc1di1xZlRqWnNsMEdRZFoyMkpXSGRXZjZobXUw?oc=5",
-        "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbFFWYW43Q2hsbE9LSVMwTkZfeksydnItV0swOExjNnBjZGxWVXdPeEhaSnFSYVJFQkhQRlR0bVFIWlNLX2dkSWI4YWZHTWhRRnhYX0VkcElnd2kyYXBXV25IYjBTS2toM1Brek5oM0VmMEtlWnlOSjRNdDNnc295QS1fMWVDVVI3ZUZLVG5R?oc=5"
+        "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdDA3UjJsMXlIWWlNVlJOdng3dEs0SklzQkxTMTF5ekZjU0xYUk8yc2ZEdEVmbTlZNXBDTS1wd3FTdEU2SG1NZkFvTW1EQklEUVloOVI2RnhHUjhLdGU2a1JsODlwbHFyeG83UW9TZDV5SzJXNGZOaG1EbkEwR0hPZ1ZaajBZZXVpN20tQ0lyeXlwLXhCRGVjbHBFRHAtZ3ZDY3MwSUtITEp3SjdvLVcxOEtYWFRVU1JUSDZkY3ZrQmdzS0lfZWfSAcsBQVVfeXFMT29NUDc3cjVTa2VUQ0E1OXFzQ3pleTF2bFBnVnNWN3M1VHNhNnJpLTNHSEoxOFFmTERINEoxS3VOLWtENHROaDhCdWU4YWtjNUYwSXBxLW5kMzYwMHdLSFA4UGxQaVkxQmxPMU54ZzB3ZmpyMDRkNFhKb211VDlwWkNfLUEyb1VwREFGeEJreEZrdDFIX2t1ODFweXB2TE8yZF85a1lFR2ZiNG8zdGxSckRuaTRnT0lBOVdzYU1jN0RYZ2tqOTdpWGw4WEE?oc=5",
+        "https://news.google.com/rss/articles/CBMingFBVV95cUxNTDlxU1NENS1GN3p4RVNYcXNMMGNYZUZEWEx0RWpKSlZlRkQtMDZEYlRmSFU3cUloOUwtUm1JaW5hWnRVMmhYNnhvYTVVUVhCbTJRTVRJNVB0dUhpWVNFNlp6Uko1WFhlXzZvdVNBTXVYRHoxVzIwS3phZVFtenhLWlRQTW1VQ3UzanNkb2VhalhMYmRSdWVFTmVscl9fUdIBowFBVV95cUxOWnhjYTM1UFRUTV9zdDI2cjFvMHlja1NrWmpPamxCYWZoZXltNnpQOThvTE9XVWFkbWJBcGwxTFNXekxmOXpqa1g4clg5ZkdKZ2d6d2o1MVBiZVZUZjRQN05rd2pTbWRIdjRJcDBUX3lqaExzUzdlSlJDTmZEMGFUbWR3NElLRHc1di1xZlRqWnNsMEdRZFoyMkpXSGRXZjZobXUw?oc=5"
       ],
-      "secondOrderUrls": [
-        "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbFFWYW43Q2hsbE9LSVMwTkZfeksydnItV0swOExjNnBjZGxWVXdPeEhaSnFSYVJFQkhQRlR0bVFIWlNLX2dkSWI4YWZHTWhRRnhYX0VkcElnd2kyYXBXV25IYjBTS2toM1Brek5oM0VmMEtlWnlOSjRNdDNnc295QS1fMWVDVVI3ZUZLVG5R?oc=5"
-      ],
+      "secondOrderUrls": [],
       "corroboration": {
         "publishers": 2,
         "hasPrimary": false
@@ -52,15 +51,14 @@
       "themeKey": "ai-datacenter-project-finance",
       "entities": [
         "Financial Times",
-        "Hacker News",
         "Bloomberg",
         "Masayoshi Son"
       ],
-      "headline": "Biaya asuransi utang AI melonjak ke level rekor",
-      "whatChanged": "Biaya asuransi utang AI (credit insurance) melaporkan lonjakan ke level rekor, mengutip laporan Financial Times yang dibawa Hacker News pada 27 Desember 2026 [43]. Bersamaan, rilis Bloomberg menyebut taruhan pusat data 500 miliar dolar Masayoshi Son teruji oleh penundaan IPO unit [57]. Ini melanjutkan tema ai-datacenter-project-finance yang sudah muncul empat kali sejak 20 Desember 2026.",
-      "whyItMatters": "Rantai nilai AI bergerak dari model ke compute ke pusat data ke tenaga listrik ke pembiayaan, dan sekarang risiko kredit pembiayaan menjadi penentu kecepatan ekspansi. Biaya proteksi kredit naik ketika lender mulai meragukan arus kas proyek, sehingga jaminan vendor, offtaker, dan sponsor kembali menjadi syarat utama.",
-      "secondOrder": "Perhitungan kelayakan pusat data di Indonesia akan bergeser dari harga listrik dan lahan ke biaya modal dan biaya lindung nilai kredit. Proyek yang bergantung pada pertumbuhan permintaan AI untuk membayar utangnya akan dikenai premi pembiayaan yang lebih tinggi, dan penjamin yang lebih lemah (vendor atau afiliasi) kemungkinan tidak lagi cukup untuk membuka kredit murah.",
-      "action": "Analis korporasi menyusun model tiga skenario untuk setiap proposal pusat data: premi asuransi kredit normal, premi naik 100 bps, dan tanpa offtaker berperingkat. Trigger: setiap pengumuman IPO atau penjualan unit data center AI, karena itu sinyal pertama apreminya kembali normal.",
+      "headline": "Biaya asuransi utang AI cetak rekam, rencana pusat data Son terguncang penundaan IPO",
+      "whatChanged": "Biaya asuransi utang terkait AI mencatat rekor tertinggi, menurut laporan Financial Times yang beredar 27 Desember 2026. Pada 25 Desember 2026, Bloomberg melaporkan rencana pusat data Masayoshi Son senilai 500 miliar dolar AS diuji oleh penundaan IPO unit.",
+      "whyItMatters": "Dua sinyal ini membuat pasar kredit memasukkan eksposur pusat data AI ke dalam penilaian risiko. Penundaan IPO menghilangkan sumber ekuitas yang dirancang untuk menopang belanja modal, sehingga kebutuhan dana beralih ke utang dan investor kini menuntut premi risiko atas siklus investasi yang belum terbukti.",
+      "secondOrder": "Bila kreditur menaikkan premi dan IPO tertunda, keseimbangan sponsor-offtaker-EPC-lender yang menjadi tumpuan pusat data berubah. Sponsors bisa meminta 204 offtaker memperpanjang kontrak sewa lebih panjang sebagai syarat, atau menunda jadwal konstruksi, yang kemudian menggeser permintaan listrik ke grid. Operator grid yang sudah menjadwalkan sambungan akan menerima permintaan penjadwalan ulang.",
+      "action": "Dalam review kredit program pusat data yang sedang berjalan, minta tim risiko menilai setiap proposal dengan urutan sponsor, offtaker, EPC, penyedia listrik, operator grid, lender, lalu penjamin, dan cantumkan berapa lama offtaker mengikat diri. Raport ketebrakan pada 15 Januari 2027.",
       "strength": "emerging",
       "sourceUrls": [
         "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
@@ -82,62 +80,27 @@
     {
       "rank": 3,
       "domain": "energy",
-      "themeKey": "pln-transmisi-investasi",
-      "entities": [
-        "PLN",
-        "PLTU Pelabuhan Ratu",
-        "Kementerian ESDM",
-        "RUPTL 2025-2034"
-      ],
-      "headline": "PLN tambah kapasitas 100 MW di Sulsel dan uji kesiapan Nataru",
-      "whatChanged": "PLN menambah kapasitas pembangkit 100 MW untuk memperkuat pasokan listrik di Sulawesi Selatan [23]. PLN juga memastikan kesiapan PLTU Pelabuhan Ratu selama periode Nataru 2026/2027 [48] dan Kementerian ESDM menyiapkan jalur cadangan BBM serta siaga listrik 24 jam di Sumatera Barat [44]. Ini melanjutkan tema pln-transmisi-investasi yang sudah muncul enam kali sejak 20 Desember 2026.",
-      "whyItMatters": "Setelah pengumuman 18 kontrak infrastruktur listrik, ukuran kinerja sekarang adalah keandalan saat beban puncak. Penambahan kapasitas di Sulsel dan kesiapan PLTU Pelabuhan Ratu memindahkan tema pln-transmisi-investasi dari fase tanda tangan ke fase eksekusi dan pengujian beban.",
-      "secondOrder": "Jika kesiapan Nataru dan tambahan 100 MW berjalan mulus, kredibilitas RUPTL 2025-2034 naik dan pembiayaan berikutnya, termasuk IPP baru, akan lebih cepat. Jika muncul gangguan pasokan pada beban puncak Nataru, pertanyaan akan bergeser ke waktu tunggu penyambungan dan kesiapan operator sistem, yang berimplikasi ke biaya capital untuk proyek pembangkit swasta.",
-      "action": "Tim energi mencari angka EAF dan waktu tunggu penyambungan PLTU Pelabuhan Ratu serta unit di Sulsel pada Januari 2027, lalu membandingkan dengan kontrak RUPTL yang sudah ditandatangani. Trigger: laporan gangguan pasokan pertama yang dipublikasikan per 1 Januari 2027.",
-      "strength": "material",
-      "sourceUrls": [
-        "https://news.google.com/rss/articles/CBMivAFBVV95cUxPODBMY3VhY00wOGNiMnE2WUhiVXNlVk5FWHlzM2s1dXBfTFlwX2JrOVdTZWEtWDlMeDNwcVgzbDRrbDRQVTNDa1JmclVBN0VWVnZSUW5hR1FBV0x2eWF3NFlyTVVhQkQ4Y2lUX1gxTURCRWoxUFpEZlNueEk3X2VXNGs4NEtEZDE3WHp3MGNORWU4Z2Fka2tOYnNsVEN2dkhTcEZZb01KVmVlY25uWWk2bDZOLWhBRUd2RmV0NQ?oc=5",
-        "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVFliWUtoS1hOZGlEcFhzVjJGZk1fbEY5YmlhYTl1T2FjQ3c4WkNXZjJiYVBPcWUtUVhLc1hiRDMzLXlFYlNHYnFZRk14WWt5V3g0d0ZEV3pBZEt1emItanpESmlMcHpqUm15LWx5RVpvaVpiYk45cC12YUVwUUdFcTJOYnROQTUzWHg3VnZnOF95N1pRdG5rVjkyYVpwcDgw0gGaAUFVX3lxTE9wQk5SbGtsVzA4VnlWb09RYkJWSlhEVURPaVFwTHdKNmxDbUN2cHltR2VwSmpoSU5kamRNTTZoLUpnTFFvNlRtMkIwMkVDWWhwYkViZ1lmY0tWWUZ1NXUxSTlMSWMzcEV5d0tSd2RjM05GWG96WE0tdi05ZGhHVzl2WVZGMTRWRTZuZ0pLWDhKT0NWTk55TWdneVE?oc=5",
-        "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQSVpTeUZHaV9vMDFFT0trSlZXU25vNW0zTDdRamx5R0lNdl85MzNWazUxeVNDOXNnVTlNbWdpR1JBSzR0YWJKYUZNWEFXeWcxa1hRTDE2bjFFUGJjdVRPbnlPNUJuaHIxM1RSVWRLdlZpZS15clc1VlZzZkNnbFBZcHR1Qk5KNnA5T09maVU5ZmtiQ25VaG9NdFRWNm90TTJwMFhIdzBkenBYT2pKZExzQ2xtSmZTcnBocjJaU2pFS29wajhZVk1VdUJKMjZMUmZ1aEtMTEVGbGtMb25WMHZ4eDVGRWEzc1lFRHZ0cEIxMVA?oc=5"
-      ],
-      "secondOrderUrls": [],
-      "corroboration": {
-        "publishers": 3,
-        "hasPrimary": true
-      },
-      "trend": {
-        "themeKey": "pln-transmisi-investasi",
-        "status": "structural",
-        "occurrences": 7,
-        "firstSeen": "2026-12-20",
-        "spanDays": 8
-      }
-    },
-    {
-      "rank": 4,
-      "domain": "energy",
       "themeKey": "pln-grid-investment",
       "entities": [
-        "IESR",
-        "IEEFA",
-        "PLN",
-        "Kementerian ESDM",
-        "PLTS 100 GW"
+        "PT PLN (Persero)",
+        "detikFinance",
+        "Kontan",
+        "RUPTL"
       ],
-      "headline": "IESR: krisis energi 2026 dan pilihan pembiayaan tenaga surya",
-      "whatChanged": "IESR menilai 2026 sebagai tahun ketika sistem energi Indonesia mulai retak, dengan krisis energi global dipicu agresi Amerika Serikat, Israel, dan Iran pada Februari 2026 yang memicu penutupan Selat Hormuz [3]. Bersamaan, Eco-Business melaporkan temuan IEEFA bahwa tenaga surya dan penyimpanan baterai menghadirkan biaya yang lebih rendah daripada rencana kapasitas gas baru di Indonesia [58]. Ini melanjutkan tema pln-grid-investment yang sudah muncul tujuh kali sejak 20 Desember 2026.",
-      "whyItMatters": "Krisis energi dan penutupan Selat Hormuz membuat ketahanan pasokan lebih penting daripada harga jangka pendek, sementara temuan IEEFA menjadikan tenaga surya plus baterai pilihan yang lebih murah secara biaya. Tema pln-grid-investment kini bergeser dari target kapasitas ke pilihan teknologi dan pembiayaan.",
-      "secondOrder": "Jika pembangkit gas baru dikunci lewat PPA jangka panjang sebelum grid menerima tenaga surya plus baterai, biaya listrik jangka panjang lebih tinggi dan ruang fiskal PLN untuk transmisi menyempit. Argumen untuk menyambungkan PLTS 100 GW akan bergantung pada waktu pengoperasian, bukan kapasitas terpasang.",
-      "action": "Analis energi meminta atau menyusun ulang model LCOE IEEFA dalam format yang bisa dibandingkan dengan PPA gas yang sedang dinegosiasikan, lalu mengajukan pertanyaan tertulis ke PLN dan Kementerian ESDM tentang waktu dan biaya lima proyek gas pertama. Trigger: penerbitan PPA gas pertama pada Q1 2027.",
-      "strength": "emerging",
+      "headline": "PLN proyeksi beban puncak listrik 41,7 GW pada 1 Januari 2027",
+      "whatChanged": "PT PLN (Persero) memproyeksikan beban puncak listrik nasional mencapai 41,7 Gigawatt pada perayaan Tahun Baru 2027, menurut detikFinance dan Kontan pada 27 Desember 2026. PLN menyiapkan daya mampu pasok 54.000 MW dengan cadangan 13.000 MW.",
+      "whyItMatters": "Cadangan 13.000 MW di atas beban puncak menunjukkan margin pasokan yang tipis bila dibandingkan kebutuhan pikun libur. Angka ini menjadi ujian nyata kesiapan pasokan domestik setelah rangkaian kontrak infrastruktur listrik yang ditandatangani selama bulan ini, dan menunjukkan margin yang tersedia untuk menyerap lonjakan permintaan.",
+      "secondOrder": "Bila permintaan tahun baru melebihi proyeksi 41,7 GW, operator sistem kemungkinan menunda pemeliharaan terjadwal pada Januari dan Februari, yang kemudian memindahkan risiko gangguan ke musim kemarau 2027. Sekaligus, defisit cadangan yang berulang akan memperkuat argumen percepatan transmisi antarpulau dalam pembahasan RUPTL.",
+      "action": "Minta tim regulasi mengonfirmasi ke PLN pada 2 Januari 2027 apakah cadangan 13.000 MW merupakan angka bersih setelah dikurangi pemeliharaan terjadwal. Bila tidak, catat potensi penundaan pemeliharaan sebagai risiko yang dapat dilaporkan ke Dewan Komisioner.",
+      "strength": "material",
       "sourceUrls": [
-        "https://iesr.or.id/2026-tahun-ketika-sistem-energi-kita-mulai-retak/",
-        "https://www.eco-business.com/news/report-finds-solar-and-battery-storage-cheaper-than-indonesias-planned-new-gas-capacity/"
+        "https://finance.detik.com/energi/d-8815687/beban-puncak-listrik-tahun-baru-diprediksi-41-7-gw",
+        "https://industri.kontan.co.id/news/pln-proyeksi-beban-puncak-listrik-capai-41000-mw-pada-malam-tahun-baru-2027"
       ],
       "secondOrderUrls": [],
       "corroboration": {
         "publishers": 2,
-        "hasPrimary": true
+        "hasPrimary": false
       },
       "trend": {
         "themeKey": "pln-grid-investment",
@@ -148,29 +111,62 @@
       }
     },
     {
+      "rank": 4,
+      "domain": "energy",
+      "themeKey": "indonesia-geothermal-concession-reform",
+      "entities": [
+        "PT Pertamina Geothermal Energy",
+        "PGE",
+        "Kompas",
+        "Republika",
+        "Kamojang"
+      ],
+      "headline": "PGE bidik 1,8 GW panas bumi pada 2033 dan keluar dari bisnis listrik saja",
+      "whatChanged": "PT Pertamina Geothermal Energy (PGE) menargetkan kapasitas panas bumi 1,8 GW pada 2033 dan keluar dari bisnis listrik saja, menurut Kompas dan Republika pada 25 Desember 2026. Perusahaan berangkat dari basis operasi di Kamojang.",
+      "whyItMatters": "Target 1,8 GW dalam tujuh tahun menuntut kecepatan pengeboran dan pembiayaan yang jauh melampaui siklus pembangkit panas bumi biasa. Diversifikasi ke luar penjualan listrik mengubah PGE dari operator pembangkit menjadi perusahaan sumber daya, dengan pendapatan bergantung pada harga panas bumi dan jasa teknis.",
+      "secondOrder": "Bila PGE beralih ke layanan di luar listrik, insentif untuk mengekspor listrik panas bumi ke PLN berkurang, sehingga tambahan kapasitas bisa masuk ke pasar non-PLN. Ini mengubah struktur kurva pasokan yang selama ini disandarkan pada kontrak PPA PLN dan bisa memperlemah dasar pembebanan tarif.",
+      "action": "Minta tim riset menyiapkan catatan posisi pada 12 Januari 2027 yang membandingkan target 1,8 GW dengan penambahan kapasitas tujuh tahun terakhir, lalu ajukan pertanyaan tertulis ke PGE tentang porsi pendapatan non-listrik dalam rencana 2033.",
+      "strength": "emerging",
+      "sourceUrls": [
+        "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZWJOek5MY2dYRVUyTmEtSGlrWmxQUHI4MTFXVFRWRDBYNmtlT2lQbUhZMm9mVzBZeWlaSFM1NE5Wd0FqamZBZmdEYlVEWjdPNk1CdGYwdzVueVhCbmtfcGtndW9TblBaSGN1TF9aeVQ3b2Frd2dzZDdneklabl9HbHZ5WmViUGsyZTVMb3M1Ri1fSWZ2YmNVRC1DRmp5TTY2Q1RMWUpaZ0dObzhsZHBXV3hpQlZ1dFNTMUZSTg?oc=5",
+        "https://news.google.com/rss/articles/CBMivwFBVV95cUxPd1g2bkNpUF8yT2ZYUUFLZ3g1N2ZnS0NBeXhzMHJHTDlrQWFmZTZteFpqWG5qOWI2WGdqa0VWYXpRYTkycnN0dml1U19aMUIyUjhYUEUtNFdrcUlJd2F3Rmh6NkZuSkwzaldUa0VhVUQ5Vzc1ZlhXOFVZU1dkUlNweDNMcjdrd09ENVhVbDhOVFlDNHdNcmVhT3FnVUM2RG1UMG5LUWktN2IxdVFjUW96b2IwSHdDblJMV2hKUWh6VQ?oc=5"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 2,
+        "hasPrimary": false
+      },
+      "trend": {
+        "themeKey": "indonesia-geothermal-concession-reform",
+        "status": "structural",
+        "occurrences": 7,
+        "firstSeen": "2026-12-20",
+        "spanDays": 8
+      }
+    },
+    {
       "rank": 5,
       "domain": "ai",
       "themeKey": "ai-model-safety-frontier",
       "entities": [
+        "Sam Altman",
+        "TechCrunch",
         "OpenAI",
-        "Google DeepMind",
-        "Anthropic",
-        "Claude"
+        "Anthropic"
       ],
-      "headline": "OpenAI memakai safety case untuk menjeda atau memulai pelatihan model",
-      "whatChanged": "OpenAI menjelaskan pendekatan safety case untuk memutuskan kapan memulai atau menjeda suatu training run, dengan penilaian alignment, containment, dan monitoring [95]. Google DeepMind membawa pengawasan keamanan real-time untuk agen AI [7], dan Anthropic membagikan pendekatan saat ini dalam menyelaraskan Claude [45]. Ini melanjutkan tema ai-model-safety-frontier yang sudah muncul delapan kali sejak 20 Desember 2026.",
-      "whyItMatters": "Syarat peluncuran model frontier bergerak dari evaluasi benchmark ke kontrak internal dan dokumen yang menjalankan logika safety case dan containment. Tema ai-model-safety-frontier menjadi kondisi permanen bagi perusahaan yang menilai risiko penggunaan AI, bukan peristiwa sekali waktu.",
-      "secondOrder": "Perusahaan yang mengadopsi model frontier akan diminta pemasok menyediakan safety case dan konfigurasi containment, yang menaikkan biaya kesesuaian dan menciptakan hambatan bagi vendor kecil. Pengadaan AI korporasi akan mulai memuat klausul audit dan jeda pelatihan sebagai syarat kontrak.",
-      "action": "Tim risiko vendor menyusun daftar pertanyaan minimum ke penyedia model: safety case, mekanisme jeda pelatihan, dan log containment. Trigger: setiap peluncuran model frontier baru atau setiap perubahan kebijakan keamanan yang dipublikasikan pada Q1 2027.",
+      "headline": "Altman usulkan lembaga federal baru untuk keselamatan AI, OpenAI perbarui safety cases",
+      "whatChanged": "Sam Altman mengusulkan pembentukan lembaga federal baru untuk pengawasan keselamatan AI, menurut TechCrunch pada 23 Desember 2026. Pada 22 Desember, OpenAI menjelaskan pendekatan safety cases untuk memutuskan apakah sebuah sesi pelatihan dimulai atau dijeda, termasuk penilaian alignment, containment, dan monitoring.",
+      "whyItMatters": "Usulan lembaga pengawas datang bersamaan dengan laboratorium yang mempublikasikan kerangka keputusan peluncuran dan pelatihan. Ini menandakan transisi dari pengungkapan sukarela menuju mekanisme kepatuhan yang bisa diaudit pihak luar, dengan implikasi pada jadwal peluncuran model.",
+      "secondOrder": "Bila lembaga federal terbentuk, laboratorium akan memindahkan sebagian penentuan keselamatan ke proses praregulasi, sehingga waktu peluncuran model ditentukan oleh siklus perizinan, bukan oleh kesiapan teknis. Keputusan peluncuran yang sekarang diumumkan dalam blog akan berubah menjadi dokumen yang bisa diminta dan diperiksa.",
+      "action": "Minta tim kebijakan AI menyiapkan ringkasan perbandingan safety cases OpenAI dan kerangka Anthropic dalam dokumen dua halaman untuk 10 Januari 2027, dengan kolom: kriteria peluncuran, siapa yang memutuskan, dan apakah pihak luar bisa memeriksa.",
       "strength": "emerging",
       "sourceUrls": [
-        "https://openai.com/index/openai-safety-cases-update",
-        "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-        "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DUUp6UUxRWFQwX0x3SGhuZ2VKZTFQUHRQZUhIeUIwcUR5aDI1V1drM2VGSWtmeHZkdFlDc2EtU2tGcHBJekkyTkRXdlhRMF9RY1N1dWJ1X0NaNGtPYmhj?oc=5"
+        "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQOFNZRUJiU2lSRDZmUVdKQW1nSG9TWEY5dE5hN05sTlN5STk2OGJickJjRU5WRGZrYWp1YWx6a3pjY01NLU51cnFENTFzRlB4VEl4endVTjdtZEs2Uk54LUZPRjZWbFBhN21rTFdRalg3N2Q1XzYzOUlaUWcybTY5TGpkWnNtVkVfVUF4UGJEbzBKMHVDZjNHckFBNGVYZ0tJcUFYbFU5SlFZd2ZhUVNack5RU05NRTIxOHhWTm9Jekc2U3FRY2tTSDN6UkluWEl4OFIxZVVB?oc=5",
+        "https://openai.com/index/openai-safety-cases-update"
       ],
       "secondOrderUrls": [],
       "corroboration": {
-        "publishers": 3,
+        "publishers": 2,
         "hasPrimary": true
       },
       "trend": {
@@ -184,51 +180,35 @@
   ],
   "watchNext": [
     {
-      "item": "Reaksi bank dan Kemenkeu atas perlakuan akuntansi jaminan Danantara ke ADHI",
+      "item": "Daftar kewajiban kontinjensi ADHI dan penerima jaminan Danantara dalam LHP 2026 Kemenkeu",
+      "dueDate": "2027-01-31"
+    },
+    {
+      "item": "Konfirmasi PLN apakah cadangan 13.000 MW bersih setelah pemeliharaan terjadwal",
+      "dueDate": "2027-01-02"
+    },
+    {
+      "item": "Perkembangan biaya asuransi utang AI dan jadwal ulang IPO unit Masayoshi Son",
       "dueDate": "2027-01-15"
     },
     {
-      "item": "Pengumuman IPO unit data center AI sebagai sinyal kembali normalnya biaya asuransi utang AI",
-      "dueDate": "2027-03-31"
+      "item": "Tanggapan pemerintah AS atas usulan Altman untuk lembaga pengawas keselamatan AI",
+      "dueDate": "2027-02-15"
     },
     {
-      "item": "Laporan gangguan pasokan listrik pada beban puncak Nataru dan angka kesiapan PLTU Pelabuhan Ratu",
-      "dueDate": "2027-01-05"
-    },
-    {
-      "item": "Penerbitan PPA gas pertama dan keputusan waktu pengoperasian PLTS 100 GW",
-      "dueDate": "2027-03-31"
-    },
-    {
-      "item": "Penerbitan safety case publik model frontier pertama dan reaksi regulator",
+      "item": "Rencana bisnis PGE di luar listrik dan target penambahan 1,8 GW pada 2033",
       "dueDate": "2027-03-31"
     }
   ],
   "sources": [
     {
-      "title": "2026, Tahun ketika Sistem Energi Kita Mulai Retak",
-      "publisher": "IESR",
-      "url": "https://iesr.or.id/2026-tahun-ketika-sistem-energi-kita-mulai-retak/",
-      "tier": 1,
-      "primary": true,
-      "publishedAt": "2026-12-23T05:21:57.000Z"
-    },
-    {
-      "title": "Bringing real-time security oversight to AI agents",
-      "publisher": "Google DeepMind",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "tier": 1,
-      "primary": true,
-      "publishedAt": "2026-12-22T14:02:46.000Z"
-    },
-    {
-      "title": "Perkuat Pasokan Listrik Sulsel, PLN Tambah Kapasitas Pembangkit 100 MW",
-      "publisher": "Kompas.com",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPODBMY3VhY00wOGNiMnE2WUhiVXNlVk5FWHlzM2s1dXBfTFlwX2JrOVdTZWEtWDlMeDNwcVgzbDRrbDRQVTNDa1JmclVBN0VWVnZSUW5hR1FBV0x2eWF3NFlyTVVhQkQ4Y2lUX1gxTURCRWoxUFpEZlNueEk3X2VXNGs4NEtEZDE3WHp3MGNORWU4Z2Fka2tOYnNsVEN2dkhTcEZZb01KVmVlY25uWWk2bDZOLWhBRUd2RmV0NQ?oc=5",
-      "tier": 1,
+      "title": "Sam Altman proposes a new federal agency, says AI safety 'requires the attention of the federal government'",
+      "publisher": "TechCrunch",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQOFNZRUJiU2lSRDZmUVdKQW1nSG9TWEY5dE5hN05sTlN5STk2OGJickJjRU5WRGZrYWp1YWx6a3pjY01NLU51cnFENTFzRlB4VEl4endVTjdtZEs2Uk54LUZPRjZWbFBhN21rTFdRalg3N2Q1XzYzOUlaUWcybTY5TGpkWnNtVkVfVUF4UGJEbzBKMHVDZjNHckFBNGVYZ0tJcUFYbFU5SlFZd2ZhUVNack5RU05NRTIxOHhWTm9Jekc2U3FRY2tTSDN6UkluWEl4OFIxZVVB?oc=5",
+      "tier": 2,
       "via": "Google News",
       "primary": false,
-      "publishedAt": "2026-12-27T08:02:00.000Z"
+      "publishedAt": "2026-12-23T22:19:38.000Z"
     },
     {
       "title": "AI debt insurance cost surges to record level",
@@ -239,40 +219,38 @@
       "publishedAt": "2026-12-27T19:28:49.000Z"
     },
     {
-      "title": "Jaga Pasokan Energi Nataru di Sumatera Barat, Pemerintah Siapkan Jalur Cadangan BBM dan Siaga Listrik 24 Jam",
-      "publisher": "Kementerian ESDM",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQSVpTeUZHaV9vMDFFT0trSlZXU25vNW0zTDdRamx5R0lNdl85MzNWazUxeVNDOXNnVTlNbWdpR1JBSzR0YWJKYUZNWEFXeWcxa1hRTDE2bjFFUGJjdVRPbnlPNUJuaHIxM1RSVWRLdlZpZS15clc1VlZzZkNnbFBZcHR1Qk5KNnA5T09maVU5ZmtiQ25VaG9NdFRWNm90TTJwMFhIdzBkenBYT2pKZExzQ2xtSmZTcnBocjJaU2pFS29wajhZVk1VdUJKMjZMUmZ1aEtMTEVGbGtMb25WMHZ4eDVGRWEzc1lFRHZ0cEIxMVA?oc=5",
-      "tier": 1,
-      "via": "Google News",
-      "primary": true,
-      "publishedAt": "2026-12-23T13:40:06.000Z"
-    },
-    {
-      "title": "Sharing our current approach to aligning Claude",
-      "publisher": "Anthropic",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DUUp6UUxRWFQwX0x3SGhuZ2VKZTFQUHRQZUhIeUIwcUR5aDI1V1drM2VGSWtmeHZkdFlDc2EtU2tGcHBJekkyTkRXdlhRMF9RY1N1dWJ1X0NaNGtPYmhj?oc=5",
-      "tier": 1,
-      "via": "Google News",
-      "primary": true,
-      "publishedAt": "2026-12-21T17:54:12.000Z"
-    },
-    {
-      "title": "APBN dan Danantara, Mendudukkan Konsep Dua Lengan Negara",
-      "publisher": "Kompas.id",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbFFWYW43Q2hsbE9LSVMwTkZfeksydnItV0swOExjNnBjZGxWVXdPeEhaSnFSYVJFQkhQRlR0bVFIWlNLX2dkSWI4YWZHTWhRRnhYX0VkcElnd2kyYXBXV25IYjBTS2toM1Brek5oM0VmMEtlWnlOSjRNdDNnc295QS1fMWVDVVI3ZUZLVG5R?oc=5",
+      "title": "ADHI Dapat Jaminan Utang Bank dari Danantara Rp 1 T, Ini Tujuannya",
+      "publisher": "CNBC Indonesia",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdDA3UjJsMXlIWWlNVlJOdng3dEs0SklzQkxTMTF5ekZjU0xYUk8yc2ZEdEVmbTlZNXBDTS1wd3FTdEU2SG1NZkFvTW1EQklEUVloOVI2RnhHUjhLdGU2a1JsODlwbHFyeG83UW9TZDV5SzJXNGZOaG1EbkEwR0hPZ1ZaajBZZXVpN20tQ0lyeXlwLXhCRGVjbHBFRHAtZ3ZDY3MwSUtITEp3SjdvLVcxOEtYWFRVU1JUSDZkY3ZrQmdzS0lfZWfSAcsBQVVfeXFMT29NUDc3cjVTa2VUQ0E1OXFzQ3pleTF2bFBnVnNWN3M1VHNhNnJpLTNHSEoxOFFmTERINEoxS3VOLWtENHROaDhCdWU4YWtjNUYwSXBxLW5kMzYwMHdLSFA4UGxQaVkxQmxPMU54ZzB3ZmpyMDRkNFhKb211VDlwWkNfLUEyb1VwREFGeEJreEZrdDFIX2t1ODFweXB2TE8yZF85a1lFR2ZiNG8zdGxSckRuaTRnT0lBOVdzYU1jN0RYZ2tqOTdpWGw4WEE?oc=5",
       "tier": 1,
       "via": "Google News",
       "primary": false,
-      "publishedAt": "2026-12-27T01:01:10.000Z"
+      "publishedAt": "2026-12-27T23:20:22.000Z"
     },
     {
-      "title": "PLN Pastikan Kesiapan PLTU Pelabuhan Ratu Selama Nataru 2026/2027",
-      "publisher": "kontan.co.id",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVFliWUtoS1hOZGlEcFhzVjJGZk1fbEY5YmlhYTl1T2FjQ3c4WkNXZjJiYVBPcWUtUVhLc1hiRDMzLXlFYlNHYnFZRk14WWt5V3g0d0ZEV3pBZEt1emItanpESmlMcHpqUm15LWx5RVpvaVpiYk45cC12YUVwUUdFcTJOYnROQTUzWHg3VnZnOF95N1pRdG5rVjkyYVpwcDgw0gGaAUFVX3lxTE9wQk5SbGtsVzA4VnlWb09RYkJWSlhEVURPaVFwTHdKNmxDbUN2cHltR2VwSmpoSU5kamRNTTZoLUpnTFFvNlRtMkIwMkVDWWhwYkViZ1lmY0tWWUZ1NXUxSTlMSWMzcEV5d0tSd2RjM05GWG96WE0tdi05ZGhHVzl2WVZGMTRWRTZuZ0pLWDhKT0NWTk55TWdneVE?oc=5",
-      "tier": 1,
+      "title": "Beban Puncak Listrik Tahun Baru Diprediksi 41,7 GW",
+      "publisher": "detikFinance",
+      "url": "https://finance.detik.com/energi/d-8815687/beban-puncak-listrik-tahun-baru-diprediksi-41-7-gw",
+      "tier": 2,
+      "primary": false,
+      "publishedAt": "2026-12-27T13:00:39.000Z"
+    },
+    {
+      "title": "PLN Proyeksi Beban Puncak Listrik Capai 41.000 MW pada Malam Tahun Baru 2027",
+      "publisher": "Kontan",
+      "url": "https://industri.kontan.co.id/news/pln-proyeksi-beban-puncak-listrik-capai-41000-mw-pada-malam-tahun-baru-2027",
+      "tier": 2,
+      "primary": false,
+      "publishedAt": "2026-12-27T04:49:36.000Z"
+    },
+    {
+      "title": "Berawal dari Kamojang, PGE Bidik Kapasitas Panas Bumi 1,8 GW pada 2033",
+      "publisher": "Kompas.com",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZWJOek5MY2dYRVUyTmEtSGlrWmxQUHI4MTFXVFRWRDBYNmtlT2lQbUhZMm9mVzBZeWlaSFM1NE5Wd0FqamZBZmdEYlVEWjdPNk1CdGYwdzVueVhCbmtfcGtndW9TblBaSGN1TF9aeVQ3b2Frd2dzZDdneklabl9HbHZ5WmViUGsyZTVMb3M1Ri1fSWZ2YmNVRC1DRmp5TTY2Q1RMWUpaZ0dObzhsZHBXV3hpQlZ1dFNTMUZSTg?oc=5",
+      "tier": 2,
       "via": "Google News",
       "primary": false,
-      "publishedAt": "2026-12-27T06:55:06.000Z"
+      "publishedAt": "2026-12-25T09:16:00.000Z"
     },
     {
       "title": "Masayoshi Son’s $500 Billion Data Center Bet Tested by Unit IPO Pause",
@@ -284,12 +262,21 @@
       "publishedAt": "2026-12-25T02:03:00.000Z"
     },
     {
-      "title": "Report finds solar and battery storage cheaper than Indonesia's planned new gas capacity",
-      "publisher": "Eco-Business",
-      "url": "https://www.eco-business.com/news/report-finds-solar-and-battery-storage-cheaper-than-indonesias-planned-new-gas-capacity/",
+      "title": "Satu Abad Panas Bumi, PGE Bidik Kapasitas 1,8 GW dan Bisnis di Luar Listrik",
+      "publisher": "republika.co.id",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPd1g2bkNpUF8yT2ZYUUFLZ3g1N2ZnS0NBeXhzMHJHTDlrQWFmZTZteFpqWG5qOWI2WGdqa0VWYXpRYTkycnN0dml1U19aMUIyUjhYUEUtNFdrcUlJd2F3Rmh6NkZuSkwzaldUa0VhVUQ5Vzc1ZlhXOFVZU1dkUlNweDNMcjdrd09ENVhVbDhOVFlDNHdNcmVhT3FnVUM2RG1UMG5LUWktN2IxdVFjUW96b2IwSHdDblJMV2hKUWh6VQ?oc=5",
       "tier": 2,
+      "via": "Google News",
       "primary": false,
-      "publishedAt": "2026-12-21T08:30:00.000Z"
+      "publishedAt": "2026-12-25T08:27:35.000Z"
+    },
+    {
+      "title": "An update on OpenAI’s approach to safety cases",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "tier": 1,
+      "primary": true,
+      "publishedAt": "2026-12-22T12:00:00.000Z"
     },
     {
       "title": "Danantara Beri Jaminan Utang Bank ADHI Rp 1 T",
@@ -299,14 +286,6 @@
       "via": "Google News",
       "primary": false,
       "publishedAt": "2026-12-26T13:15:30.000Z"
-    },
-    {
-      "title": "An update on OpenAI’s approach to safety cases",
-      "publisher": "OpenAI",
-      "url": "https://openai.com/index/openai-safety-cases-update",
-      "tier": 1,
-      "primary": true,
-      "publishedAt": "2026-12-22T12:00:00.000Z"
     }
   ],
   "trends": [
@@ -362,9 +341,9 @@
       "2": 14,
       "3": 9
     },
-    "candidateCount": 423,
+    "candidateCount": 428,
     "poolSize": 110,
-    "generatedAt": "2026-12-27T23:14:48.353Z",
+    "generatedAt": "2026-12-27T23:44:14.252Z",
     "engineVersion": "2.1.0",
     "model": "deepseek-deepseek-chat"
   }
