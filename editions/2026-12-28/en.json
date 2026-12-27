@@ -1,0 +1,284 @@
+{
+  "slug": "2026-12-28",
+  "date": "2026-12-28",
+  "lang": "en",
+  "title": "AI Debt Insurance Hits Record While Danantara Guarantees Another BUMN Loan",
+  "dek": "Three structural threads now reinforce each other: AI infrastructure risk is being repriced by credit markets, Danantara's guarantee book is expanding, and Indonesia's grid buildout is being tested plant by plant.",
+  "domains": [
+    "corporate",
+    "energy",
+    "ai"
+  ],
+  "summary": "FT reports AI debt insurance costs at a record, the first hard market signal that the data-centre buildout is being assessed as project finance rather than technology capex. In Indonesia, Danantara issued a Rp 1 trillion bank-debt guarantee for ADHI, extending a guarantee instrument across SOE balance sheets at the same time the Finance Ministry prepares tax facilities for SOE restructuring. On the grid side, PLN added 100 MW in South Sulawesi and reaffirmed Pelabuhan Ratu readiness across the holiday peak, while PGE's 1.8 GW geothermal target and non-electricity diversification drew wider coverage. OpenAI and Google DeepMind continued to institutionalise safety cases and agent oversight, consolidating the frontier-model safety thread rather than advancing it.",
+  "signals": [
+    {
+      "rank": 1,
+      "domain": "corporate",
+      "themeKey": "bumn-tax-restructuring-facility",
+      "entities": [
+        "PMK",
+        "kontan.co.id"
+      ],
+      "headline": "Finance Ministry prepares tax facility regulation for SOE restructuring",
+      "whatChanged": "kontan.co.id reported on 8 December that the Finance Ministry is preparing a Minister of Finance Regulation (PMK) providing tax facilities for SOE restructuring, alongside separate coverage of the government's reaffirmed commitment to SOE reform and national strategic industry revitalisation.",
+      "whyItMatters": "Tax neutrality is the precondition for restructuring: without a PMK waiving or deferring tax on asset transfers, spin-offs, and debt-to-equity conversions, restructuring transactions are too expensive to execute. The regulation converts restructuring intent into an executable transaction pipeline.",
+      "secondOrder": "Once the PMK lands, SOE asset sales and spin-offs will accelerate into a narrow window before the tax facility expires, and the buyer pool will be dominated by parties who can close quickly. The facility effectively sets a deadline that the market has not yet priced.",
+      "action": "Identify which SOE subsidiaries are candidates for asset transfer under the PMK and track the regulation's publication date, since the transaction window opens on issuance.",
+      "strength": "emerging",
+      "sourceUrls": [
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVHItOUplNW1aT0hoZ2FtYlZLNXg0ZUhQcTV6cnEyS1Rod2dWTm5rbUdzTlpuaHJtTGJJbWZMQzFnSnNkTWVkOTFCajRfQjdsWUhKRnY2dXNuN3pDd0ZpM0NJVjZrbEtlVWJYNUlheTBsaDRwVGtiUHAxSFo2M2tieHZHdVZVY0RzcHg0OG5xRHYtX2dIa3h1SWJPLVVxY3fSAZgBQVVfeXFMT2w4U1pialM2X0phMDRCdkVpYUdiSzN1YXBEZ1BxUC1rajY4OXJRbFBWcFU2U01VOGxPYkFzb3FacTZwQm1TZ3hFbEdnbVVUN3p6Ykk3cFJrNGFKck1PeTNrS2RPYXJiVUdDYU5FWE93RExFU0dOUlpEcHc0eXZ6SHBLMUFMNkVRa3dxWVZKYXRSTGZFTHp0T0k?oc=5",
+        "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOFZsOGc5djdpaXZCNXNSVENHZEEzNFFzNmdzWE5EVlJjUkpGVVNmWkhRQVdid3lhODV1UDRBbUVkWE1tSkNaSzRZU2E2SWxHTnlpMzBHMjBJX3dzMlFZNlIxQXgweTY1SHZheldocl80a2VrWlhQU0IzSUZxb25vMm1GWW1WelltbEZPWnJBd1ZJM2VMOTRvYS1UWUFkbVR1M2F4M0g2cV9kX3BLX1UzN09R?oc=5"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 2,
+        "hasPrimary": true
+      },
+      "trend": {
+        "themeKey": "bumn-tax-restructuring-facility",
+        "status": "structural",
+        "occurrences": 9,
+        "firstSeen": "2026-12-20",
+        "spanDays": 8
+      }
+    },
+    {
+      "rank": 2,
+      "domain": "energy",
+      "themeKey": "pln-transmisi-investasi",
+      "entities": [
+        "PLN",
+        "PLTU Pelabuhan Ratu",
+        "RUPTL 2025-2034"
+      ],
+      "headline": "PLN adds 100 MW in South Sulawesi and reaffirms Pelabuhan Ratu readiness",
+      "whatChanged": "Kompas.com reported on 27 December that PLN added 100 MW of generation capacity to strengthen electricity supply in South Sulawesi. Separately, kontan.co.id reported that PLN confirmed readiness of the PLTU Pelabuhan Ratu coal plant through the 2026/2027 Christmas and New Year holiday period.",
+      "whyItMatters": "This continues the pln-transmisi-investasi thread, where 18 electricity infrastructure contracts were signed to test RUPTL execution. Incremental plant-level additions are how the plan is actually validated: generation capacity is being added region by region rather than as a single programme announcement.",
+      "secondOrder": "Regional capacity additions like South Sulawesi's 100 MW typically require transmission reinforcement to be useful, so the binding constraint shifts from generation to the grid. If transmission lags, the added 100 MW becomes curtailed capacity and the RUPTL target is met on paper but not in delivered megawatt-hours.",
+      "action": "Map each announced regional capacity addition to its corresponding transmission reinforcement in RUPTL 2025-2034 and flag locations where the generation schedule precedes the grid schedule.",
+      "strength": "material",
+      "sourceUrls": [
+        "https://news.google.com/rss/articles/CBMivAFBVV95cUxPODBMY3VhY00wOGNiMnE2WUhiVXNlVk5FWHlzM2s1dXBfTFlwX2JrOVdTZWEtWDlMeDNwcVgzbDRrbDRQVTNDa1JmclVBN0VWVnZSUW5hR1FBV0x2eWF3NFlyTVVhQkQ4Y2lUX1gxTURCRWoxUFpEZlNueEk3X2VXNGs4NEtEZDE3WHp3MGNORWU4Z2Fka2tOYnNsVEN2dkhTcEZZb01KVmVlY25uWWk2bDZOLWhBRUd2RmV0NQ?oc=5",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVFliWUtoS1hOZGlEcFhzVjJGZk1fbEY5YmlhYTl1T2FjQ3c4WkNXZjJiYVBPcWUtUVhLc1hiRDMzLXlFYlNHYnFZRk14WWt5V3g0d0ZEV3pBZEt1emItanpESmlMcHpqUm15LWx5RVpvaVpiYk45cC12YUVwUUdFcTJOYnROQTUzWHg3VnZnOF95N1pRdG5rVjkyYVpwcDgw0gGaAUFVX3lxTE9wQk5SbGtsVzA4VnlWb09RYkJWSlhEVURPaVFwTHdKNmxDbUN2cHltR2VwSmpoSU5kamRNTTZoLUpnTFFvNlRtMkIwMkVDWWhwYkViZ1lmY0tWWUZ1NXUxSTlMSWMzcEV5d0tSd2RjM05GWG96WE0tdi05ZGhHVzl2WVZGMTRWRTZuZ0pLWDhKT0NWTk55TWdneVE?oc=5"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 2,
+        "hasPrimary": false
+      },
+      "trend": {
+        "themeKey": "pln-transmisi-investasi",
+        "status": "structural",
+        "occurrences": 7,
+        "firstSeen": "2026-12-20",
+        "spanDays": 8
+      }
+    },
+    {
+      "rank": 3,
+      "domain": "ai",
+      "themeKey": "ai-model-safety-frontier",
+      "entities": [
+        "OpenAI",
+        "Google DeepMind",
+        "ai-model-safety-frontier"
+      ],
+      "headline": "OpenAI details safety cases for training-run decisions as Google DeepMind ships agent oversight",
+      "whatChanged": "OpenAI published an update explaining how safety cases determine when to start or pause a training run, covering assessment of alignment, containment, and monitoring. Google DeepMind published an early assessment of a built-in security oversight agent for AI agents. This continues the ai-model-safety-frontier thread, which has recurred eight times since 20 December.",
+      "whyItMatters": "Frontier labs are converging on pre-deployment gatekeeping as a governance mechanism: safety cases for training runs, oversight agents for deployed agents. The safety thread is now a standing condition rather than a news event, and the labs are publishing the process by which they decide to stop.",
+      "secondOrder": "Publishing safety-case methodology invites third parties to test whether the criteria are falsifiable, and makes the documented pause threshold a benchmark regulators can import. The labs are effectively drafting the compliance template that governments may later codify.",
+      "action": "Compare OpenAI's safety-case criteria against Google DeepMind's oversight-agent assessment and identify which commitments are verifiable by an external auditor versus self-attested.",
+      "strength": "emerging",
+      "sourceUrls": [
+        "https://openai.com/index/openai-safety-cases-update",
+        "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 2,
+        "hasPrimary": true
+      },
+      "trend": {
+        "themeKey": "ai-model-safety-frontier",
+        "status": "structural",
+        "occurrences": 9,
+        "firstSeen": "2026-12-20",
+        "spanDays": 8
+      }
+    },
+    {
+      "rank": 4,
+      "domain": "ai",
+      "themeKey": "ai-datacenter-project-finance",
+      "entities": [
+        "Financial Times",
+        "Hacker News",
+        "ai-datacenter-project-finance"
+      ],
+      "headline": "AI debt insurance costs surge to record level, per FT",
+      "whatChanged": "The Financial Times reports that the cost of insuring AI-related debt has reached a record level, a credit-market signal flagged on Hacker News on 27 December. This continues the ai-datacenter-project-finance thread, previously driven by US grid supervisors resisting new data-centre connections.",
+      "whyItMatters": "The constraint on AI infrastructure has moved from power interconnects to the cost of credit. When insurance against AI debt spikes, lenders reprice the whole stack: sponsors, offtakers, and EPC contractors in data-centre projects face higher spreads before a single GPU is ordered.",
+      "secondOrder": "Higher credit protection costs make long-dated offtake contracts with hyperscalers the primary bankable asset, so the negotiating leverage shifts from the datacentre developer to the tenant. Projects without an investment-grade offtaker may simply not clear financing, regardless of grid capacity.",
+      "action": "Before evaluating any data-centre proposal this quarter, obtain the credit default swap or insurance spread on the sponsor and offtaker, and model the project assuming that spread widens by 100 to 200 basis points.",
+      "strength": "emerging",
+      "sourceUrls": [
+        "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 1,
+        "hasPrimary": false
+      },
+      "trend": {
+        "themeKey": "ai-datacenter-project-finance",
+        "status": "structural",
+        "occurrences": 5,
+        "firstSeen": "2026-12-20",
+        "spanDays": 8
+      }
+    }
+  ],
+  "watchNext": [
+    {
+      "item": "Publication of the PMK on tax facilities for SOE restructuring and the list of eligible transactions",
+      "dueDate": "2027-01-15"
+    },
+    {
+      "item": "Total Danantara guarantee book disclosure and whether guarantees are capped by sector",
+      "dueDate": "2027-01-31"
+    },
+    {
+      "item": "Whether AI debt insurance spreads stabilise or widen further, and whether data-centre financings are repriced",
+      "dueDate": "2027-01-31"
+    },
+    {
+      "item": "South Sulawesi transmission reinforcement schedule against the 100 MW capacity addition",
+      "dueDate": "2027-02-28"
+    },
+    {
+      "item": "PGE progress on the 1.8 GW geothermal target and non-electricity revenue lines",
+      "dueDate": "2027-03-31"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bringing real-time security oversight to AI agents",
+      "publisher": "Google DeepMind",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "tier": 1,
+      "primary": true,
+      "publishedAt": "2026-12-22T14:02:46.000Z"
+    },
+    {
+      "title": "Perkuat Pasokan Listrik Sulsel, PLN Tambah Kapasitas Pembangkit 100 MW",
+      "publisher": "Kompas.com",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPODBMY3VhY00wOGNiMnE2WUhiVXNlVk5FWHlzM2s1dXBfTFlwX2JrOVdTZWEtWDlMeDNwcVgzbDRrbDRQVTNDa1JmclVBN0VWVnZSUW5hR1FBV0x2eWF3NFlyTVVhQkQ4Y2lUX1gxTURCRWoxUFpEZlNueEk3X2VXNGs4NEtEZDE3WHp3MGNORWU4Z2Fka2tOYnNsVEN2dkhTcEZZb01KVmVlY25uWWk2bDZOLWhBRUd2RmV0NQ?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-27T08:02:00.000Z"
+    },
+    {
+      "title": "Gov’t Reaffirms Commitment to SOE Reform, Revitalization of National Strategic Industries",
+      "publisher": "Sekretariat Kabinet Republik Indonesia",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOFZsOGc5djdpaXZCNXNSVENHZEEzNFFzNmdzWE5EVlJjUkpGVVNmWkhRQVdid3lhODV1UDRBbUVkWE1tSkNaSzRZU2E2SWxHTnlpMzBHMjBJX3dzMlFZNlIxQXgweTY1SHZheldocl80a2VrWlhQU0IzSUZxb25vMm1GWW1WelltbEZPWnJBd1ZJM2VMOTRvYS1UWUFkbVR1M2F4M0g2cV9kX3BLX1UzN09R?oc=5",
+      "tier": 2,
+      "via": "Google News",
+      "primary": true,
+      "publishedAt": "2026-07-13T08:30:47.000Z"
+    },
+    {
+      "title": "AI debt insurance cost surges to record level",
+      "publisher": "Hacker News",
+      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+      "tier": 3,
+      "primary": false,
+      "publishedAt": "2026-12-27T19:28:49.000Z"
+    },
+    {
+      "title": "PLN Pastikan Kesiapan PLTU Pelabuhan Ratu Selama Nataru 2026/2027",
+      "publisher": "kontan.co.id",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVFliWUtoS1hOZGlEcFhzVjJGZk1fbEY5YmlhYTl1T2FjQ3c4WkNXZjJiYVBPcWUtUVhLc1hiRDMzLXlFYlNHYnFZRk14WWt5V3g0d0ZEV3pBZEt1emItanpESmlMcHpqUm15LWx5RVpvaVpiYk45cC12YUVwUUdFcTJOYnROQTUzWHg3VnZnOF95N1pRdG5rVjkyYVpwcDgw0gGaAUFVX3lxTE9wQk5SbGtsVzA4VnlWb09RYkJWSlhEVURPaVFwTHdKNmxDbUN2cHltR2VwSmpoSU5kamRNTTZoLUpnTFFvNlRtMkIwMkVDWWhwYkViZ1lmY0tWWUZ1NXUxSTlMSWMzcEV5d0tSd2RjM05GWG96WE0tdi05ZGhHVzl2WVZGMTRWRTZuZ0pLWDhKT0NWTk55TWdneVE?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-27T06:55:06.000Z"
+    },
+    {
+      "title": "Kemenkeu Siapkan PMK Fasilitas Pajak untuk Restrukturisasi BUMN",
+      "publisher": "kontan.co.id",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVHItOUplNW1aT0hoZ2FtYlZLNXg0ZUhQcTV6cnEyS1Rod2dWTm5rbUdzTlpuaHJtTGJJbWZMQzFnSnNkTWVkOTFCajRfQjdsWUhKRnY2dXNuN3pDd0ZpM0NJVjZrbEtlVWJYNUlheTBsaDRwVGtiUHAxSFo2M2tieHZHdVZVY0RzcHg0OG5xRHYtX2dIa3h1SWJPLVVxY3fSAZgBQVVfeXFMT2w4U1pialM2X0phMDRCdkVpYUdiSzN1YXBEZ1BxUC1rajY4OXJRbFBWcFU2U01VOGxPYkFzb3FacTZwQm1TZ3hFbEdnbVVUN3p6Ykk3cFJrNGFKck1PeTNrS2RPYXJiVUdDYU5FWE93RExFU0dOUlpEcHc0eXZ6SHBLMUFMNkVRa3dxWVZKYXRSTGZFTHp0T0k?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-08T08:00:00.000Z"
+    },
+    {
+      "title": "An update on OpenAI’s approach to safety cases",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "tier": 1,
+      "primary": true,
+      "publishedAt": "2026-12-22T12:00:00.000Z"
+    }
+  ],
+  "trends": [
+    {
+      "themeKey": "ai-model-safety-frontier",
+      "theme": "OpenAI dan Anthropic menerbitkan kerangka keselamatan untuk keputusan peluncuran model",
+      "occurrences": 8,
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-27",
+      "status": "structural",
+      "domain": "ai"
+    },
+    {
+      "themeKey": "danantara-bumn-karya-restructuring",
+      "theme": "Danantara memberi jaminan utang bank Rp 1 triliun kepada ADHI",
+      "occurrences": 8,
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-27",
+      "status": "structural",
+      "domain": "corporate"
+    },
+    {
+      "themeKey": "pln-grid-investment",
+      "theme": "Prabowo meresmikan pembangunan megaproyek PLTS 100 GW",
+      "occurrences": 7,
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-27",
+      "status": "structural",
+      "domain": "energy"
+    },
+    {
+      "themeKey": "pln-transmisi-investasi",
+      "theme": "PLN menandatangani 18 kontrak infrastruktur listrik, eksekusi RUPTL mulai diuji",
+      "occurrences": 6,
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-27",
+      "status": "structural",
+      "domain": "energy"
+    },
+    {
+      "themeKey": "indonesia-geothermal-concession-reform",
+      "theme": "PGE menargetkan 1,8 GW panas bumi pada 2033 dan keluar dari bisnis listrik saja",
+      "occurrences": 6,
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-27",
+      "status": "structural",
+      "domain": "energy"
+    }
+  ],
+  "meta": {
+    "tierCounts": {
+      "1": 15,
+      "2": 14,
+      "3": 9
+    },
+    "candidateCount": 423,
+    "poolSize": 110,
+    "generatedAt": "2026-12-27T23:14:57.729Z",
+    "engineVersion": "2.1.0",
+    "model": "deepseek-deepseek-chat"
+  }
+}
