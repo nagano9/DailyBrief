@@ -1,0 +1,367 @@
+{
+  "slug": "2026-12-27",
+  "date": "2026-12-27",
+  "lang": "id",
+  "title": "Danantara menjamin utang ADHI, PLN mengunci 18 kontrak RUPTL, PLTS 100 GW diresmikan",
+  "dek": "Hari ini arus risiko infrastruktur berpindah ke neraca negara: penjaminan Danantara, kontrak listrik yang baru mulai dieksekusi, dan proyek surya berskala nasional.",
+  "domains": [
+    "corporate",
+    "energy",
+    "ai"
+  ],
+  "summary": "Tiga sinyal energi dan korporasi saling mengunci. Danantara memberi jaminan utang bank Rp 1 triliun kepada ADHI, melanjutkan perannya sebagai perantara tunggal ekspor komoditas, sementara PLN menandatangani 18 kontrak infrastruktur listrik yang menguji eksekusi RUPTL. Di sisi pembangkitan, pemerintah meresmikan pembangunan PLTS 100 GW, dan PGE menargetkan 1,8 GW panas bumi pada 2033 sambil keluar dari bisnis listrik saja. Di domain AI, OpenAI dan Anthropic sama-sama menerbitkan dokumen pendekatan keselamatan, menandai transisi dari rilis model ke kerangka tata kelola. Akumulasi tema-tema ini menunjukkan pembiayaan dan penjaminan negara menjadi variabel penentu kecepatan proyek, bukan ketersediaan teknologi.",
+  "signals": [
+    {
+      "rank": 1,
+      "domain": "corporate",
+      "themeKey": "danantara-bumn-karya-restructuring",
+      "entities": [
+        "Danantara",
+        "ADHI",
+        "KONTAN"
+      ],
+      "headline": "Danantara memberi jaminan utang bank Rp 1 triliun kepada ADHI",
+      "whatChanged": "Danantara memberikan jaminan atas utang bank ADHI senilai Rp 1 triliun, dan pada periode yang sama KONTAN mencatat Danantara menjadi perantara tunggal ekspor komoditas dalam kaleidoskop 2026.",
+      "whyItMatters": "Danantara bergerak dari pengelola aset menjadi pemberi penjaminan, sehingga risiko kredit BUMN karya berpindah sebagian ke neraca dana kekayaan negara. Pola ini melengkapi perannya sebagai perantara ekspor tunggal, yang berarti lembaga ini kini memegang dua fungsi ekonomi sekaligus: penjamin dan kanal perdagangan.",
+      "secondOrder": "Bila penjaminan menjadi instrumen rutin, bank akan menilai ADHI dan kontraktor BUMN lain berdasarkan kekuatan neraca Danantara, bukan arus kas proyek. Harga risiko kontraktor negara menjadi seragam, dan disiplin seleksi proyek melemah karena bank kehilangan insentif menolak proyek berkualitas rendah.",
+      "action": "Minta rincian perjanjian penjaminan: apakah bersifat langsung atau kontragaransi, berapa plafon agregat, dan apakah ada batas konsentrasi per debitur. Tinjau ulang asumsi risiko kredit pada kontraktor BUMN karya dalam model portofolio.",
+      "strength": "material",
+      "sourceUrls": [
+        "https://news.google.com/rss/articles/CBMingFBVV95cUxNTDlxU1NENS1GN3p4RVNYcXNMMGNYZUZEWEx0RWpKSlZlRkQtMDZEYlRmSFU3cUloOUwtUm1JaW5hWnRVMmhYNnhvYTVVUVhCbTJRTVRJNVB0dUhpWVNFNlp6Uko1WFhlXzZvdVNBTXVYRHoxVzIwS3phZVFtenhLWlRQTW1VQ3UzanNkb2VhalhMYmRSdWVFTmVscl9fUdIBowFBVV95cUxOWnhjYTM1UFRUTV9zdDI2cjFvMHlja1NrWmpPamxCYWZoZXltNnpQOThvTE9XVWFkbWJBcGwxTFNXekxmOXpqa1g4clg5ZkdKZ2d6d2o1MVBiZVZUZjRQN05rd2pTbWRIdjRJcDBUX3lqaExzUzdlSlJDTmZEMGFUbWR3NElLRHc1di1xZlRqWnNsMEdRZFoyMkpXSGRXZjZobXUw?oc=5",
+        "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTHBqS0RFYVNiZl9YZHZEQ2czTE5KWW43VmhvSWpVemlFUE5Ic2lMMTEwXzhKdmNERm95TEFrZUFaa2NRLWJuMl8xM1F0bzN4dF9ndjg2TXVVNFU2OVpVNnk3cG9tdnk3LTI3aXcxeEcxQ0F4bWhNeDdBdDFsNkhId252Um5PejlfNlBGbExQVVI2eTRLS0xaZ0dJajF6TlBGMWpPaU1LejdHZjRVTmJjVQ?oc=5"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 2,
+        "hasPrimary": false
+      },
+      "trend": {
+        "themeKey": "danantara-bumn-karya-restructuring",
+        "status": "structural",
+        "occurrences": 8,
+        "firstSeen": "2026-12-20",
+        "spanDays": 7
+      }
+    },
+    {
+      "rank": 2,
+      "domain": "energy",
+      "themeKey": "pln-transmisi-investasi",
+      "entities": [
+        "PLN",
+        "RUPTL",
+        "Palu 3-Tambu",
+        "kontan"
+      ],
+      "headline": "PLN menandatangani 18 kontrak infrastruktur listrik, eksekusi RUPTL mulai diuji",
+      "whatChanged": "PLN menandatangani 18 kontrak infrastruktur listrik, dan kontan mencatat bahwa eksekusi RUPTL kini mulai diuji. Pada 25 Desember PLN juga mengoperasikan transmisi Palu 3-Tambu untuk memperkuat pasokan Sulawesi.",
+      "whyItMatters": "Periode kontrak berakhir dan periode eksekusi dimulai. Ini melanjutkan tema pln-transmisi-investasi yang sudah muncul lima kali sejak 20 Desember: angka RUPTL sudah diketahui, yang belum terbukti adalah kemampuan menyerap belanja dan menyelesaikan konstruksi sesuai jadwal.",
+      "secondOrder": "Bila penyerapan kontrak melambat, kebutuhan pembiayaan bergeser dari ekuitas PLN ke penjaminan negara, persis seperti yang baru terjadi pada ADHI. Pengawasan publik akan berpindah dari daftar kontrak ke realisasi fisik per kuartal, dan keterlambatan satu paket transmisi dapat menunda COD pembangkit yang bergantung padanya.",
+      "action": "Susun pelacak realisasi per paket kontrak dengan tiga indikator: tanggal efektif, progres fisik, dan tanggal COD. Minta PLN mempublikasikan jadwal pembayaran dan sumber pendanaan tiap paket.",
+      "strength": "actionable",
+      "sourceUrls": [
+        "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbWdTM3BtbHI1YTRZSlFKY2czdUgyTG44MFBpOFdqcGJxMDZYZF9udVpVOE5raDBZc3ZNQlBsQk5mbE9mSHRzT1VpVS1PalA3UndIcm9YLTd4UGVKcVgzWURBb2ZhYmFGZVVSUkMyQ3paQnZqWVhOM3poRXFRS0dXTVUyS1VfWTR1c1ZTQjdxNm10M2taUGZDQjJjWEhyYWt0aVVIM3lxMNIBoAFBVV95cUxNUlRYVjBmcTNiXzVfS2UxWHRFZDV0RDFHNG5aLWN2M0pBZlhELTZPT2hpZlFGOWhJRnNWZzJLcjVYZU5ud3BDcVdBX250YTJzRFdPSW5tdHNrd19EWEtpRmZWVnFUZFJXM0RWYnRncTBZSWNvQnpzMHNDbnBFcjJVdFY0MXIzZzVseDlRRVFLcGZxQThZUHBva091TG5UNmJu?oc=5",
+        "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNU1xM1VNV0tNUEVYLThiSndEcFV4ZnVZM1BlRURNc0xxMWxYQnRzc2JqUmUxRmQwd01QTXBwUGJJMlVHZjBLYjVONGFBbE5VUnNDLUE3eWhjWGRGLVRHWnBFS1MxcEIxTFk4bjZUNkNndFV0NDZjSVBlTXVkZ3RfMHBSbVc0T2FzWmJLRFp4dG9vTE9MejBwc0ZLdWQ1b25pam1hbml5bHRVdHViQnJjX1ZsVnZHZU0?oc=5"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 2,
+        "hasPrimary": false
+      },
+      "trend": {
+        "themeKey": "pln-transmisi-investasi",
+        "status": "structural",
+        "occurrences": 6,
+        "firstSeen": "2026-12-20",
+        "spanDays": 7
+      }
+    },
+    {
+      "rank": 3,
+      "domain": "energy",
+      "themeKey": "pln-grid-investment",
+      "entities": [
+        "Prabowo",
+        "PLTS 100 GW",
+        "IEEFA",
+        "CNBC Indonesia"
+      ],
+      "headline": "Prabowo meresmikan pembangunan megaproyek PLTS 100 GW",
+      "whatChanged": "Prabowo meresmikan pembangunan megaproyek PLTS berkapasitas 100 GW, menurut laporan CNBC Indonesia. IEEFA sebelumnya menyimpulkan surya dan penyimpanan baterai lebih murah daripada kapasitas gas baru yang direncanakan Indonesia.",
+      "whyItMatters": "Ini melanjutkan tema pln-grid-investment yang sudah muncul enam kali: argumen biaya IEEFA kini mendapat keputusan politik di tingkat tertinggi. Skala 100 GW mengubah persoalan dari pemilihan teknologi menjadi persoalan penyerapan grid, lahan, dan rantai pasok modul.",
+      "secondOrder": "Bila 100 GW direalisasikan bertahap, kebutuhan investasi jaringan dan penyimpanan akan tumbuh lebih cepat daripada kapasitas pembangkitan, sehingga nilai ekonomi proyek ditentukan oleh ketersediaan transmisi dan baterai, bukan oleh harga panel. Kontrak gas baru yang sudah direncanakan berisiko menjadi aset yang tidak terpakai penuh.",
+      "action": "Petakan lokasi PLTS terhadap rencana transmisi dan kapasitas penyimpanan yang tersedia. Ajukan pertanyaan tertulis mengenai jadwal tahap pertama dan siapa yang menanggung biaya koneksi grid.",
+      "strength": "emerging",
+      "sourceUrls": [
+        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWlhnTy1TemVaaG9uNU5fVDFJTlAzUDA5Y3Z2RzltVWF5S21jMUpsQWt2ZUx2SU92QUJKYVUwcWtjYTVyQ0JEUFFPWVpyckZRQmo4dElVZDVEaDZwNk1ZNDNQYmVkNHBiVmZUYnZDMkVIXzBDMTd5SE9aZkJXV1BIRmxramIybzBXWWg4OENSVERtb1VEMm5GMGM0elNDZ2wxTlgwa2pWdnFOVVZuaWhzbF9pNHpZd2ZL0gG-AUFVX3lxTE9GQlZtUVFiN2pYSDg2WTVkTnZ2alVqQlFpc0ViTHl1NzVfZzFHTHd4WTdkYjNQX1pyVXdGZks1MXkydEpTbmUxX2FCc0pqZndPSnhEc0FXQktSVkxBcVNpRzhnTWJIVk1NUWtuMUpPQ0dLeFRqZVY1RW1fQkpvdDRnYjgwbkF2NUwtWUwxVUhsalpqdjExUE5fSVh6SHh0Y0FRcmhyUFhCdDVzOGNNQm9wU2tWT080SUhxQVdnMXc?oc=5",
+        "https://www.eco-business.com/news/report-finds-solar-and-battery-storage-cheaper-than-indonesias-planned-new-gas-capacity/"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 2,
+        "hasPrimary": false
+      },
+      "trend": {
+        "themeKey": "pln-grid-investment",
+        "status": "structural",
+        "occurrences": 7,
+        "firstSeen": "2026-12-20",
+        "spanDays": 7
+      }
+    },
+    {
+      "rank": 4,
+      "domain": "ai",
+      "themeKey": "ai-model-safety-frontier",
+      "entities": [
+        "OpenAI",
+        "Anthropic",
+        "Claude"
+      ],
+      "headline": "OpenAI dan Anthropic menerbitkan kerangka keselamatan untuk keputusan peluncuran model",
+      "whatChanged": "OpenAI menjelaskan pendekatan safety cases untuk memutuskan kapan menjalankan atau menghentikan training run, mencakup penilaian alignment, containment, dan monitoring. Anthropic menerbitkan pendekatan terkini untuk menyelaraskan Claude, dan sebelumnya melaporkan perilaku kreatif serta sosial yang tak terduga pada tim agen AI.",
+      "whyItMatters": "Ini melanjutkan tema ai-model-safety-frontier yang sudah muncul tujuh kali sejak 20 Desember. Fokus bergeser dari kapabilitas model ke tata kelola keputusan: kapan peluncuran dijeda, siapa yang memutuskan, dan bukti apa yang diminta.",
+      "secondOrder": "Bila safety cases menjadi standar de facto, pembeli enterprise akan meminta dokumen serupa dalam kontrak pengadaan, sehingga kepatuhan keselamatan menjadi syarat komersial. Penyedia kecil tanpa kapasitas mendokumentasikan penilaian akan tersingkir dari segmen bernilai tinggi.",
+      "action": "Minta salinan safety case dari vendor yang sedang dievaluasi dan bandingkan struktur penilaiannya. Masukkan klausul hak audit dan kewajiban pemberitahuan perubahan model ke dalam kontrak pengadaan.",
+      "strength": "emerging",
+      "sourceUrls": [
+        "https://openai.com/index/openai-safety-cases-update",
+        "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DUUp6UUxRWFQwX0x3SGhuZ2VKZTFQUHRQZUhIeUIwcUR5aDI1V1drM2VGSWtmeHZkdFlDc2EtU2tGcHBJekkyTkRXdlhRMF9RY1N1dWJ1X0NaNGtPYmhj?oc=5",
+        "https://openai.com/index/surprising-agent-behavior-in-eim1"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 2,
+        "hasPrimary": true
+      },
+      "trend": {
+        "themeKey": "ai-model-safety-frontier",
+        "status": "structural",
+        "occurrences": 8,
+        "firstSeen": "2026-12-20",
+        "spanDays": 7
+      }
+    },
+    {
+      "rank": 5,
+      "domain": "energy",
+      "themeKey": "indonesia-geothermal-concession-reform",
+      "entities": [
+        "PGE",
+        "PLN",
+        "Pertamina"
+      ],
+      "headline": "PGE menargetkan 1,8 GW panas bumi pada 2033 dan keluar dari bisnis listrik saja",
+      "whatChanged": "PGE menargetkan kapasitas panas bumi 1,8 GW pada 2033 dan memperluas bisnis di luar penjualan listrik, menurut laporan Kompas dan Republika. Pada 25 Desember PLN dan Pertamina menandatangani kerja sama pembangkit panas bumi 45 MW.",
+      "whyItMatters": "Ini melanjutkan tema indonesia-geothermal-concession-reform yang sudah muncul lima kali. PGE mendiversifikasi pendapatan dari listrik ke produk dan jasa lain, sementara PLN dan Pertamina memperkuat kemitraan di lapangan.",
+      "secondOrder": "Diversifikasi PGE mengurangi ketergantungan pada tarif listrik, tetapi menuntut struktur kontrak dan mitra baru di luar skema jual beli listrik. Bila berhasil, model ini dapat menjadi rujukan bagi pengembang panas bumi lain yang menghadapi ketidakpastian tarif.",
+      "action": "Tanyakan rincian lini bisnis di luar listrik dan kontribusinya pada target 1,8 GW. Tinjau ulang asumsi tarif dan skema penyerapan listrik dalam model proyek panas bumi saat ini.",
+      "strength": "emerging",
+      "sourceUrls": [
+        "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZWJOek5MY2dYRVUyTmEtSGlrWmxQUHI4MTFXVFRWRDBYNmtlT2lQbUhZMm9mVzBZeWlaSFM1NE5Wd0FqamZBZmdEYlVEWjdPNk1CdGYwdzVueVhCbmtfcGtndW9TblBaSGN1TF9aeVQ3b2Frd2dzZDdneklabl9HbHZ5WmViUGsyZTVMb3M1Ri1fSWZ2YmNVRC1DRmp5TTY2Q1RMWUpaZ0dObzhsZHBXV3hpQlZ1dFNTMUZSTg?oc=5",
+        "https://news.google.com/rss/articles/CBMivwFBVV95cUxPd1g2bkNpUF8yT2ZYUUFLZ3g1N2ZnS0NBeXhzMHJHTDlrQWFmZTZteFpqWG5qOWI2WGdqa0VWYXpRYTkycnN0dml1U19aMUIyUjhYUEUtNFdrcUlJd2F3Rmh6NkZuSkwzaldUa0VhVUQ5Vzc1ZlhXOFVZU1dkUlNweDNMcjdrd09ENVhVbDhOVFlDNHdNcmVhT3FnVUM2RG1UMG5LUWktN2IxdVFjUW96b2IwSHdDblJMV2hKUWh6VQ?oc=5",
+        "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMzMxZ0w0d1ZUVGlhM3piUTZWSXdocUlWd0JQSkFyVTFDVnNoWnRvVWM3aFdVRFBqM1VERW9DVkFISHlOOTgwczFlaWxacjI0UUFIR2E1OFR6UGttZFRoWVc4WlJERzVITUNjSkx2N2RwWkRUT2VQckUwbnh4U282TXo2U1hxMU9UbllGbFFJVjZ6aWxQcVVmZzJpNjhRZ3JRWERRSmFpbVc4Ulg0VTk3Q2hmTTFhT0oyemc?oc=5"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 3,
+        "hasPrimary": false
+      },
+      "trend": {
+        "themeKey": "indonesia-geothermal-concession-reform",
+        "status": "structural",
+        "occurrences": 6,
+        "firstSeen": "2026-12-20",
+        "spanDays": 7
+      }
+    }
+  ],
+  "watchNext": [
+    {
+      "item": "Rincian perjanjian penjaminan Danantara untuk ADHI, termasuk plafon agregat dan batas konsentrasi debitur",
+      "dueDate": "2027-01-15"
+    },
+    {
+      "item": "Realisasi fisik dan jadwal pembayaran 18 kontrak infrastruktur PLN",
+      "dueDate": "2027-01-31"
+    },
+    {
+      "item": "Jadwal tahap pertama PLTS 100 GW dan rencana koneksi ke transmisi",
+      "dueDate": "2027-02-15"
+    },
+    {
+      "item": "Apakah safety case OpenAI dan pendekatan Anthropic diadopsi sebagai syarat dalam kontrak pengadaan enterprise",
+      "dueDate": "2027-02-28"
+    },
+    {
+      "item": "Rincian lini bisnis di luar listrik PGE dan kontribusinya pada target 1,8 GW",
+      "dueDate": "2027-03-31"
+    }
+  ],
+  "sources": [
+    {
+      "title": "A Sonnet for Another Machine",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "tier": 1,
+      "primary": true,
+      "publishedAt": "2026-12-23T00:00:00.000Z"
+    },
+    {
+      "title": "Perkuat pasokan listrik Sulawesi, PLN operasikan transmisi Palu 3-Tambu",
+      "publisher": "ANTARA News Makassar",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNU1xM1VNV0tNUEVYLThiSndEcFV4ZnVZM1BlRURNc0xxMWxYQnRzc2JqUmUxRmQwd01QTXBwUGJJMlVHZjBLYjVONGFBbE5VUnNDLUE3eWhjWGRGLVRHWnBFS1MxcEIxTFk4bjZUNkNndFV0NDZjSVBlTXVkZ3RfMHBSbVc0T2FzWmJLRFp4dG9vTE9MejBwc0ZLdWQ1b25pam1hbml5bHRVdHViQnJjX1ZsVnZHZU0?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-26T22:29:39.000Z"
+    },
+    {
+      "title": "Sharing our current approach to aligning Claude",
+      "publisher": "Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DUUp6UUxRWFQwX0x3SGhuZ2VKZTFQUHRQZUhIeUIwcUR5aDI1V1drM2VGSWtmeHZkdFlDc2EtU2tGcHBJekkyTkRXdlhRMF9RY1N1dWJ1X0NaNGtPYmhj?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": true,
+      "publishedAt": "2026-12-21T17:54:12.000Z"
+    },
+    {
+      "title": "Danantara Beri Jaminan Utang Bank ADHI Rp 1 T",
+      "publisher": "detikFinance",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTDlxU1NENS1GN3p4RVNYcXNMMGNYZUZEWEx0RWpKSlZlRkQtMDZEYlRmSFU3cUloOUwtUm1JaW5hWnRVMmhYNnhvYTVVUVhCbTJRTVRJNVB0dUhpWVNFNlp6Uko1WFhlXzZvdVNBTXVYRHoxVzIwS3phZVFtenhLWlRQTW1VQ3UzanNkb2VhalhMYmRSdWVFTmVscl9fUdIBowFBVV95cUxOWnhjYTM1UFRUTV9zdDI2cjFvMHlja1NrWmpPamxCYWZoZXltNnpQOThvTE9XVWFkbWJBcGwxTFNXekxmOXpqa1g4clg5ZkdKZ2d6d2o1MVBiZVZUZjRQN05rd2pTbWRIdjRJcDBUX3lqaExzUzdlSlJDTmZEMGFUbWR3NElLRHc1di1xZlRqWnNsMEdRZFoyMkpXSGRXZjZobXUw?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-26T13:15:30.000Z"
+    },
+    {
+      "title": "PLN Teken 18 Kontrak Infrastruktur Listrik, Eksekusi RUPTL Mulai Diuji",
+      "publisher": "kontan.co.id",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbWdTM3BtbHI1YTRZSlFKY2czdUgyTG44MFBpOFdqcGJxMDZYZF9udVpVOE5raDBZc3ZNQlBsQk5mbE9mSHRzT1VpVS1PalA3UndIcm9YLTd4UGVKcVgzWURBb2ZhYmFGZVVSUkMyQ3paQnZqWVhOM3poRXFRS0dXTVUyS1VfWTR1c1ZTQjdxNm10M2taUGZDQjJjWEhyYWt0aVVIM3lxMNIBoAFBVV95cUxNUlRYVjBmcTNiXzVfS2UxWHRFZDV0RDFHNG5aLWN2M0pBZlhELTZPT2hpZlFGOWhJRnNWZzJLcjVYZU5ud3BDcVdBX250YTJzRFdPSW5tdHNrd19EWEtpRmZWVnFUZFJXM0RWYnRncTBZSWNvQnpzMHNDbnBFcjJVdFY0MXIzZzVseDlRRVFLcGZxQThZUHBva091TG5UNmJu?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-26T00:59:04.000Z"
+    },
+    {
+      "title": "Prabowo Resmikan Pembangunan Megaproyek PLTS 100 Giga Watt",
+      "publisher": "CNBC Indonesia",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWlhnTy1TemVaaG9uNU5fVDFJTlAzUDA5Y3Z2RzltVWF5S21jMUpsQWt2ZUx2SU92QUJKYVUwcWtjYTVyQ0JEUFFPWVpyckZRQmo4dElVZDVEaDZwNk1ZNDNQYmVkNHBiVmZUYnZDMkVIXzBDMTd5SE9aZkJXV1BIRmxramIybzBXWWg4OENSVERtb1VEMm5GMGM0elNDZ2wxTlgwa2pWdnFOVVZuaWhzbF9pNHpZd2ZL0gG-AUFVX3lxTE9GQlZtUVFiN2pYSDg2WTVkTnZ2alVqQlFpc0ViTHl1NzVfZzFHTHd4WTdkYjNQX1pyVXdGZks1MXkydEpTbmUxX2FCc0pqZndPSnhEc0FXQktSVkxBcVNpRzhnTWJIVk1NUWtuMUpPQ0dLeFRqZVY1RW1fQkpvdDRnYjgwbkF2NUwtWUwxVUhsalpqdjExUE5fSVh6SHh0Y0FRcmhyUFhCdDVzOGNNQm9wU2tWT080SUhxQVdnMXc?oc=5",
+      "tier": 2,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-26T04:00:01.000Z"
+    },
+    {
+      "title": "Report finds solar and battery storage cheaper than Indonesia's planned new gas capacity",
+      "publisher": "Eco-Business",
+      "url": "https://www.eco-business.com/news/report-finds-solar-and-battery-storage-cheaper-than-indonesias-planned-new-gas-capacity/",
+      "tier": 2,
+      "primary": false,
+      "publishedAt": "2026-12-21T08:30:00.000Z"
+    },
+    {
+      "title": "Kaleidoskop 2026: Ekspor Komoditas Satu Pintu, Danantara Jadi Perantara Tunggal",
+      "publisher": "KONTAN",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTHBqS0RFYVNiZl9YZHZEQ2czTE5KWW43VmhvSWpVemlFUE5Ic2lMMTEwXzhKdmNERm95TEFrZUFaa2NRLWJuMl8xM1F0bzN4dF9ndjg2TXVVNFU2OVpVNnk3cG9tdnk3LTI3aXcxeEcxQ0F4bWhNeDdBdDFsNkhId252Um5PejlfNlBGbExQVVI2eTRLS0xaZ0dJajF6TlBGMWpPaU1LejdHZjRVTmJjVQ?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-26T01:30:45.000Z"
+    },
+    {
+      "title": "Berawal dari Kamojang, PGE Bidik Kapasitas Panas Bumi 1,8 GW pada 2033",
+      "publisher": "Kompas.com",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZWJOek5MY2dYRVUyTmEtSGlrWmxQUHI4MTFXVFRWRDBYNmtlT2lQbUhZMm9mVzBZeWlaSFM1NE5Wd0FqamZBZmdEYlVEWjdPNk1CdGYwdzVueVhCbmtfcGtndW9TblBaSGN1TF9aeVQ3b2Frd2dzZDdneklabl9HbHZ5WmViUGsyZTVMb3M1Ri1fSWZ2YmNVRC1DRmp5TTY2Q1RMWUpaZ0dObzhsZHBXV3hpQlZ1dFNTMUZSTg?oc=5",
+      "tier": 2,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-25T09:16:00.000Z"
+    },
+    {
+      "title": "An update on OpenAI’s approach to safety cases",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "tier": 1,
+      "primary": true,
+      "publishedAt": "2026-12-22T12:00:00.000Z"
+    },
+    {
+      "title": "PLN-Pertamina Kerja Sama Garap Pembangkit Listrik Panas Bumi 45 MW - Bisnis.com",
+      "publisher": "Bisnis.com - Ekonomi",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMzMxZ0w0d1ZUVGlhM3piUTZWSXdocUlWd0JQSkFyVTFDVnNoWnRvVWM3aFdVRFBqM1VERW9DVkFISHlOOTgwczFlaWxacjI0UUFIR2E1OFR6UGttZFRoWVc4WlJERzVITUNjSkx2N2RwWkRUT2VQckUwbnh4U282TXo2U1hxMU9UbllGbFFJVjZ6aWxQcVVmZzJpNjhRZ3JRWERRSmFpbVc4Ulg0VTk3Q2hmTTFhT0oyemc?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-25T03:06:43.000Z"
+    },
+    {
+      "title": "Satu Abad Panas Bumi, PGE Bidik Kapasitas 1,8 GW dan Bisnis di Luar Listrik",
+      "publisher": "republika.co.id",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPd1g2bkNpUF8yT2ZYUUFLZ3g1N2ZnS0NBeXhzMHJHTDlrQWFmZTZteFpqWG5qOWI2WGdqa0VWYXpRYTkycnN0dml1U19aMUIyUjhYUEUtNFdrcUlJd2F3Rmh6NkZuSkwzaldUa0VhVUQ5Vzc1ZlhXOFVZU1dkUlNweDNMcjdrd09ENVhVbDhOVFlDNHdNcmVhT3FnVUM2RG1UMG5LUWktN2IxdVFjUW96b2IwSHdDblJMV2hKUWh6VQ?oc=5",
+      "tier": 2,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-25T08:27:35.000Z"
+    }
+  ],
+  "trends": [
+    {
+      "themeKey": "ai-model-safety-frontier",
+      "theme": "Anthropic rilis Claude Opus 5.6 dan Sonnet 5.6, pengawasan agen otonom jadi fokus",
+      "occurrences": 7,
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-26",
+      "status": "recurring",
+      "domain": "ai"
+    },
+    {
+      "themeKey": "danantara-bumn-karya-restructuring",
+      "theme": "Danantara jadi perantara ekspor komoditas tunggal dan siap suntik modal ke anak usaha Waskita",
+      "occurrences": 7,
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-26",
+      "status": "recurring",
+      "domain": "corporate"
+    },
+    {
+      "themeKey": "pln-grid-investment",
+      "theme": "IEEFA hitung surya dan baterai lebih murah dari gas yang direncanakan, dan aturan pembayaran ekspor PLTS atap ditarik",
+      "occurrences": 6,
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-25",
+      "status": "recurring",
+      "domain": "energy"
+    },
+    {
+      "themeKey": "pln-transmisi-investasi",
+      "theme": "PLN teken 18 kontrak infrastruktur listrik, eksekusi RUPTL mulai diuji",
+      "occurrences": 5,
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-26",
+      "status": "recurring",
+      "domain": "energy"
+    },
+    {
+      "themeKey": "indonesia-geothermal-concession-reform",
+      "theme": "PGE bidik 1,8 GW panas bumi pada 2033 dan keluar dari bisnis listrik saja",
+      "occurrences": 5,
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-26",
+      "status": "recurring",
+      "domain": "energy"
+    }
+  ],
+  "meta": {
+    "tierCounts": {
+      "1": 15,
+      "2": 14,
+      "3": 9
+    },
+    "candidateCount": 409,
+    "poolSize": 110,
+    "generatedAt": "2026-12-27T00:00:03.217Z",
+    "engineVersion": "2.1.0",
+    "model": "deepseek-deepseek-chat"
+  }
+}

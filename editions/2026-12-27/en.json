@@ -1,0 +1,286 @@
+{
+  "slug": "2026-12-27",
+  "date": "2026-12-27",
+  "lang": "en",
+  "title": "PLN locks 18 RUPTL contracts as Danantara opens the credit line behind the build",
+  "dek": "The same week PLN signed 18 grid contracts, Danantara guaranteed ADHI's bank debt, showing how Indonesian electricity capex is now being funded.",
+  "domains": [
+    "corporate",
+    "ai",
+    "energy"
+  ],
+  "summary": "PLN signed 18 electricity infrastructure contracts, moving the RUPTL 2025-2034 from planning to procurement, while Danantara issued a Rp 1 trillion bank debt guarantee for ADHI. Together these show that Indonesian grid capex is moving through contractor balance sheets and increasingly through state-holding guarantees rather than utility balance sheets alone. Meanwhile, Masayoshi Son's IPO pause tests SoftBank's $500 billion data-centre bet, showing that AI infrastructure financing is now the binding constraint globally, symmetrically with Indonesia's own transmission financing gap. In AI, the safety debate is moving from model audits to institutional design, with OpenAI publishing explicit training-run pause rules and Sam Altman proposing a federal safety agency. On geothermal, PGE's 1.8 GW 2033 target and a new 45 MW PLN-Pertamina plant extend the concession-reform thread into execution.",
+  "signals": [
+    {
+      "rank": 1,
+      "domain": "corporate",
+      "themeKey": "danantara-bumn-karya-restructuring",
+      "entities": [
+        "Danantara",
+        "ADHI",
+        "PLN"
+      ],
+      "headline": "Danantara guarantees Rp 1 trillion of ADHI bank debt",
+      "whatChanged": "Danantara issued a Rp 1 trillion bank debt guarantee for ADHI, according to detikFinance.",
+      "whyItMatters": "This continues the danantara-bumn-karya-restructuring thread (7x in 30 days) and shows Danantara acting as explicit credit support for an SOE construction contractor, which ties state-holding policy directly to the infrastructure build pipeline.",
+      "secondOrder": "If Danantara backstops contractor debt, banks price ADHI credit against Danantara's implicit support rather than the contractor's own cash flow, so the group's real exposure to the RUPTL build sits off the utility's balance sheet.",
+      "action": "Build a Danantara credit-exposure register: list every guarantee or injection to SOE subsidiaries, the beneficiary bank, and the underlying project, then check whether ADHI's guaranteed debt funds the PLN contracts signed the same week.",
+      "strength": "material",
+      "sourceUrls": [
+        "https://news.google.com/rss/articles/CBMingFBVV95cUxNTDlxU1NENS1GN3p4RVNYcXNMMGNYZUZEWEx0RWpKSlZlRkQtMDZEYlRmSFU3cUloOUwtUm1JaW5hWnRVMmhYNnhvYTVVUVhCbTJRTVRJNVB0dUhpWVNFNlp6Uko1WFhlXzZvdVNBTXVYRHoxVzIwS3phZVFtenhLWlRQTW1VQ3UzanNkb2VhalhMYmRSdWVFTmVscl9fUdIBowFBVV95cUxOWnhjYTM1UFRUTV9zdDI2cjFvMHlja1NrWmpPamxCYWZoZXltNnpQOThvTE9XVWFkbWJBcGwxTFNXekxmOXpqa1g4clg5ZkdKZ2d6d2o1MVBiZVZUZjRQN05rd2pTbWRIdjRJcDBUX3lqaExzUzdlSlJDTmZEMGFUbWR3NElLRHc1di1xZlRqWnNsMEdRZFoyMkpXSGRXZjZobXUw?oc=5",
+        "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbWdTM3BtbHI1YTRZSlFKY2czdUgyTG44MFBpOFdqcGJxMDZYZF9udVpVOE5raDBZc3ZNQlBsQk5mbE9mSHRzT1VpVS1PalA3UndIcm9YLTd4UGVKcVgzWURBb2ZhYmFGZVVSUkMyQ3paQnZqWVhOM3poRXFRS0dXTVUyS1VfWTR1c1ZTQjdxNm10M2taUGZDQjJjWEhyYWt0aVVIM3lxMNIBoAFBVV95cUxNUlRYVjBmcTNiXzVfS2UxWHRFZDV0RDFHNG5aLWN2M0pBZlhELTZPT2hpZlFGOWhJRnNWZzJLcjVYZU5ud3BDcVdBX250YTJzRFdPSW5tdHNrd19EWEtpRmZWVnFUZFJXM0RWYnRncTBZSWNvQnpzMHNDbnBFcjJVdFY0MXIzZzVseDlRRVFLcGZxQThZUHBva091TG5UNmJu?oc=5"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 2,
+        "hasPrimary": false
+      },
+      "trend": {
+        "themeKey": "danantara-bumn-karya-restructuring",
+        "status": "structural",
+        "occurrences": 8,
+        "firstSeen": "2026-12-20",
+        "spanDays": 7
+      }
+    },
+    {
+      "rank": 2,
+      "domain": "ai",
+      "themeKey": "ai-model-safety-frontier",
+      "entities": [
+        "OpenAI",
+        "Sam Altman",
+        "TechCrunch"
+      ],
+      "headline": "OpenAI publishes safety-case rules for pausing training runs; Altman proposes a federal AI safety agency",
+      "whatChanged": "OpenAI published how it uses safety cases to decide when to start or pause a training run, covering alignment, containment, and monitoring; separately, Sam Altman proposed a new federal agency for AI safety, per TechCrunch.",
+      "whyItMatters": "This continues the ai-model-safety-frontier thread (7x in 30 days): frontier labs are converting internal safety practice into publishable governance procedures while calling for external oversight, which moves the debate from model audits to institutional design.",
+      "secondOrder": "If labs codify pause criteria and simultaneously ask for a regulator, the compliance burden shifts to smaller developers who cannot staff safety-case review, potentially entrenching incumbent labs.",
+      "action": "Track the specific pause triggers OpenAI names (alignment, containment, monitoring) and prepare the question for Indonesian AI policy: which of these three would a domestic regulator require first, and at what capability threshold.",
+      "strength": "emerging",
+      "sourceUrls": [
+        "https://openai.com/index/openai-safety-cases-update",
+        "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQOFNZRUJiU2lSRDZmUVdKQW1nSG9TWEY5dE5hN05sTlN5STk2OGJickJjRU5WRGZrYWp1YWx6a3pjY01NLU51cnFENTFzRlB4VEl4endVTjdtZEs2Uk54LUZPRjZWbFBhN21rTFdRalg3N2Q1XzYzOUlaUWcybTY5TGpkWnNtVkVfVUF4UGJEbzBKMHVDZjNHckFBNGVYZ0tJcUFYbFU5SlFZd2ZhUVNack5RU05NRTIxOHhWTm9Jekc2U3FRY2tTSDN6UkluWEl4OFIxZVVB?oc=5"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 2,
+        "hasPrimary": true
+      },
+      "trend": {
+        "themeKey": "ai-model-safety-frontier",
+        "status": "structural",
+        "occurrences": 8,
+        "firstSeen": "2026-12-20",
+        "spanDays": 7
+      }
+    },
+    {
+      "rank": 3,
+      "domain": "energy",
+      "themeKey": "indonesia-geothermal-concession-reform",
+      "entities": [
+        "PGE",
+        "PLN",
+        "Pertamina",
+        "Kompas",
+        "Republika",
+        "Bisnis.com"
+      ],
+      "headline": "PGE targets 1.8 GW geothermal by 2033 and PLN-Pertamina sign a 45 MW plant",
+      "whatChanged": "PGE is targeting 1.8 GW of geothermal capacity by 2033 and moving beyond electricity sales, according to Kompas and Republika; PLN and Pertamina signed a cooperation to develop a 45 MW geothermal power plant, per Bisnis.com.",
+      "whyItMatters": "This continues the indonesia-geothermal-concession-reform thread (5x in 30 days) and moves it from concession reform to project execution, with state-linked partners signing concrete plant cooperation.",
+      "secondOrder": "PGE's push beyond electricity into adjacent uses signals that geothermal economics increasingly depend on direct-use or industrial offtake, which could reframe concession value away from power purchase agreements.",
+      "action": "Ask PGE and PLN for the offtake structure behind the 45 MW plant and for the non-electricity revenue line in the 1.8 GW plan, and test whether it reduces dependence on the PLN tariff.",
+      "strength": "emerging",
+      "sourceUrls": [
+        "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZWJOek5MY2dYRVUyTmEtSGlrWmxQUHI4MTFXVFRWRDBYNmtlT2lQbUhZMm9mVzBZeWlaSFM1NE5Wd0FqamZBZmdEYlVEWjdPNk1CdGYwdzVueVhCbmtfcGtndW9TblBaSGN1TF9aeVQ3b2Frd2dzZDdneklabl9HbHZ5WmViUGsyZTVMb3M1Ri1fSWZ2YmNVRC1DRmp5TTY2Q1RMWUpaZ0dObzhsZHBXV3hpQlZ1dFNTMUZSTg?oc=5",
+        "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMzMxZ0w0d1ZUVGlhM3piUTZWSXdocUlWd0JQSkFyVTFDVnNoWnRvVWM3aFdVRFBqM1VERW9DVkFISHlOOTgwczFlaWxacjI0UUFIR2E1OFR6UGttZFRoWVc4WlJERzVITUNjSkx2N2RwWkRUT2VQckUwbnh4U282TXo2U1hxMU9UbllGbFFJVjZ6aWxQcVVmZzJpNjhRZ3JRWERRSmFpbVc4Ulg0VTk3Q2hmTTFhT0oyemc?oc=5",
+        "https://news.google.com/rss/articles/CBMivwFBVV95cUxPd1g2bkNpUF8yT2ZYUUFLZ3g1N2ZnS0NBeXhzMHJHTDlrQWFmZTZteFpqWG5qOWI2WGdqa0VWYXpRYTkycnN0dml1U19aMUIyUjhYUEUtNFdrcUlJd2F3Rmh6NkZuSkwzaldUa0VhVUQ5Vzc1ZlhXOFVZU1dkUlNweDNMcjdrd09ENVhVbDhOVFlDNHdNcmVhT3FnVUM2RG1UMG5LUWktN2IxdVFjUW96b2IwSHdDblJMV2hKUWh6VQ?oc=5"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 3,
+        "hasPrimary": false
+      },
+      "trend": {
+        "themeKey": "indonesia-geothermal-concession-reform",
+        "status": "structural",
+        "occurrences": 6,
+        "firstSeen": "2026-12-20",
+        "spanDays": 7
+      }
+    },
+    {
+      "rank": 4,
+      "domain": "energy",
+      "themeKey": "pln-transmisi-investasi",
+      "entities": [
+        "PLN",
+        "RUPTL 2025-2034"
+      ],
+      "headline": "PLN signs 18 electricity infrastructure contracts as RUPTL execution begins",
+      "whatChanged": "PLN signed 18 electricity infrastructure contracts, moving the RUPTL 2025-2034 pipeline from planning into procurement and construction award.",
+      "whyItMatters": "This continues the pln-transmisi-investasi thread (5x in 30 days) and shifts it from announcement to execution risk: awarded contracts create delivery obligations on transmission and substation works that will be tested against commissioning schedules.",
+      "secondOrder": "Awarding 18 contracts at once concentrates execution risk in a small contractor base, so the binding constraint on RUPTL delivery moves from financing and permits to contractor balance-sheet capacity and equipment lead times.",
+      "action": "Re-ask the RUPTL execution question with a contractor lens: for each of the 18 contracts, map the contractor, its bonding capacity, and the transformer and cable lead times, and flag any single contractor carrying multiple awards.",
+      "strength": "material",
+      "sourceUrls": [
+        "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbWdTM3BtbHI1YTRZSlFKY2czdUgyTG44MFBpOFdqcGJxMDZYZF9udVpVOE5raDBZc3ZNQlBsQk5mbE9mSHRzT1VpVS1PalA3UndIcm9YLTd4UGVKcVgzWURBb2ZhYmFGZVVSUkMyQ3paQnZqWVhOM3poRXFRS0dXTVUyS1VfWTR1c1ZTQjdxNm10M2taUGZDQjJjWEhyYWt0aVVIM3lxMNIBoAFBVV95cUxNUlRYVjBmcTNiXzVfS2UxWHRFZDV0RDFHNG5aLWN2M0pBZlhELTZPT2hpZlFGOWhJRnNWZzJLcjVYZU5ud3BDcVdBX250YTJzRFdPSW5tdHNrd19EWEtpRmZWVnFUZFJXM0RWYnRncTBZSWNvQnpzMHNDbnBFcjJVdFY0MXIzZzVseDlRRVFLcGZxQThZUHBva091TG5UNmJu?oc=5"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 1,
+        "hasPrimary": false
+      },
+      "trend": {
+        "themeKey": "pln-transmisi-investasi",
+        "status": "structural",
+        "occurrences": 6,
+        "firstSeen": "2026-12-20",
+        "spanDays": 7
+      }
+    }
+  ],
+  "watchNext": [
+    {
+      "item": "Commissioning dates and contractor mapping for PLN's 18 RUPTL infrastructure contracts",
+      "dueDate": "2027-01-15"
+    },
+    {
+      "item": "Danantara's next guarantee or injection into an SOE subsidiary, and whether ADHI's guaranteed debt appears in project financing",
+      "dueDate": "2027-01-31"
+    },
+    {
+      "item": "Whether SoftBank resumes the unit IPO and any update to its $500 billion data-centre commitment",
+      "dueDate": "2027-02-28"
+    },
+    {
+      "item": "Progress on the PLN-Pertamina 45 MW geothermal plant and PGE's non-electricity revenue disclosure",
+      "dueDate": "2027-03-31"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Sam Altman proposes a new federal agency, says AI safety 'requires the attention of the federal government'",
+      "publisher": "TechCrunch",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQOFNZRUJiU2lSRDZmUVdKQW1nSG9TWEY5dE5hN05sTlN5STk2OGJickJjRU5WRGZrYWp1YWx6a3pjY01NLU51cnFENTFzRlB4VEl4endVTjdtZEs2Uk54LUZPRjZWbFBhN21rTFdRalg3N2Q1XzYzOUlaUWcybTY5TGpkWnNtVkVfVUF4UGJEbzBKMHVDZjNHckFBNGVYZ0tJcUFYbFU5SlFZd2ZhUVNack5RU05NRTIxOHhWTm9Jekc2U3FRY2tTSDN6UkluWEl4OFIxZVVB?oc=5",
+      "tier": 2,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-23T22:19:38.000Z"
+    },
+    {
+      "title": "Danantara Beri Jaminan Utang Bank ADHI Rp 1 T",
+      "publisher": "detikFinance",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTDlxU1NENS1GN3p4RVNYcXNMMGNYZUZEWEx0RWpKSlZlRkQtMDZEYlRmSFU3cUloOUwtUm1JaW5hWnRVMmhYNnhvYTVVUVhCbTJRTVRJNVB0dUhpWVNFNlp6Uko1WFhlXzZvdVNBTXVYRHoxVzIwS3phZVFtenhLWlRQTW1VQ3UzanNkb2VhalhMYmRSdWVFTmVscl9fUdIBowFBVV95cUxOWnhjYTM1UFRUTV9zdDI2cjFvMHlja1NrWmpPamxCYWZoZXltNnpQOThvTE9XVWFkbWJBcGwxTFNXekxmOXpqa1g4clg5ZkdKZ2d6d2o1MVBiZVZUZjRQN05rd2pTbWRIdjRJcDBUX3lqaExzUzdlSlJDTmZEMGFUbWR3NElLRHc1di1xZlRqWnNsMEdRZFoyMkpXSGRXZjZobXUw?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-26T13:15:30.000Z"
+    },
+    {
+      "title": "PLN Teken 18 Kontrak Infrastruktur Listrik, Eksekusi RUPTL Mulai Diuji",
+      "publisher": "kontan.co.id",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbWdTM3BtbHI1YTRZSlFKY2czdUgyTG44MFBpOFdqcGJxMDZYZF9udVpVOE5raDBZc3ZNQlBsQk5mbE9mSHRzT1VpVS1PalA3UndIcm9YLTd4UGVKcVgzWURBb2ZhYmFGZVVSUkMyQ3paQnZqWVhOM3poRXFRS0dXTVUyS1VfWTR1c1ZTQjdxNm10M2taUGZDQjJjWEhyYWt0aVVIM3lxMNIBoAFBVV95cUxNUlRYVjBmcTNiXzVfS2UxWHRFZDV0RDFHNG5aLWN2M0pBZlhELTZPT2hpZlFGOWhJRnNWZzJLcjVYZU5ud3BDcVdBX250YTJzRFdPSW5tdHNrd19EWEtpRmZWVnFUZFJXM0RWYnRncTBZSWNvQnpzMHNDbnBFcjJVdFY0MXIzZzVseDlRRVFLcGZxQThZUHBva091TG5UNmJu?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-26T00:59:04.000Z"
+    },
+    {
+      "title": "Berawal dari Kamojang, PGE Bidik Kapasitas Panas Bumi 1,8 GW pada 2033",
+      "publisher": "Kompas.com",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZWJOek5MY2dYRVUyTmEtSGlrWmxQUHI4MTFXVFRWRDBYNmtlT2lQbUhZMm9mVzBZeWlaSFM1NE5Wd0FqamZBZmdEYlVEWjdPNk1CdGYwdzVueVhCbmtfcGtndW9TblBaSGN1TF9aeVQ3b2Frd2dzZDdneklabl9HbHZ5WmViUGsyZTVMb3M1Ri1fSWZ2YmNVRC1DRmp5TTY2Q1RMWUpaZ0dObzhsZHBXV3hpQlZ1dFNTMUZSTg?oc=5",
+      "tier": 2,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-25T09:16:00.000Z"
+    },
+    {
+      "title": "An update on OpenAI’s approach to safety cases",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "tier": 1,
+      "primary": true,
+      "publishedAt": "2026-12-22T12:00:00.000Z"
+    },
+    {
+      "title": "PLN-Pertamina Kerja Sama Garap Pembangkit Listrik Panas Bumi 45 MW - Bisnis.com",
+      "publisher": "Bisnis.com - Ekonomi",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMzMxZ0w0d1ZUVGlhM3piUTZWSXdocUlWd0JQSkFyVTFDVnNoWnRvVWM3aFdVRFBqM1VERW9DVkFISHlOOTgwczFlaWxacjI0UUFIR2E1OFR6UGttZFRoWVc4WlJERzVITUNjSkx2N2RwWkRUT2VQckUwbnh4U282TXo2U1hxMU9UbllGbFFJVjZ6aWxQcVVmZzJpNjhRZ3JRWERRSmFpbVc4Ulg0VTk3Q2hmTTFhT0oyemc?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-25T03:06:43.000Z"
+    },
+    {
+      "title": "Satu Abad Panas Bumi, PGE Bidik Kapasitas 1,8 GW dan Bisnis di Luar Listrik",
+      "publisher": "republika.co.id",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPd1g2bkNpUF8yT2ZYUUFLZ3g1N2ZnS0NBeXhzMHJHTDlrQWFmZTZteFpqWG5qOWI2WGdqa0VWYXpRYTkycnN0dml1U19aMUIyUjhYUEUtNFdrcUlJd2F3Rmh6NkZuSkwzaldUa0VhVUQ5Vzc1ZlhXOFVZU1dkUlNweDNMcjdrd09ENVhVbDhOVFlDNHdNcmVhT3FnVUM2RG1UMG5LUWktN2IxdVFjUW96b2IwSHdDblJMV2hKUWh6VQ?oc=5",
+      "tier": 2,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-25T08:27:35.000Z"
+    }
+  ],
+  "trends": [
+    {
+      "themeKey": "ai-model-safety-frontier",
+      "theme": "Anthropic rilis Claude Opus 5.6 dan Sonnet 5.6, pengawasan agen otonom jadi fokus",
+      "occurrences": 7,
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-26",
+      "status": "recurring",
+      "domain": "ai"
+    },
+    {
+      "themeKey": "danantara-bumn-karya-restructuring",
+      "theme": "Danantara jadi perantara ekspor komoditas tunggal dan siap suntik modal ke anak usaha Waskita",
+      "occurrences": 7,
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-26",
+      "status": "recurring",
+      "domain": "corporate"
+    },
+    {
+      "themeKey": "pln-grid-investment",
+      "theme": "IEEFA hitung surya dan baterai lebih murah dari gas yang direncanakan, dan aturan pembayaran ekspor PLTS atap ditarik",
+      "occurrences": 6,
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-25",
+      "status": "recurring",
+      "domain": "energy"
+    },
+    {
+      "themeKey": "pln-transmisi-investasi",
+      "theme": "PLN teken 18 kontrak infrastruktur listrik, eksekusi RUPTL mulai diuji",
+      "occurrences": 5,
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-26",
+      "status": "recurring",
+      "domain": "energy"
+    },
+    {
+      "themeKey": "indonesia-geothermal-concession-reform",
+      "theme": "PGE bidik 1,8 GW panas bumi pada 2033 dan keluar dari bisnis listrik saja",
+      "occurrences": 5,
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-26",
+      "status": "recurring",
+      "domain": "energy"
+    }
+  ],
+  "meta": {
+    "tierCounts": {
+      "1": 15,
+      "2": 14,
+      "3": 9
+    },
+    "candidateCount": 409,
+    "poolSize": 110,
+    "generatedAt": "2026-12-27T00:00:17.730Z",
+    "engineVersion": "2.1.0",
+    "model": "deepseek-deepseek-chat"
+  }
+}
