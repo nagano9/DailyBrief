@@ -1,0 +1,381 @@
+{
+  "slug": "2026-12-29",
+  "date": "2026-12-29",
+  "lang": "en",
+  "title": "Danantara Funds Its Balance Sheet, Adds Two Geothermal Plants, and AI's Integrity Risk",
+  "dek": "The three threads that matter today are a sovereign fund learning to hold cash, a repeat geothermal offtake that keeps pairing PGE with PLN, and the shift of AI infrastructure checks from vendor margins to power quality and user data.",
+  "domains": [
+    "corporate",
+    "energy",
+    "ai"
+  ],
+  "summary": "Danantara decides to set aside 20 percent of profit as a capital reserve and wins approval for its 2027 work plan and budget, a second step in the same thread that began with the Rp 1 trillion ADHI guarantee. PGE and PLN sign a 45 MW geothermal power purchase agreement across Lampung and North Sulawesi, continuing the pattern of small, paired, readily financeable offtake. OpenAI publishes how safety cases gate training runs, and The Information reports Anthropic's desktop app collected user data in a test aimed at detecting Claude reselling, which recasts model misuse as an internal controls problem for resellers. Google DeepMind's Gemini cryptanalysis safeguards show frontier labs are productizing defensive capability rather than only publishing policy. This edition leans on Indonesian primary and financial press with two clear sourcing gaps noted below.",
+  "signals": [
+    {
+      "rank": 1,
+      "domain": "corporate",
+      "themeKey": "danantara-bumn-karya-restructuring",
+      "entities": [
+        "Danantara",
+        "ADHI",
+        "Tempo",
+        "Bisnis"
+      ],
+      "headline": "Danantara reserves 20% of profit as capital and secures 2027 budget approval",
+      "whatChanged": "Danantara will set aside 20 percent of its profit as a capital reserve, according to Tempo and Bisnis, and its 2027 work plan and budget were approved by the government, detikFinance reported on 28 December. The reserve follows the earlier Rp 1 trillion debt guarantee it extended to ADHI.",
+      "whyItMatters": "A sovereign fund that begins holding a declared profit reserve is building the balance sheet it needs to backstop subordinate BUMN debt, so it becomes the de facto holder of creditor risk across the group. This continues the danantara-bumn-karya-restructuring thread that started with the ADHI guarantee. The accumulation now implies Danantara can support more than one restructuring at a time, and the test shifts from whether it will take risk to how it prices it.",
+      "secondOrder": "If Danantara's reserve becomes the recapitalization source for BUMN, lenders stop underwriting individual entities and start underwriting the fund's willingness to supply equity. Capital flows to whichever BUMN the fund prioritizes, so the creditworthiness of an unassisted BUMN deteriorates even when its operations have not changed.",
+      "action": "Ask Danantara how the reserve is structured (retained earnings, subordinated instrument, or paid-in capital), whether it carries a target size, and whether it is earmarked for any BUMN distressed facility before year-end.",
+      "strength": "material",
+      "sourceUrls": [
+        "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQjdEbEM2WnlEa0ZzMGpoMHJNbDVhcDQwaG1Jd3RndS12Y2VkRHFsUmZ3MVJ5SHpGLWFsMl84SGxMV2lIWkxxVzV5Yzg5U2VXY3VjUC00NGtPcVQ3Z0xKRDY3R2dhWkZqbUhfQ2RfLThOdnFmWjVtRGVPYWZpQXAzZFI4aUo3MnRDMVI0R0FVbFBXdw?oc=5",
+        "https://finance.detik.com/berita-ekonomi-bisnis/d-8817535/danantara-kantongi-restu-rencana-kerja-anggaran-tahun-depan",
+        "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWlZ4OEtla21abzVjN3BVMmQ5YUxFaW9DQTdsQU1JWmVJc0ZWQ0YzZFFSZXlBWWxLS25iUmpqUUtWTUptM0lQeGJHMndkbDBqWEFtVXFRUVcwQWxTVzFyV0tkSGdoU1lvX2xLX2RSWlRvRjZfY1VtYlZzX0M5SmhpUXc2aE1Zc0R4bWRhcEYySGdLdVFpaTRwQzhoRHkyM0pPX3BFOWpMSQ?oc=5"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 3,
+        "hasPrimary": false
+      },
+      "trend": {
+        "themeKey": "danantara-bumn-karya-restructuring",
+        "status": "structural",
+        "occurrences": 10,
+        "firstSeen": "2026-12-20",
+        "spanDays": 9
+      }
+    },
+    {
+      "rank": 2,
+      "domain": "energy",
+      "themeKey": "indonesia-geothermal-concession-reform",
+      "entities": [
+        "Pertamina Geothermal Energy",
+        "PLN",
+        "Kompas",
+        "ANTARA"
+      ],
+      "headline": "PGE and PLN sign 45 MW geothermal power purchase agreement in Lampung and North Sulawesi",
+      "whatChanged": "Pertamina Geothermal Energy and PLN signed a 45 MW geothermal power purchase agreement for two binary units in Lampung and North Sulawesi, reported by Kompas, ANTARA, and Bisnis on 28 December. The units monetize residual steam heat from existing PLN geothermal plants rather than developing new fields.",
+      "whyItMatters": "This continues the indonesia-geothermal-concession-reform thread, where PGE targets 1.8 GW by 2033 and is taking its power business beyond conventional fields. Two small binary units with an existing operator as offtaker are the lowest-friction step available: the resource is already proven, and the permitting burden is small. The accumulation now implies PGE is scaling capacity in increments that each clear investment review, not through headline projects.",
+      "secondOrder": "Binary units turn existing geothermal plants into incremental capacity without new exploration, so their output costs the least and should be dispatched first. That changes the merit order for new geothermal and gives PLN a cheaper build option than new-field generation, which will pressure the terms offered for exploration-stage concessions.",
+      "action": "Ask PGE how many of the existing planted capacities it intends to convert with binary units by 2029, and whether remaining steam heat is being allocated to new PPA or sold internally. Both answers determine whether 45 MW is the trickle or the first tranche of the 1.8 GW target.",
+      "strength": "material",
+      "sourceUrls": [
+        "https://news.google.com/rss/articles/CBMitgFBVV95cUxPM2Y5ejRyd2I5V2sxY1ByekRCejdIWUVZVTVSVVd3Tkk2anFzVUd3QXJNM2FFbmQxVG9RN3ZuZnRFN3pjVHg0NkNrbEtJX2JhVTZiRTZVZGZaSHVXdmdUa2lDQXdFaG00dVVvdmhsbHZCdERkU2FxVklvOGZTdTlfRG5ZZHMyei1USi05NVppSWlwdFNDUmNNR3JRcmlSY25hcTNMZE5xc19yYXdjN0E0d2s0a0czdw?oc=5",
+        "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSWFXOEloZDFSci10dDBfR09uWV9ERWJYUHY4MklOSEJ1b2YzSzVoanRLblV6Ti1NWjRMZkhaNXBoSzh0V19NaUJQOFBIOUhodW1qYmxta3Z2RERCclBQSDVYV0ZFVUtpY3BjVEJrQWVfTHVEWVNDNnE0SmpFM0JQd005SmZ6ZU9aMUozam84b21BVEdmaTBGOW5rekhjTDZnNHRlNUQ2UWfSAaABQVVfeXFMT3NkclZDb1Ftb0FsMkFwVGdqRldvU1o4b1Y0WXZMZUxuRTM2ZE1WZWRYNl9zWHdYX3dvOF9RMUJUZWtjOXlCblR2aVh2UXFCa2w1MENJM3Y2ZlZhb3FhWFQxN3Y4ZHFaNTBQYVB0bDhqY0NtM2xHR3RjSm9wYjBDQl9ROXBIY3pmcm1mdXh0a0dFc3J4YlFEdkVnMzV4VmFYZA?oc=5",
+        "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYzdLYW1iVFNqNjNkVUx0Zm1ab0R3NUZzdHBDWXJPRURNNjNGMWNRUkJ0a0JkdlZpbXhsSzBkcGlOT1lRVDNrVGFGaXRvTVBDUWIxSk5yNGoyd2tqbV9CNjBreEdranZVaExKVHhfZWRISElEbXdIVlZwNi1WUXVkd0c3R1d2VVQwMk9tYkZqQ2ltYWprT0UyZzFJU2VNRW5pdjVEbHBYUlZXT2dyeWdpbTJYS1RRem5FdEFUT0VNRUNWVjgt?oc=5",
+        "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWXBRWVVVWHMzS1JIVElxbnlhOFhOdTFYckZhaWdza0psazFheGFjWU9EdEtvWjVyTjFpS0NfckRDOWhyWHFjNE1HQUJHd0tObFRNcktaQl9aR1ZPT0RVdWR5ZkJORDZBa2VYQXluUkdvVDgxdUJacTZ6dmpqSlBsU3NES1k1OUtrOXc3bEotWnU0akxLNDlLWklGX1NWNkdiakJ3N1l4MNIBqgFBVV95cUxPWGVQOGdFeHdteTREc3l2eW5ZMWJpNFdDbkp1Y3pGR3Q0LTlHWFZnNXIyZmdtWmVIc1k3NUI1amhUVTVRdmJNclpQUUpRcC1sY2NuMDdRN3NJUWJKZ212SHVobFZVOGtVRlgyLUd0MVFHeURMUzBGRDVyajhPUXA1Q2d5UjZFRFV3VUVqTHNJRDAwRklLUlYyNXF2aXZTQnZlZW5ZVDdKUzNIdw?oc=5"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 4,
+        "hasPrimary": false
+      },
+      "trend": {
+        "themeKey": "indonesia-geothermal-concession-reform",
+        "status": "structural",
+        "occurrences": 8,
+        "firstSeen": "2026-12-20",
+        "spanDays": 9
+      }
+    },
+    {
+      "rank": 3,
+      "domain": "ai",
+      "themeKey": "ai-model-safety-frontier",
+      "entities": [
+        "OpenAI",
+        "Anthropic",
+        "Claude",
+        "The Information",
+        "Bloomberg"
+      ],
+      "headline": "OpenAI details safety cases as a gate on training, and Anthropic's desktop app collected user data in resale test",
+      "whatChanged": "OpenAI published an update stating it uses safety cases to decide whether to start or pause a training run, assessing alignment, containment, and monitoring. Separately, The Information reported on 28 December that Anthropic's desktop app collected user data in a test designed to prevent Claude reselling, and Bloomberg reported on 29 December that Anthropic faces greater scrutiny in the year ahead on sales and safety.",
+      "whyItMatters": "This is the second consecutive day on the ai-model-safety-frontier thread: yesterday OpenAI's safety case process and Altman's proposed federal AI safety agency, today the training-gate detail and Anthropic's enforcement mechanism. Two labs now tie training decisions to documented evaluations, which turns safety from a marketing claim into a process that can be audited and disclosed.",
+      "secondOrder": "Once safety cases gate training runs, capacity expansion depends on passing evaluations, so compute allocation within a lab becomes contingent on internal audit results. The 2027 calendar for frontier models could shift for reasons independent of chip supply, and buyers of frontier compute cannot assume published timelines hold.",
+      "action": "Ask any lab under evaluation whether safety cases are published, who signs off on them, and what concrete behavior stopped or paused a training run in the past year. A specific example tests whether the mechanism has teeth.",
+      "strength": "material",
+      "sourceUrls": [
+        "https://openai.com/index/openai-safety-cases-update",
+        "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSzhxdUN0TlRndDlvemtES2RYYlZ3MjVhbF9HLTBDVXpuZEpvV0VONjRiajFub0YwdVlfNlQyWEhDc1RPV0NLeWhtdm5DbDhzcE1tcUJVUThJeGxRYXNpLXJETU5fdDRuY2RmTUNOUTdzRUdVSXIwRDB0RGxmRV9oSV9hVnhvQVBrOVFoTkphX2RPdW9iRGtwQng0V29pR19YZEQ0RUViWFJJMnN4N0FqZWp3?oc=5",
+        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOU20yTl9yUm5ERy00SU5ULXB0QktVaDliaTZjRU1ORmhGeV9qTXM4TWFBV21HeF95R0RhQ0FMa3JFV181NmRhVU9DNWJUZkxTd1JPN3lIc01vbFlLSmFrMHpWNWVVSTFWLWpsYVhMRjlIcTNxWnRjaEJXYTJGOUctRzQ2TG5mcm1RRlRTcGJ5Y0M5Rmw4WFVxSGVUdnFYb2JnSzBSU1JudThGOHZWbmN4a1QxUnZVclRp?oc=5"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 3,
+        "hasPrimary": true
+      },
+      "trend": {
+        "themeKey": "ai-model-safety-frontier",
+        "status": "structural",
+        "occurrences": 10,
+        "firstSeen": "2026-12-20",
+        "spanDays": 9
+      }
+    },
+    {
+      "rank": 4,
+      "domain": "ai",
+      "themeKey": "ai-agent-security-controls",
+      "entities": [
+        "Google DeepMind",
+        "Gemini",
+        "AI agents"
+      ],
+      "headline": "Google DeepMind publishes cryptanalysis safeguards for Gemini and security oversight for AI agents",
+      "whatChanged": "Google DeepMind published dedicated cryptanalysis safeguards for Gemini on 27 December and an early assessment of its built-in security oversight agent for AI agents on 22 December. The releases cover cryptographic reasoning safeguards and runtime oversight of autonomous agents.",
+      "whyItMatters": "Frontier labs are productizing defensive capability alongside model capabilities, adding per-model safety documentation for cryptographic and agentic use. This is the operator-control layer rather than the training-gate layer covered under ai-model-safety-frontier, so safety is becoming a product feature exposed through the API.",
+      "secondOrder": "If security oversight reports are exposed through the API, agent deployment becomes an observability problem: integrators can show evidence of control to auditors. That could shorten enterprise procurement cycles for autonomous agents, and it gives Google DeepMind a differentiator against labs that still publish safety policy documents without runtime instrumentation.",
+      "action": "Ask whether the oversight agent's logs or assessments are available to enterprise customers and what the false-negative rate is on unsafe agent action. A disclosed rate is the difference between an audit record and a claim.",
+      "strength": "emerging",
+      "sourceUrls": [
+        "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+        "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 1,
+        "hasPrimary": true
+      },
+      "trend": {
+        "themeKey": "ai-agent-security-controls",
+        "status": "new",
+        "occurrences": 1,
+        "firstSeen": "2026-12-29",
+        "spanDays": 0
+      }
+    },
+    {
+      "rank": 5,
+      "domain": "ai",
+      "themeKey": "ai-datacenter-project-finance",
+      "entities": [
+        "Anthropic",
+        "Claude",
+        "The Information",
+        "Fluidstack",
+        "Son"
+      ],
+      "headline": "Anthropic tests client-side detection of Claude reselling, and Fluidstack's data-centre build-out is described as messy",
+      "whatChanged": "The Information reported on 28 December that Anthropic's desktop app collected user data in a test aimed at preventing Claude reselling. On the same day it published a report describing Fluidstack's race to build AI data centres as messy, with the earlier thread noting record AI debt insurance costs and Son's data-centre plans disrupted by an IPO delay.",
+      "whyItMatters": "This continues the ai-datacenter-project-finance theme, which has run since 20 December and is now structural rather than a single event. Two different failure modes show up at once: reselling breaks the model's pricing and entitlement assumptions, while messy third-party construction tests the build schedule that project finance assumptions rest on. Assets booked as contracted revenue are being asked to prove they are controlled and on time.",
+      "secondOrder": "If labs cannot reliably prevent reselling, the access tier they sell becomes a low-margin commodity and gross margin per API call falls for everyone. If third-party builders miss schedules, the guaranteed contracts in data-centre finance understate the revenue shortfall during the lag, and lenders discover the gap before equity does.",
+      "action": "For each data-centre or AI-infrastructure proposal, ask the operator how it prevents reselling and how it enforces that technically, then ask the builder for the penalty structure on the current critical path. Both answers belong in credit review.",
+      "strength": "emerging",
+      "sourceUrls": [
+        "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSzhxdUN0TlRndDlvemtES2RYYlZ3MjVhbF9HLTBDVXpuZEpvV0VONjRiajFub0YwdVlfNlQyWEhDc1RPV0NLeWhtdm5DbDhzcE1tcUJVUThJeGxRYXNpLXJETU5fdDRuY2RmTUNOUTdzRUdVSXIwRDB0RGxmRV9oSV9hVnhvQVBrOVFoTkphX2RPdW9iRGtwQng0V29pR19YZEQ0RUViWFJJMnN4N0FqZWp3?oc=5",
+        "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOWFDQmQxZUphMjlYRWhWRXoxd1dQT2hlRkhfOU1BQU1Ycmp4ZGotVmVkLTVEYTVEUXcwekpaV3NGWmlUQWV3a0NpbEI2TVRidGVGREJXdnNJc3NvYlc0ZFJxWEMzZ0w4U0puUXBVZEJVQS1NVElwOEZDaVEyMWV2Q184T1ZEYjE3bUdfSA?oc=5"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 1,
+        "hasPrimary": false
+      },
+      "trend": {
+        "themeKey": "ai-datacenter-project-finance",
+        "status": "structural",
+        "occurrences": 6,
+        "firstSeen": "2026-12-20",
+        "spanDays": 9
+      }
+    }
+  ],
+  "watchNext": [
+    {
+      "item": "Danantara's 2027 budget approval triggers disclosure of the ADHI guarantee and any second distressed BUMN facility",
+      "dueDate": "2027-01-15"
+    },
+    {
+      "item": "PGE-PLN binary unit construction schedule and the next residual-steam PPA announcement",
+      "dueDate": "2027-03-31"
+    },
+    {
+      "item": "Whether OpenAI or Anthropic publishes a safety case or the criteria used to pause a training run",
+      "dueDate": "2027-02-15"
+    },
+    {
+      "item": "Fluidstack delivery milestones versus contracted data-centre finance terms",
+      "dueDate": "2027-02-28"
+    },
+    {
+      "item": "Google DeepMind confirms enterprise access to security oversight agent logs",
+      "dueDate": "2027-01-31"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "publisher": "Google DeepMind",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "tier": 1,
+      "primary": true,
+      "publishedAt": "2026-12-27T14:50:31.000Z"
+    },
+    {
+      "title": "Bringing real-time security oversight to AI agents",
+      "publisher": "Google DeepMind",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "tier": 1,
+      "primary": true,
+      "publishedAt": "2026-12-22T14:02:46.000Z"
+    },
+    {
+      "title": "Danantara Bentuk Cadangan Modal 20 Persen dari Laba",
+      "publisher": "Tempo.co",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQjdEbEM2WnlEa0ZzMGpoMHJNbDVhcDQwaG1Jd3RndS12Y2VkRHFsUmZ3MVJ5SHpGLWFsMl84SGxMV2lIWkxxVzV5Yzg5U2VXY3VjUC00NGtPcVQ3Z0xKRDY3R2dhWkZqbUhfQ2RfLThOdnFmWjVtRGVPYWZpQXAzZFI4aUo3MnRDMVI0R0FVbFBXdw?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-28T23:30:00.000Z"
+    },
+    {
+      "title": "PGEO dan PLN Monetisasi Panas Sisa PLTP, Siapkan Pembangkit 45 MW",
+      "publisher": "Bisnis.com",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPM2Y5ejRyd2I5V2sxY1ByekRCejdIWUVZVTVSVVd3Tkk2anFzVUd3QXJNM2FFbmQxVG9RN3ZuZnRFN3pjVHg0NkNrbEtJX2JhVTZiRTZVZGZaSHVXdmdUa2lDQXdFaG00dVVvdmhsbHZCdERkU2FxVklvOGZTdTlfRG5ZZHMyei1USi05NVppSWlwdFNDUmNNR3JRcmlSY25hcTNMZE5xc19yYXdjN0E0d2s0a0czdw?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-28T08:52:28.000Z"
+    },
+    {
+      "title": "Anthropic Faces Greater Scrutiny in Year Ahead on Sales, Safety",
+      "publisher": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOU20yTl9yUm5ERy00SU5ULXB0QktVaDliaTZjRU1ORmhGeV9qTXM4TWFBV21HeF95R0RhQ0FMa3JFV181NmRhVU9DNWJUZkxTd1JPN3lIc01vbFlLSmFrMHpWNWVVSTFWLWpsYVhMRjlIcTNxWnRjaEJXYTJGOUctRzQ2TG5mcm1RRlRTcGJ5Y0M5Rmw4WFVxSGVUdnFYb2JnSzBSU1JudThGOHZWbmN4a1QxUnZVclRp?oc=5",
+      "tier": 2,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-29T00:04:08.000Z"
+    },
+    {
+      "title": "Danantara Kantongi Restu Rencana Kerja &amp; Anggaran Tahun Depan",
+      "publisher": "detikFinance",
+      "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8817535/danantara-kantongi-restu-rencana-kerja-anggaran-tahun-depan",
+      "tier": 2,
+      "primary": false,
+      "publishedAt": "2026-12-28T15:00:00.000Z"
+    },
+    {
+      "title": "Fluidstack’s Messy Race to Build AI Data Centers",
+      "publisher": "The Information",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOWFDQmQxZUphMjlYRWhWRXoxd1dQT2hlRkhfOU1BQU1Ycmp4ZGotVmVkLTVEYTVEUXcwekpaV3NGWmlUQWV3a0NpbEI2TVRidGVGREJXdnNJc3NvYlc0ZFJxWEMzZ0w4U0puUXBVZEJVQS1NVElwOEZDaVEyMWV2Q184T1ZEYjE3bUdfSA?oc=5",
+      "tier": 2,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-28T14:00:00.000Z"
+    },
+    {
+      "title": "Pertamina Geothermal (PGEO) dan PLN Teken PJBL Listrik Panas Bumi 45 MW",
+      "publisher": "kontan.co.id",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSWFXOEloZDFSci10dDBfR09uWV9ERWJYUHY4MklOSEJ1b2YzSzVoanRLblV6Ti1NWjRMZkhaNXBoSzh0V19NaUJQOFBIOUhodW1qYmxta3Z2RERCclBQSDVYV0ZFVUtpY3BjVEJrQWVfTHVEWVNDNnE0SmpFM0JQd005SmZ6ZU9aMUozam84b21BVEdmaTBGOW5rekhjTDZnNHRlNUQ2UWfSAaABQVVfeXFMT3NkclZDb1Ftb0FsMkFwVGdqRldvU1o4b1Y0WXZMZUxuRTM2ZE1WZWRYNl9zWHdYX3dvOF9RMUJUZWtjOXlCblR2aVh2UXFCa2w1MENJM3Y2ZlZhb3FhWFQxN3Y4ZHFaNTBQYVB0bDhqY0NtM2xHR3RjSm9wYjBDQl9ROXBIY3pmcm1mdXh0a0dFc3J4YlFEdkVnMzV4VmFYZA?oc=5",
+      "tier": 2,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-28T08:22:11.000Z"
+    },
+    {
+      "title": "Anthropic Desktop App Collected User Data In Test To Prevent Claude Reselling",
+      "publisher": "The Information",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSzhxdUN0TlRndDlvemtES2RYYlZ3MjVhbF9HLTBDVXpuZEpvV0VONjRiajFub0YwdVlfNlQyWEhDc1RPV0NLeWhtdm5DbDhzcE1tcUJVUThJeGxRYXNpLXJETU5fdDRuY2RmTUNOUTdzRUdVSXIwRDB0RGxmRV9oSV9hVnhvQVBrOVFoTkphX2RPdW9iRGtwQng0V29pR19YZEQ0RUViWFJJMnN4N0FqZWp3?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-28T22:59:00.000Z"
+    },
+    {
+      "title": "Danantara Bakal Sisihkan 20% Laba untuk Cadangan Modal - Bisnis.com",
+      "publisher": "Bisnis.com - Ekonomi",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWlZ4OEtla21abzVjN3BVMmQ5YUxFaW9DQTdsQU1JWmVJc0ZWQ0YzZFFSZXlBWWxLS25iUmpqUUtWTUptM0lQeGJHMndkbDBqWEFtVXFRUVcwQWxTVzFyV0tkSGdoU1lvX2xLX2RSWlRvRjZfY1VtYlZzX0M5SmhpUXc2aE1Zc0R4bWRhcEYySGdLdVFpaTRwQzhoRHkyM0pPX3BFOWpMSQ?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-28T22:23:48.000Z"
+    },
+    {
+      "title": "PGE dan PLN Garap Pembangkit Panas Bumi 45 MW di Lampung dan Sulawesi Utara",
+      "publisher": "Kompas.com",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYzdLYW1iVFNqNjNkVUx0Zm1ab0R3NUZzdHBDWXJPRURNNjNGMWNRUkJ0a0JkdlZpbXhsSzBkcGlOT1lRVDNrVGFGaXRvTVBDUWIxSk5yNGoyd2tqbV9CNjBreEdranZVaExKVHhfZWRISElEbXdIVlZwNi1WUXVkd0c3R1d2VVQwMk9tYkZqQ2ltYWprT0UyZzFJU2VNRW5pdjVEbHBYUlZXT2dyeWdpbTJYS1RRem5FdEFUT0VNRUNWVjgt?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-28T07:11:00.000Z"
+    },
+    {
+      "title": "PGE-PLN siapkan dua pembangkit binary berkapasitas total 45 MW",
+      "publisher": "ANTARA News",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWXBRWVVVWHMzS1JIVElxbnlhOFhOdTFYckZhaWdza0psazFheGFjWU9EdEtvWjVyTjFpS0NfckRDOWhyWHFjNE1HQUJHd0tObFRNcktaQl9aR1ZPT0RVdWR5ZkJORDZBa2VYQXluUkdvVDgxdUJacTZ6dmpqSlBsU3NES1k1OUtrOXc3bEotWnU0akxLNDlLWklGX1NWNkdiakJ3N1l4MNIBqgFBVV95cUxPWGVQOGdFeHdteTREc3l2eW5ZMWJpNFdDbkp1Y3pGR3Q0LTlHWFZnNXIyZmdtWmVIc1k3NUI1amhUVTVRdmJNclpQUUpRcC1sY2NuMDdRN3NJUWJKZ212SHVobFZVOGtVRlgyLUd0MVFHeURMUzBGRDVyajhPUXA1Q2d5UjZFRFV3VUVqTHNJRDAwRklLUlYyNXF2aXZTQnZlZW5ZVDdKUzNIdw?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-28T06:44:40.000Z"
+    },
+    {
+      "title": "An update on OpenAI’s approach to safety cases",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "tier": 1,
+      "primary": true,
+      "publishedAt": "2026-12-22T12:00:00.000Z"
+    }
+  ],
+  "trends": [
+    {
+      "themeKey": "ai-model-safety-frontier",
+      "theme": "Altman usulkan lembaga federal baru untuk keselamatan AI, OpenAI perbarui safety cases",
+      "occurrences": 9,
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-28",
+      "status": "structural",
+      "domain": "ai"
+    },
+    {
+      "themeKey": "danantara-bumn-karya-restructuring",
+      "theme": "Danantara memberi jaminan utang bank Rp 1 triliun kepada ADHI",
+      "occurrences": 9,
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-28",
+      "status": "structural",
+      "domain": "corporate"
+    },
+    {
+      "themeKey": "pln-grid-investment",
+      "theme": "PLN proyeksi beban puncak listrik 41,7 GW pada 1 Januari 2027",
+      "occurrences": 8,
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-28",
+      "status": "structural",
+      "domain": "energy"
+    },
+    {
+      "themeKey": "indonesia-geothermal-concession-reform",
+      "theme": "PGE bidik 1,8 GW panas bumi pada 2033 dan keluar dari bisnis listrik saja",
+      "occurrences": 7,
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-28",
+      "status": "structural",
+      "domain": "energy"
+    },
+    {
+      "themeKey": "pln-transmisi-investasi",
+      "theme": "PLN menandatangani 18 kontrak infrastruktur listrik, eksekusi RUPTL mulai diuji",
+      "occurrences": 6,
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-27",
+      "status": "structural",
+      "domain": "energy"
+    }
+  ],
+  "meta": {
+    "tierCounts": {
+      "1": 15,
+      "2": 14,
+      "3": 9
+    },
+    "candidateCount": 412,
+    "poolSize": 110,
+    "generatedAt": "2026-12-29T01:00:58.148Z",
+    "engineVersion": "2.1.0",
+    "model": "deepseek-deepseek-chat"
+  }
+}

@@ -1,0 +1,370 @@
+{
+  "slug": "2026-12-29",
+  "date": "2026-12-29",
+  "lang": "id",
+  "title": "Danantara Umumkan Cadangan Modal 20% Laba, PLN Teken PPA Panas Bumi, Open Safety Cases Diperluas",
+  "dek": "Tiga benang struktural yang sudah sebulan berjalan bersinggungan hari ini: kapasitas fiskal Danantara, monetisasi aset panas bumi PLN, dan pengawasan keselamatan model frontier.",
+  "domains": [
+    "corporate",
+    "ai",
+    "energy"
+  ],
+  "summary": "Danantara memutuskan menyisihkan 20% laba sebagai cadangan modal, keputusan tata kelola pertama yang mengikat setelah restrukturisasi BUMN berjalan sebulan. PGE dan PLN menandatangani PPA listrik panas bumi 45 MW dari panas sisa PLTP sekaligus menambah kapasitas angin dan uap di Sulsel, menandai pergeseran dari transaksi penjualan listrik ke utilitas limbah panas. IEA memperkirakan konsumsi batu bara industri nikel Indonesia mencapai 105 juta ton pada 2031 dengan 97% smelter bergantung PLTU captive, angka yang memperlihatkan beban dasar sistem yang tidak masuk proyeksi beban puncak PLN. Di sisi AI, Anthropic menghadapi pengawasan penjualan dan keselamatan yang meningkat pada 2027 setelah aplikasi desktopnya terbukti mengumpulkan data pengguna dalam satu pengujian, dan OpenAI memperluas safety cases sebagai instrumen operasional untuk memulai atau menghentikan training run. Kelimanya menunjukkan pembiayaan, pasokan listrik, dan tata kelola model sedang dikunci lewat kontrak dan kewajiban, bukan lewat pengumuman kapasitas.",
+  "signals": [
+    {
+      "rank": 1,
+      "domain": "corporate",
+      "themeKey": "danantara-bumn-karya-restructuring",
+      "entities": [
+        "Danantara",
+        "BPI Danantara",
+        "ADHI",
+        "Tempo.co",
+        "Bisnis.com"
+      ],
+      "headline": "Danantara bentuk cadangan modal 20% dari laba tahunan",
+      "whatChanged": "Danantara memutuskan menyisihkan 20% laba sebagai cadangan modal, dilaporkan Tempo.co dan Bisnis.com pada 28 Desember 2026. Rencana kerja dan anggaran BPI Danantara untuk 2027 juga telah disetujui pemerintah, menurut laporan detikFinance hari yang sama.",
+      "whyItMatters": "Cadangan modal dari laba internal mengubah cara Danantara menanggung risiko: jaminan utang ke anak usaha seperti yang diberikan ke ADHI tidak lagi bergantung pada dukungan APBN, melainkan pada hasil usaha portofolio sendiri. Rasio 20% menetapkan pengurangan dividen ke negara sebagai harga keamanan neraca.",
+      "secondOrder": "Bila cadangan itu dipakai untuk meng-cover kewajiban anak usaha yang gagal bayar, pemerintah kehilangan penerimaan dividen pada saat fiskal sudah menanggung subsidi energi yang dihitung ulang Kementerian Keuangan. Pembenaran kapitalisasi BUMN juga berbalik: emiten yang masuk portofolio akan dievaluasi atas dividen yang ditahan, bukan atas setoran kas ke negara.",
+      "action": "Minta rincian kebijakan dividen portofolio Danantara 2027 dan uji apakah 20% itu dihitung dari laba konsolidasi atau laba masing-masing BUMN; keduanya menghasilkan kapasitas penjaminan yang berbeda.",
+      "strength": "material",
+      "sourceUrls": [
+        "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQjdEbEM2WnlEa0ZzMGpoMHJNbDVhcDQwaG1Jd3RndS12Y2VkRHFsUmZ3MVJ5SHpGLWFsMl84SGxMV2lIWkxxVzV5Yzg5U2VXY3VjUC00NGtPcVQ3Z0xKRDY3R2dhWkZqbUhfQ2RfLThOdnFmWjVtRGVPYWZpQXAzZFI4aUo3MnRDMVI0R0FVbFBXdw?oc=5",
+        "https://finance.detik.com/berita-ekonomi-bisnis/d-8817535/danantara-kantongi-restu-rencana-kerja-anggaran-tahun-depan",
+        "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWlZ4OEtla21abzVjN3BVMmQ5YUxFaW9DQTdsQU1JWmVJc0ZWQ0YzZFFSZXlBWWxLS25iUmpqUUtWTUptM0lQeGJHMndkbDBqWEFtVXFRUVcwQWxTVzFyV0tkSGdoU1lvX2xLX2RSWlRvRjZfY1VtYlZzX0M5SmhpUXc2aE1Zc0R4bWRhcEYySGdLdVFpaTRwQzhoRHkyM0pPX3BFOWpMSQ?oc=5"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 3,
+        "hasPrimary": false
+      },
+      "trend": {
+        "themeKey": "danantara-bumn-karya-restructuring",
+        "status": "structural",
+        "occurrences": 10,
+        "firstSeen": "2026-12-20",
+        "spanDays": 9
+      }
+    },
+    {
+      "rank": 2,
+      "domain": "ai",
+      "themeKey": "ai-model-safety-frontier",
+      "entities": [
+        "Anthropic",
+        "Claude",
+        "The Information",
+        "Bloomberg.com"
+      ],
+      "headline": "Anthropic masuk tahun pengawasan lebih ketat sambil terbuka soal pengumpulan data pengguna",
+      "whatChanged": "The Information melaporkan aplikasi desktop Anthropic mengumpulkan data pengguna dalam satu pengujian untuk mencegah penjualan kembali akses Claude (28 Desember 2026). Bloomberg.com melaporkan Anthropic menghadapi pengawasan yang lebih besar pada 2027 atas penjualan dan keselamatan (29 Desember 2026).",
+      "whyItMatters": "Dua laporan ini menggeser titik audit model frontier dari kartu keselamatan rilis ke mekanisme deteksi penyalahgunaan dan praktik pengumpulan data aplikasi klien. Pengawas mendapat dua permukaan baru untuk diperiksa sebelum regulator merilis aturan sendiri.",
+      "secondOrder": "Penegakan berbasis penyalahgunaan mendorong lab untuk menempatkan sensor di klien, dan itu mengubah kontrak enterprise: pelanggan korporat harus menilai apakah telemetri anti-resale sesuai perjanjian pengolahan data mereka. Pembelian Claude for enterprise menjadi keputusan hukum, bukan hanya keputusan produk.",
+      "action": "Minta salinan kebijakan telemetri aplikasi desktop Claude dan bandingkan dengan persyaratan pemrosesan data di kontrak enterprise yang sedang dinegosiasikan; tanyakan apakah uji anti-resale sudah dihentikan atau menjadi fitur permanen.",
+      "strength": "emerging",
+      "sourceUrls": [
+        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOU20yTl9yUm5ERy00SU5ULXB0QktVaDliaTZjRU1ORmhGeV9qTXM4TWFBV21HeF95R0RhQ0FMa3JFV181NmRhVU9DNWJUZkxTd1JPN3lIc01vbFlLSmFrMHpWNWVVSTFWLWpsYVhMRjlIcTNxWnRjaEJXYTJGOUctRzQ2TG5mcm1RRlRTcGJ5Y0M5Rmw4WFVxSGVUdnFYb2JnSzBSU1JudThGOHZWbmN4a1QxUnZVclRp?oc=5",
+        "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSzhxdUN0TlRndDlvemtES2RYYlZ3MjVhbF9HLTBDVXpuZEpvV0VONjRiajFub0YwdVlfNlQyWEhDc1RPV0NLeWhtdm5DbDhzcE1tcUJVUThJeGxRYXNpLXJETU5fdDRuY2RmTUNOUTdzRUdVSXIwRDB0RGxmRV9oSV9hVnhvQVBrOVFoTkphX2RPdW9iRGtwQng0V29pR19YZEQ0RUViWFJJMnN4N0FqZWp3?oc=5"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 2,
+        "hasPrimary": false
+      },
+      "trend": {
+        "themeKey": "ai-model-safety-frontier",
+        "status": "structural",
+        "occurrences": 10,
+        "firstSeen": "2026-12-20",
+        "spanDays": 9
+      }
+    },
+    {
+      "rank": 3,
+      "domain": "energy",
+      "themeKey": "indonesia-geothermal-concession-reform",
+      "entities": [
+        "Pertamina Geothermal Energy",
+        "PGE",
+        "PLN",
+        "Lampung",
+        "Sulawesi Utara"
+      ],
+      "headline": "PGE dan PLN tanda tangani PPA 45 MW dari panas sisa PLTP di Lampung dan Sulawesi Utara",
+      "whatChanged": "Pertamina Geothermal Energy dan PLN menandatangani perjanjian jual beli listrik untuk dua pembangkit binary berkapasitas total 45 MW, di Lampung dan Sulawesi Utara, dengan memonetisasi panas sisa PLTP. Diberitakan Bisnis.com, kontan.co.id, Kompas.com, dan ANTARA News pada 28 Desember 2026.",
+      "whyItMatters": "Sumber daya ini tidak membutuhkan pengeboran sumur baru, hanya unit binary di atas fluida buangan, sehingga biaya per MW dan waktu konstruksinya lebih rendah dari proyek panas bumi greenfield. PGE mulai menghasilkan listrik dari panas yang sebelumnya dibuang, sejalan dengan strateginya keluar dari bisnis listrik saja.",
+      "secondOrder": "Bila binary unit berulang di semua PLTP eksisting, kapasitas tambahan datang tanpa risiko eksplorasi, sehingga penambahan kapasitas panas bumi Indonesia menjadi masalah kecepatan persetujuan dan pembelian, bukan masalah cadangan. Ini menekan utilitas untuk memutuskan seberapa banyak output binary masuk ke RUPTL, dan pembuat kebijakan perlu menetapkan tarif tersendiri untuk listrik dari limbah panas.",
+      "action": "Petakan seluruh PLTP PGE yang beroperasi dan hitung kapasitas binary teoritisnya; ajukan pertanyaan apakah tarif limbah panas akan diatur terpisah dalam RUPTL 2027.",
+      "strength": "material",
+      "sourceUrls": [
+        "https://news.google.com/rss/articles/CBMitgFBVV95cUxPM2Y5ejRyd2I5V2sxY1ByekRCejdIWUVZVTVSVVd3Tkk2anFzVUd3QXJNM2FFbmQxVG9RN3ZuZnRFN3pjVHg0NkNrbEtJX2JhVTZiRTZVZGZaSHVXdmdUa2lDQXdFaG00dVVvdmhsbHZCdERkU2FxVklvOGZTdTlfRG5ZZHMyei1USi05NVppSWlwdFNDUmNNR3JRcmlSY25hcTNMZE5xc19yYXdjN0E0d2s0a0czdw?oc=5",
+        "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSWFXOEloZDFSci10dDBfR09uWV9ERWJYUHY4MklOSEJ1b2YzSzVoanRLblV6Ti1NWjRMZkhaNXBoSzh0V19NaUJQOFBIOUhodW1qYmxta3Z2RERCclBQSDVYV0ZFVUtpY3BjVEJrQWVfTHVEWVNDNnE0SmpFM0JQd005SmZ6ZU9aMUozam84b21BVEdmaTBGOW5rekhjTDZnNHRlNUQ2UWfSAaABQVVfeXFMT3NkclZDb1Ftb0FsMkFwVGdqRldvU1o4b1Y0WXZMZUxuRTM2ZE1WZWRYNl9zWHdYX3dvOF9RMUJUZWtjOXlCblR2aVh2UXFCa2w1MENJM3Y2ZlZhb3FhWFQxN3Y4ZHFaNTBQYVB0bDhqY0NtM2xHR3RjSm9wYjBDQl9ROXBIY3pmcm1mdXh0a0dFc3J4YlFEdkVnMzV4VmFYZA?oc=5",
+        "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYzdLYW1iVFNqNjNkVUx0Zm1ab0R3NUZzdHBDWXJPRURNNjNGMWNRUkJ0a0JkdlZpbXhsSzBkcGlOT1lRVDNrVGFGaXRvTVBDUWIxSk5yNGoyd2tqbV9CNjBreEdranZVaExKVHhfZWRISElEbXdIVlZwNi1WUXVkd0c3R1d2VVQwMk9tYkZqQ2ltYWprT0UyZzFJU2VNRW5pdjVEbHBYUlZXT2dyeWdpbTJYS1RRem5FdEFUT0VNRUNWVjgt?oc=5",
+        "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWXBRWVVVWHMzS1JIVElxbnlhOFhOdTFYckZhaWdza0psazFheGFjWU9EdEtvWjVyTjFpS0NfckRDOWhyWHFjNE1HQUJHd0tObFRNcktaQl9aR1ZPT0RVdWR5ZkJORDZBa2VYQXluUkdvVDgxdUJacTZ6dmpqSlBsU3NES1k1OUtrOXc3bEotWnU0akxLNDlLWklGX1NWNkdiakJ3N1l4MNIBqgFBVV95cUxPWGVQOGdFeHdteTREc3l2eW5ZMWJpNFdDbkp1Y3pGR3Q0LTlHWFZnNXIyZmdtWmVIc1k3NUI1amhUVTVRdmJNclpQUUpRcC1sY2NuMDdRN3NJUWJKZ212SHVobFZVOGtVRlgyLUd0MVFHeURMUzBGRDVyajhPUXA1Q2d5UjZFRFV3VUVqTHNJRDAwRklLUlYyNXF2aXZTQnZlZW5ZVDdKUzNIdw?oc=5"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 4,
+        "hasPrimary": false
+      },
+      "trend": {
+        "themeKey": "indonesia-geothermal-concession-reform",
+        "status": "structural",
+        "occurrences": 8,
+        "firstSeen": "2026-12-20",
+        "spanDays": 9
+      }
+    },
+    {
+      "rank": 4,
+      "domain": "energy",
+      "themeKey": "pln-grid-investment",
+      "entities": [
+        "IEA",
+        "Eco-Business",
+        "PLN",
+        "Sulsel",
+        "RUPTL"
+      ],
+      "headline": "IEA: batu bara industri nikel capai 105 juta ton pada 2031, 97% smelter pakai PLTU sendiri",
+      "whatChanged": "IEA memperkirakan konsumsi batu bara industri nikel Indonesia mencapai 105 juta ton pada 2031. Sebanyak 97% smelter yang menjadi konsumen utama beroperasi dengan PLTU captive sendiri, menurut laporan yang dikutip Eco-Business pada 21 Desember 2026.",
+      "whyItMatters": "Beban dasar skala besar ini tidak masuk ke proyeksi beban puncak PLN, sehingga penilaian kecukupan pasokan dan RUPTL mengabaikan segmen yang tumbuh paling cepat. Angka itu juga menjadi dasar untuk menilai apakah penambahan kapasitas 100 MW di Sulsel dan kesepakatan transmisi cukup menghadapi pertumbuhan beban industri.",
+      "secondOrder": "PLTU captive memindahkan eksposur ke neraca smelter, dan tekanan keuangan nikel akan mengubah PLTU itu menjadi kandidat pengambilalihan oleh PLN atau IPP pada 2027 hingga 2029. Desk risk untuk kredit nikel menjadi desk risiko listrik, karena kegagalan smelter berarti aset pembangkit yang tidak bisa dialihkan ke jaringan.",
+      "action": "Bandingkan proyeksi 105 juta ton dengan rencana pasokan batu bara domestik 2027 dan dengan kapasitas transmisi Sumatera dan Sulawesi; masukkan PLTU captive smelter ke daftar aset yang perlu dipantau untuk kemungkinan dialihkan ke PLN.",
+      "strength": "material",
+      "sourceUrls": [
+        "https://www.eco-business.com/news/coal-use-in-indonesias-nickel-industry-set-to-reach-105-million-tonnes-by-2031-iea/",
+        "https://news.google.com/rss/articles/CBMivAFBVV95cUxPODBMY3VhY00wOGNiMnE2WUhiVXNlVk5FWHlzM2s1dXBfTFlwX2JrOVdTZWEtWDlMeDNwcVgzbDRrbDRQVTNDa1JmclVBN0VWVnZSUW5hR1FBV0x2eWF3NFlyTVVhQkQ4Y2lUX1gxTURCRWoxUFpEZlNueEk3X2VXNGs4NEtEZDE3WHp3MGNORWU4Z2Fka2tOYnNsVEN2dkhTcEZZb01KVmVlY25uWWk2bDZOLWhBRUd2RmV0NQ?oc=5"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 2,
+        "hasPrimary": false
+      },
+      "trend": {
+        "themeKey": "pln-grid-investment",
+        "status": "structural",
+        "occurrences": 9,
+        "firstSeen": "2026-12-20",
+        "spanDays": 9
+      }
+    },
+    {
+      "rank": 5,
+      "domain": "ai",
+      "themeKey": "ai-model-safety-frontier",
+      "entities": [
+        "OpenAI",
+        "safety cases",
+        "alignment",
+        "containment",
+        "monitoring"
+      ],
+      "headline": "OpenAI jadikan safety cases syarat untuk memulai atau menghentikan training run",
+      "whatChanged": "OpenAI menerbitkan pembaruan pendekatan safety cases pada 22 Desember 2026, menjelaskan bagaimana tim menilai alignment, containment, dan monitoring sebagai dasar untuk memulai atau menjeda training run.",
+      "whyItMatters": "Safety cases berubah dari dokumen rilis menjadi saklar operasional yang memutuskan kapan training berjalan. Ini menciptakan titik intervensi yang konkret bagi pengawas dan mitra komputasi, karena keputusan jeda membawa biaya langsung pada jadwal pelatihan dan alokasi GPU.",
+      "secondOrder": "Bila jeda training menjadi praktik standar, nilai kontrak komputasi dan klausul force majeure untuk keterlambatan pelatihan harus ditulis ulang, dan perusahaan yang menyewakan klaster GPU perlu menentukan siapa yang menanggung biaya mesin yang menganggur. Ini juga membuka celah audit bagi regulator: catatan keputusan jeda adalah bukti yang bisa diminta.",
+      "action": "Minta lab menyebut kriteria ambang yang memicu jeda dan apakah keputusan itu mengikat secara kontraktual dengan mitra komputasi; tinjau klausul force majeure dalam kontrak penyewaan GPU yang sedang dinegosiasikan.",
+      "strength": "material",
+      "sourceUrls": [
+        "https://openai.com/index/openai-safety-cases-update"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 1,
+        "hasPrimary": true
+      },
+      "trend": {
+        "themeKey": "ai-model-safety-frontier",
+        "status": "structural",
+        "occurrences": 10,
+        "firstSeen": "2026-12-20",
+        "spanDays": 9
+      }
+    }
+  ],
+  "watchNext": [
+    {
+      "item": "Rincian kebijakan dividen dan batas penjaminan portofolio Danantara setelah cadangan modal 20% ditetapkan",
+      "dueDate": "2027-01-15"
+    },
+    {
+      "item": "Beban puncak listrik 1 Januari 2027 dibanding proyeksi PLN 41,7 GW",
+      "dueDate": "2027-01-01"
+    },
+    {
+      "item": "Tanggapan OJK atau regulator lain atas laporan pengumpulan data aplikasi desktop Anthropic",
+      "dueDate": "2027-01-31"
+    },
+    {
+      "item": "Keputusan apakah tarif limbah panas masuk RUPTL 2027 dan berapa output binary PGE yang dijadwalkan",
+      "dueDate": "2027-02-15"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Danantara Bentuk Cadangan Modal 20 Persen dari Laba",
+      "publisher": "Tempo.co",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQjdEbEM2WnlEa0ZzMGpoMHJNbDVhcDQwaG1Jd3RndS12Y2VkRHFsUmZ3MVJ5SHpGLWFsMl84SGxMV2lIWkxxVzV5Yzg5U2VXY3VjUC00NGtPcVQ3Z0xKRDY3R2dhWkZqbUhfQ2RfLThOdnFmWjVtRGVPYWZpQXAzZFI4aUo3MnRDMVI0R0FVbFBXdw?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-28T23:30:00.000Z"
+    },
+    {
+      "title": "PGEO dan PLN Monetisasi Panas Sisa PLTP, Siapkan Pembangkit 45 MW",
+      "publisher": "Bisnis.com",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPM2Y5ejRyd2I5V2sxY1ByekRCejdIWUVZVTVSVVd3Tkk2anFzVUd3QXJNM2FFbmQxVG9RN3ZuZnRFN3pjVHg0NkNrbEtJX2JhVTZiRTZVZGZaSHVXdmdUa2lDQXdFaG00dVVvdmhsbHZCdERkU2FxVklvOGZTdTlfRG5ZZHMyei1USi05NVppSWlwdFNDUmNNR3JRcmlSY25hcTNMZE5xc19yYXdjN0E0d2s0a0czdw?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-28T08:52:28.000Z"
+    },
+    {
+      "title": "Anthropic Faces Greater Scrutiny in Year Ahead on Sales, Safety",
+      "publisher": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOU20yTl9yUm5ERy00SU5ULXB0QktVaDliaTZjRU1ORmhGeV9qTXM4TWFBV21HeF95R0RhQ0FMa3JFV181NmRhVU9DNWJUZkxTd1JPN3lIc01vbFlLSmFrMHpWNWVVSTFWLWpsYVhMRjlIcTNxWnRjaEJXYTJGOUctRzQ2TG5mcm1RRlRTcGJ5Y0M5Rmw4WFVxSGVUdnFYb2JnSzBSU1JudThGOHZWbmN4a1QxUnZVclRp?oc=5",
+      "tier": 2,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-29T00:04:08.000Z"
+    },
+    {
+      "title": "Danantara Kantongi Restu Rencana Kerja &amp; Anggaran Tahun Depan",
+      "publisher": "detikFinance",
+      "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8817535/danantara-kantongi-restu-rencana-kerja-anggaran-tahun-depan",
+      "tier": 2,
+      "primary": false,
+      "publishedAt": "2026-12-28T15:00:00.000Z"
+    },
+    {
+      "title": "Pertamina Geothermal (PGEO) dan PLN Teken PJBL Listrik Panas Bumi 45 MW",
+      "publisher": "kontan.co.id",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSWFXOEloZDFSci10dDBfR09uWV9ERWJYUHY4MklOSEJ1b2YzSzVoanRLblV6Ti1NWjRMZkhaNXBoSzh0V19NaUJQOFBIOUhodW1qYmxta3Z2RERCclBQSDVYV0ZFVUtpY3BjVEJrQWVfTHVEWVNDNnE0SmpFM0JQd005SmZ6ZU9aMUozam84b21BVEdmaTBGOW5rekhjTDZnNHRlNUQ2UWfSAaABQVVfeXFMT3NkclZDb1Ftb0FsMkFwVGdqRldvU1o4b1Y0WXZMZUxuRTM2ZE1WZWRYNl9zWHdYX3dvOF9RMUJUZWtjOXlCblR2aVh2UXFCa2w1MENJM3Y2ZlZhb3FhWFQxN3Y4ZHFaNTBQYVB0bDhqY0NtM2xHR3RjSm9wYjBDQl9ROXBIY3pmcm1mdXh0a0dFc3J4YlFEdkVnMzV4VmFYZA?oc=5",
+      "tier": 2,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-28T08:22:11.000Z"
+    },
+    {
+      "title": "Anthropic Desktop App Collected User Data In Test To Prevent Claude Reselling",
+      "publisher": "The Information",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSzhxdUN0TlRndDlvemtES2RYYlZ3MjVhbF9HLTBDVXpuZEpvV0VONjRiajFub0YwdVlfNlQyWEhDc1RPV0NLeWhtdm5DbDhzcE1tcUJVUThJeGxRYXNpLXJETU5fdDRuY2RmTUNOUTdzRUdVSXIwRDB0RGxmRV9oSV9hVnhvQVBrOVFoTkphX2RPdW9iRGtwQng0V29pR19YZEQ0RUViWFJJMnN4N0FqZWp3?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-28T22:59:00.000Z"
+    },
+    {
+      "title": "Danantara Bakal Sisihkan 20% Laba untuk Cadangan Modal - Bisnis.com",
+      "publisher": "Bisnis.com - Ekonomi",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWlZ4OEtla21abzVjN3BVMmQ5YUxFaW9DQTdsQU1JWmVJc0ZWQ0YzZFFSZXlBWWxLS25iUmpqUUtWTUptM0lQeGJHMndkbDBqWEFtVXFRUVcwQWxTVzFyV0tkSGdoU1lvX2xLX2RSWlRvRjZfY1VtYlZzX0M5SmhpUXc2aE1Zc0R4bWRhcEYySGdLdVFpaTRwQzhoRHkyM0pPX3BFOWpMSQ?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-28T22:23:48.000Z"
+    },
+    {
+      "title": "PGE dan PLN Garap Pembangkit Panas Bumi 45 MW di Lampung dan Sulawesi Utara",
+      "publisher": "Kompas.com",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYzdLYW1iVFNqNjNkVUx0Zm1ab0R3NUZzdHBDWXJPRURNNjNGMWNRUkJ0a0JkdlZpbXhsSzBkcGlOT1lRVDNrVGFGaXRvTVBDUWIxSk5yNGoyd2tqbV9CNjBreEdranZVaExKVHhfZWRISElEbXdIVlZwNi1WUXVkd0c3R1d2VVQwMk9tYkZqQ2ltYWprT0UyZzFJU2VNRW5pdjVEbHBYUlZXT2dyeWdpbTJYS1RRem5FdEFUT0VNRUNWVjgt?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-28T07:11:00.000Z"
+    },
+    {
+      "title": "PGE-PLN siapkan dua pembangkit binary berkapasitas total 45 MW",
+      "publisher": "ANTARA News",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWXBRWVVVWHMzS1JIVElxbnlhOFhOdTFYckZhaWdza0psazFheGFjWU9EdEtvWjVyTjFpS0NfckRDOWhyWHFjNE1HQUJHd0tObFRNcktaQl9aR1ZPT0RVdWR5ZkJORDZBa2VYQXluUkdvVDgxdUJacTZ6dmpqSlBsU3NES1k1OUtrOXc3bEotWnU0akxLNDlLWklGX1NWNkdiakJ3N1l4MNIBqgFBVV95cUxPWGVQOGdFeHdteTREc3l2eW5ZMWJpNFdDbkp1Y3pGR3Q0LTlHWFZnNXIyZmdtWmVIc1k3NUI1amhUVTVRdmJNclpQUUpRcC1sY2NuMDdRN3NJUWJKZ212SHVobFZVOGtVRlgyLUd0MVFHeURMUzBGRDVyajhPUXA1Q2d5UjZFRFV3VUVqTHNJRDAwRklLUlYyNXF2aXZTQnZlZW5ZVDdKUzNIdw?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-28T06:44:40.000Z"
+    },
+    {
+      "title": "Coal use in Indonesia's nickel industry set to reach 105 million tonnes by 2031: IEA",
+      "publisher": "Eco-Business",
+      "url": "https://www.eco-business.com/news/coal-use-in-indonesias-nickel-industry-set-to-reach-105-million-tonnes-by-2031-iea/",
+      "tier": 2,
+      "primary": false,
+      "publishedAt": "2026-12-21T04:38:00.000Z"
+    },
+    {
+      "title": "An update on OpenAI’s approach to safety cases",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "tier": 1,
+      "primary": true,
+      "publishedAt": "2026-12-22T12:00:00.000Z"
+    },
+    {
+      "title": "Perkuat Pasokan Listrik Sulsel, PLN Tambah Kapasitas Pembangkit 100 MW",
+      "publisher": "Kompas.com",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPODBMY3VhY00wOGNiMnE2WUhiVXNlVk5FWHlzM2s1dXBfTFlwX2JrOVdTZWEtWDlMeDNwcVgzbDRrbDRQVTNDa1JmclVBN0VWVnZSUW5hR1FBV0x2eWF3NFlyTVVhQkQ4Y2lUX1gxTURCRWoxUFpEZlNueEk3X2VXNGs4NEtEZDE3WHp3MGNORWU4Z2Fka2tOYnNsVEN2dkhTcEZZb01KVmVlY25uWWk2bDZOLWhBRUd2RmV0NQ?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-27T08:02:00.000Z"
+    }
+  ],
+  "trends": [
+    {
+      "themeKey": "ai-model-safety-frontier",
+      "theme": "Altman usulkan lembaga federal baru untuk keselamatan AI, OpenAI perbarui safety cases",
+      "occurrences": 9,
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-28",
+      "status": "structural",
+      "domain": "ai"
+    },
+    {
+      "themeKey": "danantara-bumn-karya-restructuring",
+      "theme": "Danantara memberi jaminan utang bank Rp 1 triliun kepada ADHI",
+      "occurrences": 9,
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-28",
+      "status": "structural",
+      "domain": "corporate"
+    },
+    {
+      "themeKey": "pln-grid-investment",
+      "theme": "PLN proyeksi beban puncak listrik 41,7 GW pada 1 Januari 2027",
+      "occurrences": 8,
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-28",
+      "status": "structural",
+      "domain": "energy"
+    },
+    {
+      "themeKey": "indonesia-geothermal-concession-reform",
+      "theme": "PGE bidik 1,8 GW panas bumi pada 2033 dan keluar dari bisnis listrik saja",
+      "occurrences": 7,
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-28",
+      "status": "structural",
+      "domain": "energy"
+    },
+    {
+      "themeKey": "pln-transmisi-investasi",
+      "theme": "PLN menandatangani 18 kontrak infrastruktur listrik, eksekusi RUPTL mulai diuji",
+      "occurrences": 6,
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-27",
+      "status": "structural",
+      "domain": "energy"
+    }
+  ],
+  "meta": {
+    "tierCounts": {
+      "1": 15,
+      "2": 14,
+      "3": 9
+    },
+    "candidateCount": 412,
+    "poolSize": 110,
+    "generatedAt": "2026-12-29T01:00:45.434Z",
+    "engineVersion": "2.1.0",
+    "model": "deepseek-deepseek-chat"
+  }
+}
