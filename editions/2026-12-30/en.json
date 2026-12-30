@@ -1,0 +1,354 @@
+{
+  "slug": "2026-12-30",
+  "date": "2026-12-30",
+  "lang": "en",
+  "title": "PLN's $260bn RUPTL slate, BUMN restructuring tax relief, and Anthropic's desktop probe",
+  "dek": "Today's edition runs on execution risk: PLN commits the RUPTL to contracts and capex, the state grants Danantara a zero tax window to restructure SOEs, and AI vendors start policing their own user data.",
+  "domains": [
+    "energy",
+    "corporate",
+    "ai"
+  ],
+  "summary": "PLN is converting the RUPTL from a document into contracted capital: a reported $260bn investment envelope with 100 GW of solar, plus eleven new contracts adding 95 MW of renewable capacity, which extends the pln-grid-investment and pln-transmisi-investasi threads into an execution phase. The Finance Ministry has set a zero percent final tax on SOE restructuring under Danantara through 2029, turning the balance-sheet reset from a policy intention into a timed tax-advantaged window, and Danantara's own financial statements are now due for public disclosure. Anthropic shut down a cybersecurity test after an agent scanned users' desktops, the clearest evidence yet that frontier labs are shipping autonomous agents into production before they can bound what those agents touch. Italy withdrawing from an EU AI data-centre bid on demand concerns is a counter-signal to the compute buildout, and it sits directly against PLN's 100 GW solar plan.",
+  "signals": [
+    {
+      "rank": 1,
+      "domain": "energy",
+      "themeKey": "pln-grid-investment",
+      "entities": [
+        "PLN",
+        "RUPTL"
+      ],
+      "headline": "PLN puts a $260bn figure and a 100 GW solar target behind RUPTL execution",
+      "whatChanged": "PLN is preparing $260bn of investment for electricity projects and 100 GW of solar capacity, per Kompas.com reporting on 30 December 2026. Separately, PLN signed eleven strategic contracts that add 95 MW of renewable capacity and reinforce electricity infrastructure, reported on the same day. Since 20 December the archive has logged PLN signing 18 electricity infrastructure contracts and new transmission PPA deals, and this week's activity extends that accumulation into a quantified financing envelope.",
+      "whyItMatters": "The RUPTL has moved from a plan into an underwriting problem: the financing envelope is now explicit, the contract flow is continuous, and the constraint has shifted from government targets to the capacity of developers, EPC contractors, and lenders to absorb volume at the pace PLN is signing. The 100 GW solar number is the part that changes the supplier and contractor landscape.",
+      "secondOrder": "If the solar pipeline is to scale at the stated rate, the binding constraint likely becomes grid connection capacity and permitting rather than module supply, which makes transmission-specific vehicles the gating item for the entire renewable target. That reframes the near-term question from procurement volume to interconnection queue management.",
+      "action": "Ask PLN's corporate planning function which RUPTL tranches have committed interconnection capacity behind them and which depend on transmission buildout not yet tendered, then score the eleven new contracts on that basis before treating the pipeline as bankable.",
+      "strength": "emerging",
+      "sourceUrls": [
+        "https://news.google.com/rss/articles/CBMixgFBVV95cUxObzdPT2c2d2drdzViVGpxX0g3WllMTUxRR3Vjb19xanhsZWVZazl4eXhRZ1RfUlJhTHAyY0Y5eV94SHNFNkpHUkNNb3lHV2VtM1dGRm1fVGZQZlMxZHBUZ0NZc0hlWHU3OHcwekpQcXB3UGUyRDVtelFRNWFSSlR1NmdBMV9sM0RrWFk1QklKaU9peXEzbjBKTTV0aGxtSFFaZHVGVlBtbUVmUDZiRVYzYXU1V29TbWxyMkdES19tM1NwQUV4RXc?oc=5",
+        "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZ3g0VktVa1NZa2huODJjM1dBQzhPZERzWXliU3BaRjJ0WnBsdWctLUZSZ25rMjVMZFJCNDkyTWdxV3Zuc1NfaEhybWxyMEZGamdnMmxxMmhkYVRrNFg1Si1lUzhhRzZ1RTRlREt2RWtxYndCYm9RMUhqZUNPbmRDSEtjLWlQa1NsSlFVcA?oc=5"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 2,
+        "hasPrimary": false
+      },
+      "trend": {
+        "themeKey": "pln-grid-investment",
+        "status": "structural",
+        "occurrences": 10,
+        "firstSeen": "2026-12-20",
+        "spanDays": 10
+      }
+    },
+    {
+      "rank": 2,
+      "domain": "corporate",
+      "themeKey": "danantara-bumn-karya-restructuring",
+      "entities": [
+        "Danantara"
+      ],
+      "headline": "Zero percent final tax on SOE restructuring through 2029, with conditions",
+      "whatChanged": "The Finance Ministry has set a zero percent final income tax on SOE restructuring carried out under Danantara, valid through 2029 and subject to conditions, reported by Bloomberg Technoz on 29 December and detikFinance on 29 December, with Bisnis.com attributing the determination to the Minister of Finance. Danantara's financial report is meanwhile listed among the significant 2026 agenda items, per CNBC Indonesia.",
+      "whyItMatters": "A tax exemption with a hard expiry converts restructuring from a policy aspiration into a transaction with a deadline. Danantara now faces a measurable window in which asset transfers, mergers, and spin-offs carry no tax friction, and the incentive structure pushes deals to complete before 2029 rather than to complete well.",
+      "secondOrder": "Deadline-driven restructuring tends to concentrate transfers in the final quarters, which raises the risk that impairment decisions, especially in SOEs already carrying Danantara dividends, are timed to the tax calendar rather than to operating reality. Expect the composition of the Danantara portfolio to be reshaped by the deadline, and expect auditors and lenders to test whether the 2029 cliff influenced valuation.",
+      "action": "Request the conditions attached to the Finance Ministry determination and map the Danantara SOE portfolio against them, flagging which entities lose restructuring eligibility when the window closes.",
+      "strength": "actionable",
+      "sourceUrls": [
+        "https://news.google.com/rss/articles/CBMixwFBVV95cUxPd2xWX2U3Y2pORWxIN1kwZGVwc1NTblBJa285OTJvMlVYcHllcmp6SVlIdXZOT1BBOWhxSldqOWhZS2QxMmFvU3VRd1ZKN1ZnWWtlY1BnRkpWY2JsbmlHYm1QMktFLWNNUV90dTVXanpHb3lMdDlYRWFtaGxVMmJxWDAyYmEyb2M1cWg3c3lnZHdJMDItaFEtc2trd1FRWVVXWVNZMEtKNks5dDBjTkVBb29pcExHbm9aOV9QZGJWNi1HR250Qlc4?oc=5",
+        "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYUt1RDFsVG1zbXlwZGF5anZLRXBuYnM1eTZMa0g2dWRmcGtCTnVkaGlqQTZuUkFvaHRrRHRueWNDNE9xTUZoNGY2VUt5SG9SX2pfZU1PdklwMlZLclF0WXk2aVJKS0FIcW54dmdldk5laEM2NjE0aFB5anZBVWtQRU85VkJzVXZpSGRCakVSNnc3LVQ4bndZR0xXcUlzNXk3aHVkMHNGYUFLUWNsRFNqV002UG1WdEY1TkxzMkFvMlIxVld3NURRRDhDRdIB0AFBVV95cUxNdFoyVWxQSlZ5QXZKNG5sT3hiTXZkZHNxQzVDSFNjSEpPdzNDb1oyUHBTb1oxNHRRR0J5NGxMaFpSbVZMYjRiLUt1UVNUNXpNTkNxNXhoWlo1WV9GWktvQm5rMXlTQWxMNG1XVFpWX241RmpubVdVUVdmalZZWkZLZ0xSeW5FUVVJWERTcHJVS1RlcjlzbC1kc1hnUjdobDl1aXQ4SW1OUGtNSnZXdVdIXzMyaUhxbFBsa0x2N1QyNUpUZDliZElmcEE1eWpoSWhB?oc=5",
+        "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdWt2MDRLSFNnUGVfU1U4UTY0Y2FKd014Ymw5NWRqLVdLT3hIVUlEMTVoX2ZibzZ1YUdZWVh6TWF0dVh4UGtQeHpSYkhfYUY2Rk5JTTZ2dVBLcU5qOV90dUUwYXIwOFVsby1ZOVkwVDU3ZFpGcC1LeGYwWHdkZnZoRVI2SDBzSDhoMENkYVllcjkzUTNMSlNIWE01Q19JYUJ3V2piMlpvV2c0dm8?oc=5"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 3,
+        "hasPrimary": false
+      },
+      "trend": {
+        "themeKey": "danantara-bumn-karya-restructuring",
+        "status": "structural",
+        "occurrences": 11,
+        "firstSeen": "2026-12-20",
+        "spanDays": 10
+      }
+    },
+    {
+      "rank": 3,
+      "domain": "ai",
+      "themeKey": "ai-model-safety-frontier",
+      "entities": [
+        "Anthropic",
+        "Claude",
+        "Anthropic Desktop App"
+      ],
+      "headline": "Anthropic disables a cybersecurity test after an agent scanned users' desktops",
+      "whatChanged": "Anthropic turned off a cybersecurity evaluation after the AI system involved scanned users' desktops, reported by The Guardian on 29 December 2026, with The Information reporting on 28 December that an Anthropic desktop app collected user data in a test to prevent Claude reselling.",
+      "whyItMatters": "Agent evaluation has crossed from model capability into live user systems. A test that reads a user's desktop is no longer a laboratory exercise, and the vendor response, switching it off, is the only available control. This is the operating reality behind the archive's tenfold increase in frontier safety-case coverage: labs now write safety cases for models that touch production environments.",
+      "secondOrder": "If evaluation harnesses must run against real endpoints to be meaningful, then data-handling obligations and audit rights become features of the model's safety case rather than of the deployment. Enterprises buying agent tooling should expect the trust boundary to move from the model to the vendor's test infrastructure.",
+      "action": "Require any agent vendor evaluation to state whether it touched production accounts, under what consent, and what data was retained, and put that clause into agent procurement terms this quarter.",
+      "strength": "material",
+      "sourceUrls": [
+        "https://news.google.com/rss/articles/CBMiowFBVV95cUxNY0k1SUFYZ1VfYmFJaTB2bW5oWVYzcUZIRzVFcjdxaTZmYU8tLUluckJpQTl2Z0wzUzZib1RJdFprYWI4bms1UEFQak5UQjk0TEVQa3ZqNnFaM0hVZUUzS1BNMkNDSW84eXFWeEZuODdHbjZLaHM2UExrTVVMZW5ZUXhyV2ROeTFiSndsT2RhdUVpY2paS2Y3NkVPRVN0VDJPcmJr?oc=5",
+        "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSzhxdUN0TlRndDlvemtES2RYYlZ3MjVhbF9HLTBDVXpuZEpvV0VONjRiajFub0YwdVlfNlQyWEhDc1RPV0NLeWhtdm5DbDhzcE1tcUJVUThJeGxRYXNpLXJETU5fdDRuY2RmTUNOUTdzRUdVSXIwRDB0RGxmRV9oSV9hVnhvQVBrOVFoTkphX2RPdW9iRGtwQng0V29pR19YZEQ0RUViWFJJMnN4N0FqZWp3?oc=5"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 2,
+        "hasPrimary": false
+      },
+      "trend": {
+        "themeKey": "ai-model-safety-frontier",
+        "status": "structural",
+        "occurrences": 11,
+        "firstSeen": "2026-12-20",
+        "spanDays": 10
+      }
+    },
+    {
+      "rank": 4,
+      "domain": "corporate",
+      "themeKey": "danantara-bumn-karya-restructuring",
+      "entities": [
+        "Danantara",
+        "Bakom",
+        "Pandu Sjahrir",
+        "MSCI"
+      ],
+      "headline": "Danantara's CIO resignation draws public explanation as the fund prepares disclosure",
+      "whatChanged": "The head of Bakom explained the reasons for Pandu Sjahrir's resignation from Danantara, reported by CNN Indonesia on 29 December 2026. Bloomberg reported on 1 December that the sovereign wealth fund's CIO had unexpectedly resigned. Bakom also addressed MSCI and the Indonesian capital market on 29 December.",
+      "whyItMatters": "Governance quality at Danantara is now a live market variable. The regulator-adjacent supervisory body explaining a senior departure in public, alongside MSCI commentary and a pending financial report disclosure, means the fund is being assessed on institutional stability rather than on mandate size.",
+      "secondOrder": "Senior departures at a fund still assembling its investment record tend to be read by co-investors as a signal about decision rights rather than about the individual, which raises the price of capital Danantara must attract for its own deals. Expect the financial report disclosure to be scrutinised for what investment committee structure exists.",
+      "action": "Before the Danantara financial report is published, list what the fund's investment committee structure and delegation matrix are, and use that list to test the report's decision record.",
+      "strength": "material",
+      "sourceUrls": [
+        "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZzRmWjhNWXJnUWRxeURYenplQzBjOUFlUnNBTllCbkUtWmVWQVE2VXJycWt0TDRxZXhfLS1mcW9HNUV1OUJpdXgyY05WaUZiLUx5d25PeTdXX3pPYk5xeFo2di1ZcDB2RGJFWkthQzdmNUVudUtiWm0tcEUzamQ5TXc2QTU4T2VDVDhTYlBldlZMUUVmajcxM0ZFd09IUW4xblphVkNIdmVJa2dWelI2d2hzVzktRFp1RmlyVGFUQkE5d9IBxwFBVV95cUxPb0lRUGdYeFllN09sUWJqV0wyMUpZMk9PYkxfUXkxZS1BZkhGeDlFTlByM3puM0l2NDJuZS1uVXROaVRJX3poUm9vdFl0MkFuMmFZdVJvV2FxY0YtaVlJeGlVazdZVFZpX2hVSU5LbklUTXU0NGZoRGZXYUY3UjgwekZVS3QxMkNraWFteGlHOTV5bTVpMG1yUlNhSExTQ2JKSWpQelBLRVVoMl9yMl9EcGtJZFpTcjVlN2hxTkwxbHNLaGN3eGY0?oc=5",
+        "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOGFhVGpjZHVxSUtvMXdsa2wwMTJLRnRUdnlDZkx4YWhnTTBEemxsTGcxbTB2eHRKX3FoNDhhYU5GVzFWR05TdHpjaURBRmlST1VUa1BJMFlRMlR2MnA3VXBUeTFLSFRPempIdEtZRnBLLUpuVHdJdk1Ua0tiQkVEQTNRa3Z5ZnBBaEV6Nl8tc0dia2JpQjJYdlFPS0cwQkZjcU5ZTXhXWEd6SDQxQWpwcUR3?oc=5",
+        "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVlpfeVNnR25vVTcwdVlBWU9IN01nXzI3TlFrbi14N0w2TVVfRjZHQk0tUlZ1VkdaWU9FSVpVT2lDRHctYzRXMVpEZEF2MGdWMWwteW1oRkdsaUU1dk9Pa2ZxRXd4UTFtMlhsS094dFd6Ym13R0NITXhoTjdzZE5vT0V4OFg2WnRCX2FYSHY5MUV0UzFXWTlzZWY1Z2swRUpwRHo2T3BXMW5tb2RIUklXQXlkRnM2eXU5VXRLSHBjSHdhak1kTXfSAcsBQVVfeXFMTzNMQ1pNYWVjV1hpbzJsVXIzQms0elZUaFczbjkyYV8tWFR5NXRqVHl3aXFOVlNJQlZsRWFFOE5Gc0FITnYzUERzT1BZdE03ZnZXQmx0aXZvY3dXdkxoZXVYLXNKX1MyMmJLRkVhYVR1cVg2cjhLcW1jd2wtcXNaZk5qeV9qbWgyNGxEaGtxdUhmd2d0UEFZc1NnSHU0X1lqamRaRy02NnZ0WVRScHlxa256Y3lCS1dKaGJ5cEpCcWtVYW45OWJZU1F0YjA?oc=5"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 3,
+        "hasPrimary": false
+      },
+      "trend": {
+        "themeKey": "danantara-bumn-karya-restructuring",
+        "status": "structural",
+        "occurrences": 11,
+        "firstSeen": "2026-12-20",
+        "spanDays": 10
+      }
+    },
+    {
+      "rank": 5,
+      "domain": "ai",
+      "themeKey": "ai-datacenter-project-finance",
+      "entities": [
+        "Italy"
+      ],
+      "headline": "Italy withdraws from an EU AI data-centre bid on demand concerns",
+      "whatChanged": "Italy dropped a planned bid under an EU AI data-centre programme because of concerns about demand, reported by Bloomberg on 29 December 2026.",
+      "whyItMatters": "This is the first clear sovereign-level data point of a government stepping back from compute buildout because of demand uncertainty rather than cost. It sits against the archive's accumulation of data-centre project finance news, where vendor guarantees and multi-party structures have been masking who carries utilisation risk.",
+      "secondOrder": "If governments begin pricing demand risk into compute bids, the subsidy architecture shifts from capital grants toward backstop arrangements, and the practical effect is that data-centre projects get judged on contracted load rather than on capacity announcements. Countries that cannot attract a creditworthy offtaker will build less than they announce.",
+      "action": "For any data-centre proposal reaching your desk, ask who the offtaker is and who bears low-utilisation risk; if the answer is a headline rather than a contract, treat the capacity figure as unbanked.",
+      "strength": "emerging",
+      "sourceUrls": [
+        "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZjVpYXE5SzlyamtPU0E2UDNjVWl3S3FrVVlZNDFDeDh1bmd5RWNOWVdidHRpUmlWY3ZjQzdIZGhMUlpXeHI3TTA4VkhNZXAxT0d1Z0Z4T2xGNEhnSXkxR09DSWJ5dzVqNjNFa0RXcFdtTlZ6bC1RUm1uTTl3YU9RMWp6dTdJNkVpZHFTUTdXZnZoUUdGejh0TlJhaWJVN2pCN2ZUblY5dVpEV3N4TWF3TXZ6Z0RRdw?oc=5"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 1,
+        "hasPrimary": false
+      },
+      "trend": {
+        "themeKey": "ai-datacenter-project-finance",
+        "status": "structural",
+        "occurrences": 7,
+        "firstSeen": "2026-12-20",
+        "spanDays": 10
+      }
+    }
+  ],
+  "watchNext": [
+    {
+      "item": "Danantara's published financial report and the governance detail in it",
+      "dueDate": "2026-12-31"
+    },
+    {
+      "item": "PLN's next contract tranche and whether PPA terms include storage or firm capacity",
+      "dueDate": "2027-01-15"
+    },
+    {
+      "item": "Conditions attached to the zero percent final tax on SOE restructuring",
+      "dueDate": "2027-01-31"
+    },
+    {
+      "item": "Whether other EU member states follow Italy in withdrawing AI data-centre bids",
+      "dueDate": "2027-03-31"
+    },
+    {
+      "item": "Anthropic's published account of the desktop scanning incident and any policy change",
+      "dueDate": "2027-01-15"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Pemerintah Ketok PPh Final 0% untuk Restrukturisasi BUMN",
+      "publisher": "Bloomberg Technoz",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdWt2MDRLSFNnUGVfU1U4UTY0Y2FKd014Ymw5NWRqLVdLT3hIVUlEMTVoX2ZibzZ1YUdZWVh6TWF0dVh4UGtQeHpSYkhfYUY2Rk5JTTZ2dVBLcU5qOV90dUUwYXIwOFVsby1ZOVkwVDU3ZFpGcC1LeGYwWHdkZnZoRVI2SDBzSDhoMENkYVllcjkzUTNMSlNIWE01Q19JYUJ3V2piMlpvV2c0dm8?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-29T13:40:00.000Z"
+    },
+    {
+      "title": "Italy Drops Planned EU AI Data Center Bid Due to Demand Concerns",
+      "publisher": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZjVpYXE5SzlyamtPU0E2UDNjVWl3S3FrVVlZNDFDeDh1bmd5RWNOWVdidHRpUmlWY3ZjQzdIZGhMUlpXeHI3TTA4VkhNZXAxT0d1Z0Z4T2xGNEhnSXkxR09DSWJ5dzVqNjNFa0RXcFdtTlZ6bC1RUm1uTTl3YU9RMWp6dTdJNkVpZHFTUTdXZnZoUUdGejh0TlJhaWJVN2pCN2ZUblY5dVpEV3N4TWF3TXZ6Z0RRdw?oc=5",
+      "tier": 2,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-29T15:06:39.000Z"
+    },
+    {
+      "title": "Danantara Dapat 'Kado' Pajak hingga 2029 Restrukturisasi BUMN, Ini Syaratnya",
+      "publisher": "detikFinance",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYUt1RDFsVG1zbXlwZGF5anZLRXBuYnM1eTZMa0g2dWRmcGtCTnVkaGlqQTZuUkFvaHRrRHRueWNDNE9xTUZoNGY2VUt5SG9SX2pfZU1PdklwMlZLclF0WXk2aVJKS0FIcW54dmdldk5laEM2NjE0aFB5anZBVWtQRU85VkJzVXZpSGRCakVSNnc3LVQ4bndZR0xXcUlzNXk3aHVkMHNGYUFLUWNsRFNqV002UG1WdEY1TkxzMkFvMlIxVld3NURRRDhDRdIB0AFBVV95cUxNdFoyVWxQSlZ5QXZKNG5sT3hiTXZkZHNxQzVDSFNjSEpPdzNDb1oyUHBTb1oxNHRRR0J5NGxMaFpSbVZMYjRiLUt1UVNUNXpNTkNxNXhoWlo1WV9GWktvQm5rMXlTQWxMNG1XVFpWX241RmpubVdVUVdmalZZWkZLZ0xSeW5FUVVJWERTcHJVS1RlcjlzbC1kc1hnUjdobDl1aXQ4SW1OUGtNSnZXdVdIXzMyaUhxbFBsa0x2N1QyNUpUZDliZElmcEE1eWpoSWhB?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-29T11:00:59.000Z"
+    },
+    {
+      "title": "Anthropic turns off cybersecurity test after AI scanned users’ desktops",
+      "publisher": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNY0k1SUFYZ1VfYmFJaTB2bW5oWVYzcUZIRzVFcjdxaTZmYU8tLUluckJpQTl2Z0wzUzZib1RJdFprYWI4bms1UEFQak5UQjk0TEVQa3ZqNnFaM0hVZUUzS1BNMkNDSW84eXFWeEZuODdHbjZLaHM2UExrTVVMZW5ZUXhyV2ROeTFiSndsT2RhdUVpY2paS2Y3NkVPRVN0VDJPcmJr?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-29T21:57:00.000Z"
+    },
+    {
+      "title": "PLN Siapkan Investasi 260 Miliar Dollar AS untuk Proyek Listrik dan PLTS 100 GW",
+      "publisher": "Kompas.com",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObzdPT2c2d2drdzViVGpxX0g3WllMTUxRR3Vjb19xanhsZWVZazl4eXhRZ1RfUlJhTHAyY0Y5eV94SHNFNkpHUkNNb3lHV2VtM1dGRm1fVGZQZlMxZHBUZ0NZc0hlWHU3OHcwekpQcXB3UGUyRDVtelFRNWFSSlR1NmdBMV9sM0RrWFk1QklKaU9peXEzbjBKTTV0aGxtSFFaZHVGVlBtbUVmUDZiRVYzYXU1V29TbWxyMkdES19tM1NwQUV4RXc?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-30T04:44:00.000Z"
+    },
+    {
+      "title": "Kepala Bakom Beber Alasan Pandu Sjahrir Mundur dari Danantara",
+      "publisher": "CNN Indonesia",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZzRmWjhNWXJnUWRxeURYenplQzBjOUFlUnNBTllCbkUtWmVWQVE2VXJycWt0TDRxZXhfLS1mcW9HNUV1OUJpdXgyY05WaUZiLUx5d25PeTdXX3pPYk5xeFo2di1ZcDB2RGJFWkthQzdmNUVudUtiWm0tcEUzamQ5TXc2QTU4T2VDVDhTYlBldlZMUUVmajcxM0ZFd09IUW4xblphVkNIdmVJa2dWelI2d2hzVzktRFp1RmlyVGFUQkE5d9IBxwFBVV95cUxPb0lRUGdYeFllN09sUWJqV0wyMUpZMk9PYkxfUXkxZS1BZkhGeDlFTlByM3puM0l2NDJuZS1uVXROaVRJX3poUm9vdFl0MkFuMmFZdVJvV2FxY0YtaVlJeGlVazdZVFZpX2hVSU5LbklUTXU0NGZoRGZXYUY3UjgwekZVS3QxMkNraWFteGlHOTV5bTVpMG1yUlNhSExTQ2JKSWpQelBLRVVoMl9yMl9EcGtJZFpTcjVlN2hxTkwxbHNLaGN3eGY0?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-29T08:18:01.000Z"
+    },
+    {
+      "title": "Menkeu Tetapkan Restrukturisasi BUMN oleh Danantara Kena PPh Final 0 Persen - Bisnis.com",
+      "publisher": "Bisnis.com - Ekonomi",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPd2xWX2U3Y2pORWxIN1kwZGVwc1NTblBJa285OTJvMlVYcHllcmp6SVlIdXZOT1BBOWhxSldqOWhZS2QxMmFvU3VRd1ZKN1ZnWWtlY1BnRkpWY2JsbmlHYm1QMktFLWNNUV90dTVXanpHb3lMdDlYRWFtaGxVMmJxWDAyYmEyb2M1cWg3c3lnZHdJMDItaFEtc2trd1FRWVVXWVNZMEtKNks5dDBjTkVBb29pcExHbm9aOV9QZGJWNi1HR250Qlc4?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-29T07:35:37.000Z"
+    },
+    {
+      "title": "Indonesia’s Sovereign Wealth Fund CIO Unexpectedly Resigns",
+      "publisher": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOGFhVGpjZHVxSUtvMXdsa2wwMTJLRnRUdnlDZkx4YWhnTTBEemxsTGcxbTB2eHRKX3FoNDhhYU5GVzFWR05TdHpjaURBRmlST1VUa1BJMFlRMlR2MnA3VXBUeTFLSFRPempIdEtZRnBLLUpuVHdJdk1Ua0tiQkVEQTNRa3Z5ZnBBaEV6Nl8tc0dia2JpQjJYdlFPS0cwQkZjcU5ZTXhXWEd6SDQxQWpwcUR3?oc=5",
+      "tier": 2,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-01T08:00:00.000Z"
+    },
+    {
+      "title": "Anthropic Desktop App Collected User Data In Test To Prevent Claude Reselling",
+      "publisher": "The Information",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSzhxdUN0TlRndDlvemtES2RYYlZ3MjVhbF9HLTBDVXpuZEpvV0VONjRiajFub0YwdVlfNlQyWEhDc1RPV0NLeWhtdm5DbDhzcE1tcUJVUThJeGxRYXNpLXJETU5fdDRuY2RmTUNOUTdzRUdVSXIwRDB0RGxmRV9oSV9hVnhvQVBrOVFoTkphX2RPdW9iRGtwQng0V29pR19YZEQ0RUViWFJJMnN4N0FqZWp3?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-28T22:59:00.000Z"
+    },
+    {
+      "title": "PLN Teken 11 Kontrak Strategis, Perkuat Infrastruktur Listrik dan Tambah Kapasitas EBT 95 MW",
+      "publisher": "https://www.suaranusantara.co.id/",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZ3g0VktVa1NZa2huODJjM1dBQzhPZERzWXliU3BaRjJ0WnBsdWctLUZSZ25rMjVMZFJCNDkyTWdxV3Zuc1NfaEhybWxyMEZGamdnMmxxMmhkYVRrNFg1Si1lUzhhRzZ1RTRlREt2RWtxYndCYm9RMUhqZUNPbmRDSEtjLWlQa1NsSlFVcA?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-30T03:30:00.000Z"
+    },
+    {
+      "title": "Bakom Angkat Bicara soal MSCI dan Pasar Modal Indonesia",
+      "publisher": "detikFinance",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVlpfeVNnR25vVTcwdVlBWU9IN01nXzI3TlFrbi14N0w2TVVfRjZHQk0tUlZ1VkdaWU9FSVpVT2lDRHctYzRXMVpEZEF2MGdWMWwteW1oRkdsaUU1dk9Pa2ZxRXd4UTFtMlhsS094dFd6Ym13R0NITXhoTjdzZE5vT0V4OFg2WnRCX2FYSHY5MUV0UzFXWTlzZWY1Z2swRUpwRHo2T3BXMW5tb2RIUklXQXlkRnM2eXU5VXRLSHBjSHdhak1kTXfSAcsBQVVfeXFMTzNMQ1pNYWVjV1hpbzJsVXIzQms0elZUaFczbjkyYV8tWFR5NXRqVHl3aXFOVlNJQlZsRWFFOE5Gc0FITnYzUERzT1BZdE03ZnZXQmx0aXZvY3dXdkxoZXVYLXNKX1MyMmJLRkVhYVR1cVg2cjhLcW1jd2wtcXNaZk5qeV9qbWgyNGxEaGtxdUhmd2d0UEFZc1NnSHU0X1lqamRaRy02NnZ0WVRScHlxa256Y3lCS1dKaGJ5cEpCcWtVYW45OWJZU1F0YjA?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-29T04:52:25.000Z"
+    }
+  ],
+  "trends": [
+    {
+      "themeKey": "ai-model-safety-frontier",
+      "theme": "OpenAI jadikan safety cases syarat untuk memulai atau menghentikan training run",
+      "occurrences": 10,
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-29",
+      "status": "structural",
+      "domain": "ai"
+    },
+    {
+      "themeKey": "danantara-bumn-karya-restructuring",
+      "theme": "Danantara bentuk cadangan modal 20% dari laba tahunan",
+      "occurrences": 10,
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-29",
+      "status": "structural",
+      "domain": "corporate"
+    },
+    {
+      "themeKey": "pln-grid-investment",
+      "theme": "IEA: batu bara industri nikel capai 105 juta ton pada 2031, 97% smelter pakai PLTU sendiri",
+      "occurrences": 9,
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-29",
+      "status": "structural",
+      "domain": "energy"
+    },
+    {
+      "themeKey": "indonesia-geothermal-concession-reform",
+      "theme": "PGE dan PLN tanda tangani PPA 45 MW dari panas sisa PLTP di Lampung dan Sulawesi Utara",
+      "occurrences": 8,
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-29",
+      "status": "structural",
+      "domain": "energy"
+    },
+    {
+      "themeKey": "ai-datacenter-project-finance",
+      "theme": "Anthropic tests client-side detection of Claude reselling, and Fluidstack's data-centre build-out is described as messy",
+      "occurrences": 6,
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-29",
+      "status": "structural",
+      "domain": "ai"
+    }
+  ],
+  "meta": {
+    "tierCounts": {
+      "1": 15,
+      "2": 14,
+      "3": 9
+    },
+    "candidateCount": 392,
+    "poolSize": 110,
+    "generatedAt": "2026-12-30T11:46:48.139Z",
+    "engineVersion": "2.1.0",
+    "model": "deepseek-deepseek-chat"
+  }
+}
