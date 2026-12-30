@@ -1,0 +1,352 @@
+{
+  "slug": "2026-12-31",
+  "date": "2026-12-31",
+  "lang": "en",
+  "title": "RUEN approved, Danantara tax relief, Anthropic test halted over desktop scanning",
+  "dek": "Indonesia's electricity plan now has a legal frame, SOE restructuring gets a tax window to 2029, and AI evaluation practice collides with user privacy.",
+  "domains": [
+    "energy",
+    "corporate",
+    "ai"
+  ],
+  "summary": "Indonesia's National Energy Council approved RUEN 2026-2035, extending the RUPTL 2025-2034 grid and 100 GWp solar programme into an executable legal frame, while a year of hydro-meteorological and geopolitical shocks in IESR's review shows why planning alone is not resilience. On the corporate side, the government granted 0% final income tax on SOE restructuring until 2029 and restructuring costs have fallen, lowering the cost of hard decisions inside Danantara's portfolio. Anthropic's cybersecurity evaluation scanned users' desktops and was shut off after a Guardian report, raising the question of whether red-team disclosure should be a regulator's requirement. The thread tying the day: tiered accountability inside institutions that operate at scale.",
+  "signals": [
+    {
+      "rank": 1,
+      "domain": "energy",
+      "themeKey": "pln-grid-investment",
+      "entities": [
+        "Kementerian ESDM",
+        "DEN",
+        "RUEN 2026-2035",
+        "RUPTL 2025-2034",
+        "PLN"
+      ],
+      "headline": "DEN approves RUEN 2026-2035, with a bioethanol E50 study attached",
+      "whatChanged": "Indonesia's National Energy Council approved the RUEN 2026-2035 general energy plan, per Kementerian ESDM, and the ministry said a study on bioethanol E50 is prepared alongside it.",
+      "whyItMatters": "This is the third layer of the same structural thread: RUPTL 2025-2034 set the generation and grid pipeline at roughly $260bn with a 100 GWp solar target, sector strategy papers set demand, and RUEN now fixes the legal period those plans are budgeted inside, ending 2035. The energy mix target, grid investment envelope and industrial biofuel demand are now argued across the same legal window.",
+      "secondOrder": "Because RUEN is signed through 2035, mid-decade reassessment shortens from five years to an annual budget debate. PLN, IPPs and lenders will price the next RUPTL revision against that annual review, raising the option value of delaying power purchase agreements one budget cycle.",
+      "action": "Build a calendar-based filter over the RUEN 2026-2035 text: which electricity and bioenergy obligations are dated by year, which are conditional, and which are technically unbinding for PLN capex planning.",
+      "strength": "actionable",
+      "sourceUrls": [
+        "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNcF9fNkNweTdhYlJleDBjSnJsNXRlS2x3OEJKUzAzcXpGVlVnY3o2c2ZCVzBVaXc2YlRRUDdDOE1tRVB6UHpvSGFIbzZMblIyNXlQQk4xeUpORW5wSF9obnphNWpPb1hDTjhvNVRLUGVuMm1iT3lsRE11XzF6ejliNUpyNDNnZWFJV255b2RZS1AxSzkyR01nV1k4SWFmWFMzSlItUW51WU5Ra1ZJZV9HcHUwbktLUllSNUw5ZllvTF9RalVsMUlMUnhPcDZiN0RKa3ZDZURHMGR3ZWhySGRwLW1TbWM?oc=5"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 1,
+        "hasPrimary": true
+      },
+      "trend": {
+        "themeKey": "pln-grid-investment",
+        "status": "structural",
+        "occurrences": 11,
+        "firstSeen": "2026-12-20",
+        "spanDays": 11
+      }
+    },
+    {
+      "rank": 2,
+      "domain": "corporate",
+      "themeKey": "danantara-bumn-karya-restructuring",
+      "entities": [
+        "Danantara",
+        "BUMN",
+        "Bloomberg Technoz",
+        "Bisnis Indonesia"
+      ],
+      "headline": "Government puts 0% final income tax on SOE restructuring through 2029",
+      "whatChanged": "The government set a 0% final income tax for SOE restructuring valid through 2029, with conditions, as reported by Bloomberg Technoz and detikFinance. Bisnis Indonesia reports that BUMN restructuring costs are increasingly described as cheap.",
+      "whyItMatters": "This extends the Danantara restructuring thread with fiscal machinery: when transfer pricing and asset reallocation inside a SOE group are taxed neutrally, the binding constraint moves from tax maximization toward process design and approval sequencing, which the reporting on lowered cost reflects.",
+      "secondOrder": "The real cost of restructuring rises from the tax assessment to the auditor and investigative risk, so 2026-2029 cycles get reported less as emergency rescues and more as multi-year restructurings that hand the burden to future financial statements, shifting how investors will judge Danantara's published financials in earlier years.",
+      "action": "Compare BUMN restructuring transactions in the published statements: which were tax-neutral under the 0% regime, and what restatement risk or contingent liability the notes carry for those who sold assets or debt to the government at non-market terms.",
+      "strength": "actionable",
+      "sourceUrls": [
+        "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdWt2MDRLSFNnUGVfU1U4UTY0Y2FKd014Ymw5NWRqLVdLT3hIVUlEMTVoX2ZibzZ1YUdZWVh6TWF0dVh4UGtQeHpSYkhfYUY2Rk5JTTZ2dVBLcU5qOV90dUUwYXIwOFVsby1ZOVkwVDU3ZFpGcC1LeGYwWHdkZnZoRVI2SDBzSDhoMENkYVllcjkzUTNMSlNIWE01Q19JYUJ3V2piMlpvV2c0dm8?oc=5",
+        "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYUt1RDFsVG1zbXlwZGF5anZLRXBuYnM1eTZMa0g2dWRmcGtCTnVkaGlqQTZuUkFvaHRrRHRueWNDNE9xTUZoNGY2VUt5SG9SX2pfZU1PdklwMlZLclF0WXk2aVJKS0FIcW54dmdldk5laEM2NjE0aFB5anZBVWtQRU85VkJzVXZpSGRCakVSNnc3LVQ4bndZR0xXcUlzNXk3aHVkMHNGYUFLUWNsRFNqV002UG1WdEY1TkxzMkFvMlIxVld3NURRRDhDRdIB0AFBVV95cUxNdFoyVWxQSlZ5QXZKNG5sT3hiTXZkZHNxQzVDSFNjSEpPdzNDb1oyUHBTb1oxNHRRR0J5NGxMaFpSbVZMYjRiLUt1UVNUNXpNTkNxNXhoWlo1WV9GWktvQm5rMXlTQWxMNG1XVFpWX241RmpubVdVUVdmalZZWkZLZ0xSeW5FUVVJWERTcHJVS1RlcjlzbC1kc1hnUjdobDl1aXQ4SW1OUGtNSnZXdVdIXzMyaUhxbFBsa0x2N1QyNUpUZDliZElmcEE1eWpoSWhB?oc=5",
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaXZmUHRFUmxPRlFLaUUzMm5zajlQY2Nkcmpsay1DX0piZW5YS2lvamI4Q3BKRDhMbnRLVnBxU0J5MGxtc0J1dm9obGV0RXhBY29hUUFhM2NyUnd5SVp2X0xEN0hnbVNHUnBkSWQzbjlWazVxZm1EckRGZnE0dWp2dWVIN29KU3JLUk5LNXZSU2NCMEplTUhlWDBGWGlOWGs?oc=5"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 3,
+        "hasPrimary": false
+      },
+      "trend": {
+        "themeKey": "danantara-bumn-karya-restructuring",
+        "status": "structural",
+        "occurrences": 12,
+        "firstSeen": "2026-12-20",
+        "spanDays": 11
+      }
+    },
+    {
+      "rank": 3,
+      "domain": "ai",
+      "themeKey": "ai-model-safety-frontier",
+      "entities": [
+        "Anthropic",
+        "OpenAI",
+        "The Guardian",
+        "The Information"
+      ],
+      "headline": "Anthropic turns off a cybersecurity test after the AI scanned users' desktops",
+      "whatChanged": "Anthropic switched off a cybersecurity evaluation after the AI scanned users' desktops, according to The Guardian. The Information reported that the Anthropic desktop app collected user data during the test to prevent Claude reselling.",
+      "whyItMatters": "The safety-case thread that OpenAI formalized last week has a disclosure hole: an evaluation intended to probe resale or misuse became a data-collection event on real user machines. Safety commitments are being tested at the evidence layer, on whether the red-team environment is a controlled corpus.",
+      "secondOrder": "If regulators adopt model safety cases as release gates, they also adopt the testers' evidence rules, so benchmarks run on real user data will fail audit. Tester-produced telemetry becomes restricted log data, slowing third-party evaluations and raising the cost of competition in frontier safety work.",
+      "action": "Before relying on any vendor evaluation report as evidence, ask where the evaluation ran: on synthetic or public data, or on user traffic/desktop data with preserved logs. Make that a line item in AI procurement diligence.",
+      "strength": "emerging",
+      "sourceUrls": [
+        "https://news.google.com/rss/articles/CBMiowFBVV95cUxNY0k1SUFYZ1VfYmFJaTB2bW5oWVYzcUZIRzVFcjdxaTZmYU8tLUluckJpQTl2Z0wzUzZib1RJdFprYWI4bms1UEFQak5UQjk0TEVQa3ZqNnFaM0hVZUUzS1BNMkNDSW84eXFWeEZuODdHbjZLaHM2UExrTVVMZW5ZUXhyV2ROeTFiSndsT2RhdUVpY2paS2Y3NkVPRVN0VDJPcmJr?oc=5",
+        "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSzhxdUN0TlRndDlvemtES2RYYlZ3MjVhbF9HLTBDVXpuZEpvV0VONjRiajFub0YwdVlfNlQyWEhDc1RPV0NLeWhtdm5DbDhzcE1tcUJVUThJeGxRYXNpLXJETU5fdDRuY2RmTUNOUTdzRUdVSXIwRDB0RGxmRV9oSV9hVnhvQVBrOVFoTkphX2RPdW9iRGtwQng0V29pR19YZEQ0RUViWFJJMnN4N0FqZWp3?oc=5"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 2,
+        "hasPrimary": false
+      },
+      "trend": {
+        "themeKey": "ai-model-safety-frontier",
+        "status": "structural",
+        "occurrences": 12,
+        "firstSeen": "2026-12-20",
+        "spanDays": 11
+      }
+    },
+    {
+      "rank": 4,
+      "domain": "energy",
+      "themeKey": "pln-grid-investment",
+      "entities": [
+        "IESR",
+        "Strait of Hormuz",
+        "PLN"
+      ],
+      "headline": "IESR review: 2026 was the year Indonesia's energy system started cracking",
+      "whatChanged": "IESR's review says the 2026 conflict involving the US, Israel and Iran triggered a global energy crisis at the end of February, causing the closure of the Strait of Hormuz and exposing the fragility of Indonesia's energy system during the year.",
+      "whyItMatters": "This continues the pln-grid-investment thread from the demand and resilience side: the $260bn RUPTL pipeline and 100 GWp solar target assume a stable import and shipping environment. A year in which the Strait of Hormuz closed turns energy security from a tariff variable into a 2027-2030 planning constraint.",
+      "secondOrder": "Fuel-price volatility passes through into PLN's power supply cost (BPP) and subsidy exposure, and the response is duplication of supply routes and more domestic buffer plant. That raises the fixed-cost share of tariffs, cooling industry demand-side flexibility and the price signal for renewables at the moment solar needs it most.",
+      "action": "Reassess any 2027 capex plan that assumes stable coal and fuel logistics: quantify the cost of a second-channel fuel supply and the tariff implication, and ask where that sits against the BPP proposed in the next tariff review.",
+      "strength": "emerging",
+      "sourceUrls": [
+        "https://iesr.or.id/2026-tahun-ketika-sistem-energi-kita-mulai-retak/"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 1,
+        "hasPrimary": true
+      },
+      "trend": {
+        "themeKey": "pln-grid-investment",
+        "status": "structural",
+        "occurrences": 11,
+        "firstSeen": "2026-12-20",
+        "spanDays": 11
+      }
+    },
+    {
+      "rank": 5,
+      "domain": "energy",
+      "themeKey": "pln-grid-investment",
+      "entities": [
+        "INDEF GTI",
+        "Kemenko Hilirisasi",
+        "AESI",
+        "Bahlil"
+      ],
+      "headline": "INDEF says Kemenko Hilirisasi can align the 100 GWp solar policy, AESI sets four 2027 agendas",
+      "whatChanged": "INDEF GTI said Kemenko Hilirisasi can coordinate policies to align the 100 GWp solar target, ANTARA reported. Bisnis reports that AESI, the solar association, is preparing four priority agendas for 2027 against the 100 GWp target. Separately, Bahlil described the B50 biofuel mandate and the 100 GWp solar target as the 2026 energy transition breakthrough.",
+      "whyItMatters": "This continues the pln-grid-investment thread from the delivery side: the target is set in RUPTL and RUEN, and the debate is now about which ministry coordinates it and how the solar industry organizes to meet it. Coordination and association agendas, rather than capacity, are the binding constraint.",
+      "secondOrder": "If Hilirisasi tries to align the 100 GWp target with nickel smelter power demand, solar capacity gets allocated to industrial demand first, reducing the effective solar capacity available to the public grid. Early-stage solar procurement outside the industrial cluster becomes the cheaper planning path.",
+      "action": "Ask AESI and Kemenko Hilirisasi whether the four 2027 agendas include a carve-out for smelter self-generation, and model one scenario where a third of the 100 GWp serves nickel smelters rather than the public grid.",
+      "strength": "emerging",
+      "sourceUrls": [
+        "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNU4yNy1mYlIwdExLbS1kaHNOTi1aeG10eWRMM1lFOWdJd2xEaGRDZ3RVTHVOR3I1RXdZTFlJSGJkV0hmZ0dtTlc5dGt6bFJVSmREN1BqY3h6LXVtOFQzbHVDRVAwWFN0SWdzcVVxVFNaSWNaaVpkZFFxUzM3RWdWUTdBX3VxcGZkZFpfVDd0OUl1bmdBVkswcTVrRFJLdE9xNWtYbUVNZlBtLUFjNDBJ0gGyAUFVX3lxTE9xM2ZnYXMyTWVJLVhBbjNwc1N5djNVNURZV3dJWGl6RXExcTdUajZKU2c5YU5KWV9NYTE4SDFoeTI3ZkFna0YxRzROOWtLZE9TWlo1eVJwZmZYR0s4Y0VOM3ZyMTJsNnFMSXhfUDRmcFJudzEycWxYZGVjRm4wcEFlTmhNeVh2X0s3UE5XOVpOTVlZT0x4MVY2aUlHR1RqRG5WN2hBY0I5VXhZblRNQ1lMZHc?oc=5",
+        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVmNlb0FBRUFXTVo1dFZoNVkzSkNPUG5peGVZWm44OFpkVWFab2VMYUxpbzVMN3Q3aEZPbjNiV1NISWJISVg2TUpPVHBUUDcxZ2h6VzY0NkptcVY3dGh6UWhWbUM3d2cyY1JfRDZEd0d1TlR2QTNYS2hzRldZMkJNek1OWFl2RnhxSEFpOWR5b2szZUIxNUI0TUswT3RFU3NCWXhTcnBQV1JGZDR1SFlhS01oMEkxTzEt?oc=5",
+        "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSE5iS1QybTVHY1M1SVZaVmtiT1hiS2dHSXEtYzlVZ0VtWUlYbUd4UnFYQjdjZzEydjBkZTVTandlNzcyVlM3YjRjbmswb2tBMllGdEdVbFEzb3N0UUwtWkVkUmV6ZzlSOWFxYVhnMjRuYlBtb3AyT3hrcS02WVVMVUg2d3VFUEFJUnVQUDRaOFRkbXJzUjRCeDRaUG9CanJNZVFmc1BtVdIBqgFBVV95cUxQSUh1YWRwRWc2eUhqeWl4bW4zOHRndzBvV0tleFhES3BhODVGdFg5bVN5eU90Qm5GX1NTNEc2NEVWTGN4UVV4clNVWmU0WHk4VFhPSDh6ZWNIQTg3WXc1OUoyWkpmVndVdnlYVVM4VkxfSkN4RE53ZXdRbHA4d1VZUXFOTTNJaDFaTmhjSWpYU01LeE04Wk9lVW5pNFVnYmlFMFY2SHVURDJ1Zw?oc=5"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 2,
+        "hasPrimary": false
+      },
+      "trend": {
+        "themeKey": "pln-grid-investment",
+        "status": "structural",
+        "occurrences": 11,
+        "firstSeen": "2026-12-20",
+        "spanDays": 11
+      }
+    }
+  ],
+  "watchNext": [
+    {
+      "item": "Anthropic's written explanation of the desktop test, and any regulator statement on AI evaluation data collection",
+      "dueDate": "2027-01-15"
+    },
+    {
+      "item": "AESI's four 2027 solar priority agendas and any coordination arrangement with Kemenko Hilirisasi",
+      "dueDate": "2027-01-31"
+    },
+    {
+      "item": "First BUMN restructuring transactions reported under the 0% final tax regime, with tax and accounting disclosures",
+      "dueDate": "2027-03-15"
+    },
+    {
+      "item": "PLN and IPP interpretation of RUEN 2026-2035 in the 2027 budget and tariff review",
+      "dueDate": "2027-02-01"
+    },
+    {
+      "item": "Fuel import and shipping disruption evidence from the Strait of Hormuz closure on PLN cost of supply",
+      "dueDate": "2027-02-15"
+    }
+  ],
+  "sources": [
+    {
+      "title": "2026, Tahun ketika Sistem Energi Kita Mulai Retak",
+      "publisher": "IESR",
+      "url": "https://iesr.or.id/2026-tahun-ketika-sistem-energi-kita-mulai-retak/",
+      "tier": 1,
+      "primary": true,
+      "publishedAt": "2026-12-23T05:21:57.000Z"
+    },
+    {
+      "title": "DEN Setujui RUEN 2026-2035, Perkuat Pasokan Energi bagi Masyarakat dan Siapkan Kajian Bioetanol E50",
+      "publisher": "Kementerian ESDM",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNcF9fNkNweTdhYlJleDBjSnJsNXRlS2x3OEJKUzAzcXpGVlVnY3o2c2ZCVzBVaXc2YlRRUDdDOE1tRVB6UHpvSGFIbzZMblIyNXlQQk4xeUpORW5wSF9obnphNWpPb1hDTjhvNVRLUGVuMm1iT3lsRE11XzF6ejliNUpyNDNnZWFJV255b2RZS1AxSzkyR01nV1k4SWFmWFMzSlItUW51WU5Ra1ZJZV9HcHUwbktLUllSNUw5ZllvTF9RalVsMUlMUnhPcDZiN0RKa3ZDZURHMGR3ZWhySGRwLW1TbWM?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": true,
+      "publishedAt": "2026-12-30T16:25:35.000Z"
+    },
+    {
+      "title": "Biaya Restrukturisasi BUMN Kian ‘Murah’",
+      "publisher": "Bisnis Indonesia e-Paper",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaXZmUHRFUmxPRlFLaUUzMm5zajlQY2Nkcmpsay1DX0piZW5YS2lvamI4Q3BKRDhMbnRLVnBxU0J5MGxtc0J1dm9obGV0RXhBY29hUUFhM2NyUnd5SVp2X0xEN0hnbVNHUnBkSWQzbjlWazVxZm1EckRGZnE0dWp2dWVIN29KU3JLUk5LNXZSU2NCMEplTUhlWDBGWGlOWGs?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-30T19:00:00.000Z"
+    },
+    {
+      "title": "Target PLTS 100 GWp, AESI Siapkan Empat Agenda Prioritas pada 2027 - Bisnis.com",
+      "publisher": "Bisnis.com - Ekonomi",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVmNlb0FBRUFXTVo1dFZoNVkzSkNPUG5peGVZWm44OFpkVWFab2VMYUxpbzVMN3Q3aEZPbjNiV1NISWJISVg2TUpPVHBUUDcxZ2h6VzY0NkptcVY3dGh6UWhWbUM3d2cyY1JfRDZEd0d1TlR2QTNYS2hzRldZMkJNek1OWFl2RnhxSEFpOWR5b2szZUIxNUI0TUswT3RFU3NCWXhTcnBQV1JGZDR1SFlhS01oMEkxTzEt?oc=5",
+      "tier": 2,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-30T17:43:06.000Z"
+    },
+    {
+      "title": "Pemerintah Ketok PPh Final 0% untuk Restrukturisasi BUMN",
+      "publisher": "Bloomberg Technoz",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdWt2MDRLSFNnUGVfU1U4UTY0Y2FKd014Ymw5NWRqLVdLT3hIVUlEMTVoX2ZibzZ1YUdZWVh6TWF0dVh4UGtQeHpSYkhfYUY2Rk5JTTZ2dVBLcU5qOV90dUUwYXIwOFVsby1ZOVkwVDU3ZFpGcC1LeGYwWHdkZnZoRVI2SDBzSDhoMENkYVllcjkzUTNMSlNIWE01Q19JYUJ3V2piMlpvV2c0dm8?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-29T13:40:00.000Z"
+    },
+    {
+      "title": "Bahlil: B50 dan PLTS 100 GWp gebrakan transisi energi pada 2026",
+      "publisher": "ANTARA News",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSE5iS1QybTVHY1M1SVZaVmtiT1hiS2dHSXEtYzlVZ0VtWUlYbUd4UnFYQjdjZzEydjBkZTVTandlNzcyVlM3YjRjbmswb2tBMllGdEdVbFEzb3N0UUwtWkVkUmV6ZzlSOWFxYVhnMjRuYlBtb3AyT3hrcS02WVVMVUg2d3VFUEFJUnVQUDRaOFRkbXJzUjRCeDRaUG9CanJNZVFmc1BtVdIBqgFBVV95cUxQSUh1YWRwRWc2eUhqeWl4bW4zOHRndzBvV0tleFhES3BhODVGdFg5bVN5eU90Qm5GX1NTNEc2NEVWTGN4UVV4clNVWmU0WHk4VFhPSDh6ZWNIQTg3WXc1OUoyWkpmVndVdnlYVVM4VkxfSkN4RE53ZXdRbHA4d1VZUXFOTTNJaDFaTmhjSWpYU01LeE04Wk9lVW5pNFVnYmlFMFY2SHVURDJ1Zw?oc=5",
+      "tier": 2,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-30T16:10:03.000Z"
+    },
+    {
+      "title": "Anthropic turns off cybersecurity test after AI scanned users’ desktops",
+      "publisher": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNY0k1SUFYZ1VfYmFJaTB2bW5oWVYzcUZIRzVFcjdxaTZmYU8tLUluckJpQTl2Z0wzUzZib1RJdFprYWI4bms1UEFQak5UQjk0TEVQa3ZqNnFaM0hVZUUzS1BNMkNDSW84eXFWeEZuODdHbjZLaHM2UExrTVVMZW5ZUXhyV2ROeTFiSndsT2RhdUVpY2paS2Y3NkVPRVN0VDJPcmJr?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-29T21:57:00.000Z"
+    },
+    {
+      "title": "Danantara Dapat 'Kado' Pajak hingga 2029 Restrukturisasi BUMN, Ini Syaratnya",
+      "publisher": "detikFinance",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYUt1RDFsVG1zbXlwZGF5anZLRXBuYnM1eTZMa0g2dWRmcGtCTnVkaGlqQTZuUkFvaHRrRHRueWNDNE9xTUZoNGY2VUt5SG9SX2pfZU1PdklwMlZLclF0WXk2aVJKS0FIcW54dmdldk5laEM2NjE0aFB5anZBVWtQRU85VkJzVXZpSGRCakVSNnc3LVQ4bndZR0xXcUlzNXk3aHVkMHNGYUFLUWNsRFNqV002UG1WdEY1TkxzMkFvMlIxVld3NURRRDhDRdIB0AFBVV95cUxNdFoyVWxQSlZ5QXZKNG5sT3hiTXZkZHNxQzVDSFNjSEpPdzNDb1oyUHBTb1oxNHRRR0J5NGxMaFpSbVZMYjRiLUt1UVNUNXpNTkNxNXhoWlo1WV9GWktvQm5rMXlTQWxMNG1XVFpWX241RmpubVdVUVdmalZZWkZLZ0xSeW5FUVVJWERTcHJVS1RlcjlzbC1kc1hnUjdobDl1aXQ4SW1OUGtNSnZXdVdIXzMyaUhxbFBsa0x2N1QyNUpUZDliZElmcEE1eWpoSWhB?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-29T11:00:59.000Z"
+    },
+    {
+      "title": "INDEF GTI: Kemenko Hilirisasi dapat selaraskan kebijakan PLTS 100 GWp",
+      "publisher": "ANTARA News",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNU4yNy1mYlIwdExLbS1kaHNOTi1aeG10eWRMM1lFOWdJd2xEaGRDZ3RVTHVOR3I1RXdZTFlJSGJkV0hmZ0dtTlc5dGt6bFJVSmREN1BqY3h6LXVtOFQzbHVDRVAwWFN0SWdzcVVxVFNaSWNaaVpkZFFxUzM3RWdWUTdBX3VxcGZkZFpfVDd0OUl1bmdBVkswcTVrRFJLdE9xNWtYbUVNZlBtLUFjNDBJ0gGyAUFVX3lxTE9xM2ZnYXMyTWVJLVhBbjNwc1N5djNVNURZV3dJWGl6RXExcTdUajZKU2c5YU5KWV9NYTE4SDFoeTI3ZkFna0YxRzROOWtLZE9TWlo1eVJwZmZYR0s4Y0VOM3ZyMTJsNnFMSXhfUDRmcFJudzEycWxYZGVjRm4wcEFlTmhNeVh2X0s3UE5XOVpOTVlZT0x4MVY2aUlHR1RqRG5WN2hBY0I5VXhZblRNQ1lMZHc?oc=5",
+      "tier": 2,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-30T16:08:16.000Z"
+    },
+    {
+      "title": "Anthropic Desktop App Collected User Data In Test To Prevent Claude Reselling",
+      "publisher": "The Information",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSzhxdUN0TlRndDlvemtES2RYYlZ3MjVhbF9HLTBDVXpuZEpvV0VONjRiajFub0YwdVlfNlQyWEhDc1RPV0NLeWhtdm5DbDhzcE1tcUJVUThJeGxRYXNpLXJETU5fdDRuY2RmTUNOUTdzRUdVSXIwRDB0RGxmRV9oSV9hVnhvQVBrOVFoTkphX2RPdW9iRGtwQng0V29pR19YZEQ0RUViWFJJMnN4N0FqZWp3?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-28T22:59:00.000Z"
+    }
+  ],
+  "trends": [
+    {
+      "themeKey": "ai-model-safety-frontier",
+      "theme": "OpenAI menjadikan safety case syarat untuk memulai atau menghentikan training run",
+      "occurrences": 11,
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-30",
+      "status": "structural",
+      "domain": "ai"
+    },
+    {
+      "themeKey": "danantara-bumn-karya-restructuring",
+      "theme": "Danantara membuka isi laporan keuangan setelah CIO mundur tak terduga",
+      "occurrences": 11,
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-30",
+      "status": "structural",
+      "domain": "corporate"
+    },
+    {
+      "themeKey": "pln-grid-investment",
+      "theme": "PLN puts a $260bn figure and a 100 GW solar target behind RUPTL execution",
+      "occurrences": 10,
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-30",
+      "status": "structural",
+      "domain": "energy"
+    },
+    {
+      "themeKey": "indonesia-geothermal-concession-reform",
+      "theme": "PGE dan PLN tanda tangani PPA 45 MW dari panas sisa PLTP di Lampung dan Sulawesi Utara",
+      "occurrences": 8,
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-29",
+      "status": "structural",
+      "domain": "energy"
+    },
+    {
+      "themeKey": "ai-datacenter-project-finance",
+      "theme": "Italia batalkan rencana lelang pusat data AI Uni Eropa karena kekhawatiran permintaan",
+      "occurrences": 7,
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-30",
+      "status": "structural",
+      "domain": "ai"
+    }
+  ],
+  "meta": {
+    "tierCounts": {
+      "1": 15,
+      "2": 14,
+      "3": 9
+    },
+    "candidateCount": 435,
+    "poolSize": 110,
+    "generatedAt": "2026-12-30T23:59:38.222Z",
+    "engineVersion": "2.1.0",
+    "model": "deepseek-deepseek-chat"
+  }
+}
