@@ -1,0 +1,307 @@
+{
+  "slug": "2027-01-02",
+  "date": "2027-01-02",
+  "lang": "en",
+  "title": "Hyperscaler Power Deals Reshape Utility Balance Sheets, Danantara Export Gateway Opens",
+  "dek": "Two US utilities put 15-year AI load contracts against multi-billion capex, Indonesia's single-window commodity export portal goes live, and ESDM's approved RUEN sets the power plan BUMN restructuring must now fit.",
+  "domains": [
+    "corporate",
+    "energy"
+  ],
+  "summary": "US utilities are converting AI data-centre demand into decade-long offtake contracts while committing their own capital, which turns utility credit analysis into project finance analysis. In Indonesia, Danantara's one-door export portal is now operating, with coal-to-Bangladesh shipments and almost 500 registered exporters, shifting export compliance and rent collection into a state fund vehicle. The 0% final tax on BUMN restructuring through 2029 lowers the cost of that portfolio work, and DEN's approval of RUEN 2026-2035 fixes the generation and transmission baseline against which restructured SOEs will be financed. Offshore, Italy withdrew from an EU AI data-centre bid on demand concerns, the first credible sign that data-centre pipeline assumptions are being tested outside the US.",
+  "signals": [
+    {
+      "rank": 1,
+      "domain": "corporate",
+      "themeKey": "danantara-bumn-karya-restructuring",
+      "entities": [
+        "PT Danantara Sumberdaya Indonesia",
+        "NADI",
+        "PTBA",
+        "Bangladesh"
+      ],
+      "headline": "Danantara's one-door export portal is operating, with almost 500 exporters and 3 million tonnes logged",
+      "whatChanged": "PT Danantara Sumberdaya Indonesia started operating the NADI single-window export portal, marked by a 58,000 metric tonne PTBA coal shipment to Bangladesh, with nearly 500 exporters registered and 3 million tonnes of commodity volume recorded at ports. This continues the danantara-bumn-karya-restructuring thread, which has appeared 13 times since December 20, 2026.",
+      "whyItMatters": "Export documentation, volume verification and counterparty routing are moving into a state fund subsidiary, so the SOE restructuring agenda now reaches trade administration and revenue assurance, and the Ministry of Finance's 0% final tax on BUMN restructuring through 2029 gives the same vehicle a cheaper path to consolidate assets.",
+      "secondOrder": "If the portal becomes the reconciliation point for volume, price and buyer, under-invoicing and transfer-pricing exposure for coal and mineral exporters falls without new legislation, and the data set itself becomes the state's pricing lever in bilateral supply negotiations. The compliance burden shifts from customs declarations to portal registration, which will surface as a cost for small exporters before it surfaces as revenue for the state.",
+      "action": "Ask which exporters currently outside the portal will be required to register, what data fields the portal captures on FOB price and buyer, and whether the portal's records will be admissible in tax audits; model the registration cost for a mid-sized coal or nickel exporter this quarter.",
+      "strength": "material",
+      "sourceUrls": [
+        "https://finance.detik.com/berita-ekonomi-bisnis/d-8823258/500-eksportir-3-juta-ton-kargo-terdaftar-di-portal-nadi",
+        "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcUtUTDNxdUNid2hkR2s0WTF0RXJNLUFNWFZKZlhoVm1QcHRYMzg3N1pzUFVIUE9GcHJfTjZrRHlfVWZxaEVqUnFrdzFYaE40WmN2b2ktTkllMXNhWWJ4ZS1QRFhnRGpjYkZSOVpSUUJUbXNwdHBGVUptRTYzYy1jMEp3S1E0TWlNRTRYb3JCWEw1emk4NFVqVDhEOGNmNC1kOTRNMHdFV296SW9KSUJkWTF1ZW14QzZGemlVRlJPeW9Sd9IBxwFBVV95cUxQb2FqUXJzOFpGa0FlUGxpWXcxdkc2S2JjMUJ6NEtGeExHY2dnanlUNEtYQTZCaWp4ZXhsT3N4bFlMcjBuT3doSW1xRXlPTndOMXplOXBJSldsckktRTZVcjBOUEg3dkE3ekh4TXlIZW9rUkpmRHhnUVB1bWxsTjJWMV9lYW9PVTVnUjRlZ2hvVE9EdEZrR21RSXdhS0JScV95aEdqTW10X3o5aUVVTnVRV3QyVG9hQUhta09MaGQyWFdOXzBvTkFv?oc=5",
+        "https://katadata.co.id/berita/industri/6b37683a30fad/ekspor-satu-pintu-resmi-beroperasi-ditandai-pengiriman-batu-bara-ke-bangladesh"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 3,
+        "hasPrimary": false
+      },
+      "trend": {
+        "themeKey": "danantara-bumn-karya-restructuring",
+        "status": "structural",
+        "occurrences": 14,
+        "firstSeen": "2026-12-20",
+        "spanDays": 13
+      }
+    },
+    {
+      "rank": 2,
+      "domain": "corporate",
+      "themeKey": "danantara-bumn-karya-restructuring",
+      "entities": [
+        "Danantara",
+        "Bloomberg Technoz",
+        "detikFinance",
+        "Bisnis Indonesia"
+      ],
+      "headline": "0% final tax on BUMN restructuring runs to 2029, lowering the cost of portfolio cleanup",
+      "whatChanged": "The government confirmed a 0% final income tax treatment for BUMN restructuring, valid through 2029, with attached conditions, reported by Bloomberg Technoz on December 29 and detikFinance on December 29, 2026, and framed by Bisnis Indonesia on December 30 as making restructuring costs cheaper. This continues the danantara-bumn-karya-restructuring thread.",
+      "whyItMatters": "A multi-year tax holiday on restructuring removes the tax leakage that previously discouraged asset transfers, mergers and spin-offs inside the SOE portfolio, so the constraint on consolidation becomes governance capacity and valuation discipline rather than fiscal cost. The tax incentive is also a commitment device: it signals that the state expects restructuring transactions through 2029 and is pricing them accordingly.",
+      "secondOrder": "Once the tax cost is neutral, transaction volume rises faster than valuation quality, so the credit question migrates to what price is used for asset transfers between SOEs and the state fund. That is where minority shareholders and creditors will test the process, and where a weak valuation practice becomes a market-access cost later.",
+      "action": "Request the conditions attached to the 0% treatment and check whether independent appraisal is required for asset transfers into Danantara; for any SOE in the restructuring pipeline, compare the transfer price against the entity's own pre-restructuring book value before approving the plan.",
+      "strength": "material",
+      "sourceUrls": [
+        "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdWt2MDRLSFNnUGVfU1U4UTY0Y2FKd014Ymw5NWRqLVdLT3hIVUlEMTVoX2ZibzZ1YUdZWVh6TWF0dVh4UGtQeHpSYkhfYUY2Rk5JTTZ2dVBLcU5qOV90dUUwYXIwOFVsby1ZOVkwVDU3ZFpGcC1LeGYwWHdkZnZoRVI2SDBzSDhoMENkYVllcjkzUTNMSlNIWE01Q19JYUJ3V2piMlpvV2c0dm8?oc=5",
+        "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYUt1RDFsVG1zbXlwZGF5anZLRXBuYnM1eTZMa0g2dWRmcGtCTnVkaGlqQTZuUkFvaHRrRHRueWNDNE9xTUZoNGY2VUt5SG9SX2pfZU1PdklwMlZLclF0WXk2aVJKS0FIcW54dmdldk5laEM2NjE0aFB5anZBVWtQRU85VkJzVXZpSGRCakVSNnc3LVQ4bndZR0xXcUlzNXk3aHVkMHNGYUFLUWNsRFNqV002UG1WdEY1TkxzMkFvMlIxVld3NURRRDhDRdIB0AFBVV95cUxNdFoyVWxQSlZ5QXZKNG5sT3hiTXZkZHNxQzVDSFNjSEpPdzNDb1oyUHBTb1oxNHRRR0J5NGxMaFpSbVZMYjRiLUt1UVNUNXpNTkNxNXhoWlo1WV9GWktvQm5rMXlTQWxMNG1XVFpWX241RmpubVdVUVdmalZZWkZLZ0xSeW5FUVVJWERTcHJVS1RlcjlzbC1kc1hnUjdobDl1aXQ4SW1OUGtNSnZXdVdIXzMyaUhxbFBsa0x2N1QyNUpUZDliZElmcEE1eWpoSWhB?oc=5",
+        "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcEVTbWRsSHE3aXc3b0hLb1B3TlN5ZlprdExaOW8yNVM2VFItOWVkU01oeWpxUy1aVEhHUXZQV084TW5EUEM3VU9PbmJoRGpmZ19BY2ZPc1c3MEtYd0tJZjVVdHZUbmxadUkxQWJ4ck9Ec2IydHRNeC1JT1Y3dVJFcjc3LWkzX05qQmt3RnYwM2l3Qm9QTURWcFEzYm5MQ3RoZUhoVFo1NmxEQURr?oc=5"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 3,
+        "hasPrimary": false
+      },
+      "trend": {
+        "themeKey": "danantara-bumn-karya-restructuring",
+        "status": "structural",
+        "occurrences": 14,
+        "firstSeen": "2026-12-20",
+        "spanDays": 13
+      }
+    },
+    {
+      "rank": 3,
+      "domain": "energy",
+      "themeKey": "pln-grid-investment",
+      "entities": [
+        "DEN",
+        "Kementerian ESDM",
+        "RUEN 2026-2035",
+        "RUPTL",
+        "PLN"
+      ],
+      "headline": "DEN approves RUEN 2026-2035 and commissions a bioethanol E50 study",
+      "whatChanged": "The National Energy Council (DEN) approved the RUEN 2026-2035 national energy plan and is preparing a study on bioethanol E50, announced by Kementerian ESDM on December 30, 2026. This continues the pln-grid-investment thread, which has appeared 12 times since December 20, 2026.",
+      "whyItMatters": "RUEN becomes the formal baseline that RUPTL, PLN's capital programme and the restructuring pipeline must reconcile with, so generation mix, transmission corridors and biofuel blending targets are now fixed reference points rather than proposals. Aligning SOE restructuring to an approved plan shortens the path from portfolio decision to bankable project.",
+      "secondOrder": "Because RUEN is a planning document and the investment need cited for PLN's electricity and 100 GW solar programme is in the hundreds of billions of dollars, the binding constraint moves to financing structure and offtake certainty. Downstream, E50 blending creates a competing claim on agricultural feedstock and land that will be argued against solar siting, and the compromise will be made in the implementing regulation rather than in RUEN itself.",
+      "action": "Map each 2027 SOE restructuring candidate against its RUEN classification and ask whether the asset is inside the approved generation mix; for any bioethanol E50 exposure, identify the feedstock supply region and the land or water competition with solar sites before committing capital.",
+      "strength": "material",
+      "sourceUrls": [
+        "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQS3dfZWFab0hSeDRMemx2cFlieWRCbmRTejUyenYxZ2d3UGJiM2J6V0NNRzVkemFFalNFMjNwTTFPamRxUFJRNWxWeHVYeE1HSGU5SWpNTm5Qem9jZk9pUE1DRTd2ZnlRWm56R2dtYm5sUTBlQTZsTjhQV2FDOFcxVDRtUVl6V1hVUktJT3ZfYWJFQ2t5aGFEdjZuZHJ2UVB0UW5raG1mdjBaSXIwN1owTXBaYUxpY1EwMjh4SDY5Qk5FbVF4aF9EOEZaQXRIdjFlWXdobXM5cWp5NzBYNzR1dW1xUGpQdw?oc=5"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 1,
+        "hasPrimary": true
+      },
+      "trend": {
+        "themeKey": "pln-grid-investment",
+        "status": "structural",
+        "occurrences": 13,
+        "firstSeen": "2026-12-20",
+        "spanDays": 13
+      }
+    },
+    {
+      "rank": 4,
+      "domain": "energy",
+      "themeKey": "ai-datacenter-project-finance",
+      "entities": [
+        "Xcel Energy",
+        "NRG Energy",
+        "Reuters",
+        "NeutraDC",
+        "PLN"
+      ],
+      "headline": "Xcel and NRG sign 15-year hyperscaler power deals, with $8bn and $3.2bn of their own capital",
+      "whatChanged": "Xcel Energy signed an AI data-centre power agreement with a hyperscaler alongside an $8 billion investment plan, and NRG Energy committed $3.2 billion to a Texas plant under a 15-year AI hyperscaler contract, both reported by Reuters on December 30 and 31, 2026. This continues the ai-datacenter-project-finance thread, which now runs nine times in the last 30 days.",
+      "whyItMatters": "The AI value chain has moved past chip sourcing into utility balance sheets: the obligation now sits with regulated and merchant generators who must finance steel, interconnection and fuel before revenue starts, and whose counterparty is a single tenant with pricing power. Each repeated deal type converts a technology demand story into a standard project-finance structure with sponsor, offtaker, EPC, fuel and lender rails.",
+      "secondOrder": "Once utilities carry 15-year contracts to investment-grade hyperscalers, the binding scarcity is rate-base and interconnection capacity rather than electricity price, so regulators face requests to pre-approve capital ahead of load, and the credit question shifts from demand risk to recontracting and curtailment risk at year ten.",
+      "action": "Rebuild the data-centre diligence checklist in this order: sponsor, offtaker credit and termination rights, EPC, power and fuel provider, grid operator and interconnection queue position, lender, and guarantor; apply it to domestic candidates such as the NeutraDC and PLN 200 MW expansion before accepting headline MW figures.",
+      "strength": "material",
+      "sourceUrls": [
+        "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWTBBc3NSYUwzdC0tczAwcXdWUVh5TUlaNGRiUGo4LVlSNEIzRUFBSjdCSEktMkVwUzZfYUJSZlo5dEpwSTNHaTc4ckxXWG9NUl9MSXlOd2psMjI1bHQ1SGZYQTV0YUFLYW1BUk9sV2RyN2RoZ3NXOFVZWEdlNVA4NnRnVndSY2xiWEtWZXNuRlRnM05jMTc0cktLRTk4dThpNnMzUm4ycFZiLWpNa0VhT0ppQk14UDd1MzdlelQ1VkI1R0ZEZGFMSmk1Qk5uZw?oc=5",
+        "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcHdaOHpmUElXU2Uzc1lOeEdHWEVmRnZpYk16YjhnbEdMcmZzd1kwT05VMTZPbkZyS1NpVjhYbEVqUkxMOEZvV2FXcDlvTGxReF9SUEdKa0pUUHZyUXZoM2hDcXNGU0djNWhzdXFSNk8xZ2RMbG9DbzQxam9tTE80T3hTaDRrRDNycHJTYjJoUGd2di1ybHhwVVQ3VENBWWRIZUhsLVlvOEFnUmdVTHc?oc=5"
+      ],
+      "secondOrderUrls": [],
+      "corroboration": {
+        "publishers": 1,
+        "hasPrimary": false
+      },
+      "trend": {
+        "themeKey": "ai-datacenter-project-finance",
+        "status": "structural",
+        "occurrences": 10,
+        "firstSeen": "2026-12-20",
+        "spanDays": 13
+      }
+    }
+  ],
+  "watchNext": [
+    {
+      "item": "Whether Xcel and NRG disclose the hyperscaler counterparty, contract pricing and curtailment terms",
+      "dueDate": "2027-02-15"
+    },
+    {
+      "item": "Danantara Sumberdaya Indonesia registration rules and naming of the next commodity exporters onboarded to the NADI portal",
+      "dueDate": "2027-01-31"
+    },
+    {
+      "item": "Implementing regulation for RUEN 2026-2035 and its reconciliation with RUPTL and PLN's capital programme",
+      "dueDate": "2027-03-31"
+    },
+    {
+      "item": "Any European follow-on withdrawal or demand-guarantee policy response after Italy's exit from the EU AI data-centre bid",
+      "dueDate": "2027-02-28"
+    }
+  ],
+  "sources": [
+    {
+      "title": "DEN Setujui RUEN 2026-2035, Perkuat Pasokan Energi bagi Masyarakat dan Siapkan Kajian Bioetanol E50",
+      "publisher": "Kementerian ESDM",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQS3dfZWFab0hSeDRMemx2cFlieWRCbmRTejUyenYxZ2d3UGJiM2J6V0NNRzVkemFFalNFMjNwTTFPamRxUFJRNWxWeHVYeE1HSGU5SWpNTm5Qem9jZk9pUE1DRTd2ZnlRWm56R2dtYm5sUTBlQTZsTjhQV2FDOFcxVDRtUVl6V1hVUktJT3ZfYWJFQ2t5aGFEdjZuZHJ2UVB0UW5raG1mdjBaSXIwN1owTXBaYUxpY1EwMjh4SDY5Qk5FbVF4aF9EOEZaQXRIdjFlWXdobXM5cWp5NzBYNzR1dW1xUGpQdw?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": true,
+      "publishedAt": "2026-12-30T16:01:23.000Z"
+    },
+    {
+      "title": "Biaya Restrukturisasi BUMN Kian ‘Murah’",
+      "publisher": "Bisnis Indonesia e-Paper",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcEVTbWRsSHE3aXc3b0hLb1B3TlN5ZlprdExaOW8yNVM2VFItOWVkU01oeWpxUy1aVEhHUXZQV084TW5EUEM3VU9PbmJoRGpmZ19BY2ZPc1c3MEtYd0tJZjVVdHZUbmxadUkxQWJ4ck9Ec2IydHRNeC1JT1Y3dVJFcjc3LWkzX05qQmt3RnYwM2l3Qm9QTURWcFEzYm5MQ3RoZUhoVFo1NmxEQURr?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-30T19:00:00.000Z"
+    },
+    {
+      "title": "Xcel Energy signs AI data-center power deal with hyperscaler, to invest $8 billion",
+      "publisher": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWTBBc3NSYUwzdC0tczAwcXdWUVh5TUlaNGRiUGo4LVlSNEIzRUFBSjdCSEktMkVwUzZfYUJSZlo5dEpwSTNHaTc4ckxXWG9NUl9MSXlOd2psMjI1bHQ1SGZYQTV0YUFLYW1BUk9sV2RyN2RoZ3NXOFVZWEdlNVA4NnRnVndSY2xiWEtWZXNuRlRnM05jMTc0cktLRTk4dThpNnMzUm4ycFZiLWpNa0VhT0ppQk14UDd1MzdlelQ1VkI1R0ZEZGFMSmk1Qk5uZw?oc=5",
+      "tier": 2,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-31T16:31:45.000Z"
+    },
+    {
+      "title": "Pemerintah Ketok PPh Final 0% untuk Restrukturisasi BUMN",
+      "publisher": "Bloomberg Technoz",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdWt2MDRLSFNnUGVfU1U4UTY0Y2FKd014Ymw5NWRqLVdLT3hIVUlEMTVoX2ZibzZ1YUdZWVh6TWF0dVh4UGtQeHpSYkhfYUY2Rk5JTTZ2dVBLcU5qOV90dUUwYXIwOFVsby1ZOVkwVDU3ZFpGcC1LeGYwWHdkZnZoRVI2SDBzSDhoMENkYVllcjkzUTNMSlNIWE01Q19JYUJ3V2piMlpvV2c0dm8?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-29T13:40:00.000Z"
+    },
+    {
+      "title": "500 Eksportir &amp; 3 Juta Ton Kargo Terdaftar di Portal NADI",
+      "publisher": "detikFinance",
+      "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8823258/500-eksportir-3-juta-ton-kargo-terdaftar-di-portal-nadi",
+      "tier": 2,
+      "primary": false,
+      "publishedAt": "2027-01-01T10:00:00.000Z"
+    },
+    {
+      "title": "NRG Energy to build $3.2 billion Texas plant under 15-year AI hyperscaler deal",
+      "publisher": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcHdaOHpmUElXU2Uzc1lOeEdHWEVmRnZpYk16YjhnbEdMcmZzd1kwT05VMTZPbkZyS1NpVjhYbEVqUkxMOEZvV2FXcDlvTGxReF9SUEdKa0pUUHZyUXZoM2hDcXNGU0djNWhzdXFSNk8xZ2RMbG9DbzQxam9tTE80T3hTaDRrRDNycHJTYjJoUGd2di1ybHhwVVQ3VENBWWRIZUhsLVlvOEFnUmdVTHc?oc=5",
+      "tier": 2,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-30T20:44:49.000Z"
+    },
+    {
+      "title": "Portal Ekspor Danantara Sumberdaya Indonesia Resmi Beroperasi",
+      "publisher": "CNN Indonesia",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcUtUTDNxdUNid2hkR2s0WTF0RXJNLUFNWFZKZlhoVm1QcHRYMzg3N1pzUFVIUE9GcHJfTjZrRHlfVWZxaEVqUnFrdzFYaE40WmN2b2ktTkllMXNhWWJ4ZS1QRFhnRGpjYkZSOVpSUUJUbXNwdHBGVUptRTYzYy1jMEp3S1E0TWlNRTRYb3JCWEw1emk4NFVqVDhEOGNmNC1kOTRNMHdFV296SW9KSUJkWTF1ZW14QzZGemlVRlJPeW9Sd9IBxwFBVV95cUxQb2FqUXJzOFpGa0FlUGxpWXcxdkc2S2JjMUJ6NEtGeExHY2dnanlUNEtYQTZCaWp4ZXhsT3N4bFlMcjBuT3doSW1xRXlPTndOMXplOXBJSldsckktRTZVcjBOUEg3dkE3ekh4TXlIZW9rUkpmRHhnUVB1bWxsTjJWMV9lYW9PVTVnUjRlZ2hvVE9EdEZrR21RSXdhS0JScV95aEdqTW10X3o5aUVVTnVRV3QyVG9hQUhta09MaGQyWFdOXzBvTkFv?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2027-01-01T06:32:12.000Z"
+    },
+    {
+      "title": "Danantara Dapat 'Kado' Pajak hingga 2029 Restrukturisasi BUMN, Ini Syaratnya",
+      "publisher": "detikFinance",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYUt1RDFsVG1zbXlwZGF5anZLRXBuYnM1eTZMa0g2dWRmcGtCTnVkaGlqQTZuUkFvaHRrRHRueWNDNE9xTUZoNGY2VUt5SG9SX2pfZU1PdklwMlZLclF0WXk2aVJKS0FIcW54dmdldk5laEM2NjE0aFB5anZBVWtQRU85VkJzVXZpSGRCakVSNnc3LVQ4bndZR0xXcUlzNXk3aHVkMHNGYUFLUWNsRFNqV002UG1WdEY1TkxzMkFvMlIxVld3NURRRDhDRdIB0AFBVV95cUxNdFoyVWxQSlZ5QXZKNG5sT3hiTXZkZHNxQzVDSFNjSEpPdzNDb1oyUHBTb1oxNHRRR0J5NGxMaFpSbVZMYjRiLUt1UVNUNXpNTkNxNXhoWlo1WV9GWktvQm5rMXlTQWxMNG1XVFpWX241RmpubVdVUVdmalZZWkZLZ0xSeW5FUVVJWERTcHJVS1RlcjlzbC1kc1hnUjdobDl1aXQ4SW1OUGtNSnZXdVdIXzMyaUhxbFBsa0x2N1QyNUpUZDliZElmcEE1eWpoSWhB?oc=5",
+      "tier": 1,
+      "via": "Google News",
+      "primary": false,
+      "publishedAt": "2026-12-29T11:00:59.000Z"
+    },
+    {
+      "title": "Ekspor Satu Pintu Resmi Beroperasi, Ditandai Pengiriman Batu Bara ke Bangladesh",
+      "publisher": "Katadata",
+      "url": "https://katadata.co.id/berita/industri/6b37683a30fad/ekspor-satu-pintu-resmi-beroperasi-ditandai-pengiriman-batu-bara-ke-bangladesh",
+      "tier": 2,
+      "primary": false,
+      "publishedAt": "2027-01-01T10:00:00.000Z"
+    }
+  ],
+  "trends": [
+    {
+      "themeKey": "ai-model-safety-frontier",
+      "theme": "OpenAI mempublikasikan kerangka safety case sebagai syarat memulai atau menghentikan training run",
+      "occurrences": 13,
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2027-01-01",
+      "status": "structural",
+      "domain": "ai"
+    },
+    {
+      "themeKey": "danantara-bumn-karya-restructuring",
+      "theme": "PPh final 0% untuk restrukturisasi BUMN hingga 2029 resmi berlaku, Danantara mulai mengeksekusi kanal transaksi",
+      "occurrences": 13,
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2027-01-01",
+      "status": "structural",
+      "domain": "corporate"
+    },
+    {
+      "themeKey": "pln-grid-investment",
+      "theme": "DEN menyetujui RUEN 2026-2035 dan menyiapkan kajian bioetanol E50; RUEN menjadi dasar resmi belanja jaringan",
+      "occurrences": 12,
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2027-01-01",
+      "status": "structural",
+      "domain": "energy"
+    },
+    {
+      "themeKey": "ai-datacenter-project-finance",
+      "theme": "Dua kesepakatan listrik pusat data AI berjangka 15 tahun ditandatangani di AS, dengan komitmen modal miliaran dolar",
+      "occurrences": 9,
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2027-01-01",
+      "status": "structural",
+      "domain": "ai"
+    },
+    {
+      "themeKey": "indonesia-geothermal-concession-reform",
+      "theme": "PGE dan PLN memonetisasi panas sisa PLTP menjadi pembangkit 45 MW di Lampung dan Sulawesi Utara",
+      "occurrences": 9,
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2027-01-01",
+      "status": "structural",
+      "domain": "energy"
+    }
+  ],
+  "meta": {
+    "tierCounts": {
+      "1": 15,
+      "2": 14,
+      "3": 9
+    },
+    "candidateCount": 424,
+    "poolSize": 110,
+    "generatedAt": "2027-01-02T01:36:52.027Z",
+    "engineVersion": "2.1.0",
+    "model": "deepseek-deepseek-chat"
+  }
+}
